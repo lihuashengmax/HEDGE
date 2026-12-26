@@ -1,0 +1,1544 @@
+{
+ "groups": [
+  {
+   "id": "pcr",
+   "title": "Surface reconstruction",
+   "ours": "Ours",
+   "emax": 0.008,
+   "methods": [
+    {
+     "key": "Ours",
+     "label": "HEDGE-PCR (Ours)"
+    },
+    {
+     "key": "SALS",
+     "label": "SALS"
+    },
+    {
+     "key": "PrimitiveUDF",
+     "label": "PrimitiveUDF"
+    },
+    {
+     "key": "UNDC",
+     "label": "UNDC"
+    },
+    {
+     "key": "GeoUDF",
+     "label": "GeoUDF"
+    },
+    {
+     "key": "LoSF-UDF",
+     "label": "LoSF-UDF"
+    },
+    {
+     "key": "POCO",
+     "label": "POCO"
+    },
+    {
+     "key": "GIFS",
+     "label": "GIFS"
+    },
+    {
+     "key": "CAP-UDF",
+     "label": "CAP-UDF"
+    },
+    {
+     "key": "GT",
+     "label": "Ground Truth"
+    }
+   ],
+   "samples": [
+    {
+     "key": "pcr00",
+     "dataset": "ABC",
+     "id": "00019203_1bcd132f82c84761b4e9851d_trimesh_001",
+     "cam": [
+      -0.0057,
+      -0.0062,
+      2.6411
+     ],
+     "files": {
+      "Ours": "pcr/pcr00/Ours.glb",
+      "SALS": "pcr/pcr00/SALS.glb",
+      "PrimitiveUDF": "pcr/pcr00/PrimitiveUDF.glb",
+      "UNDC": "pcr/pcr00/UNDC.glb",
+      "GeoUDF": "pcr/pcr00/GeoUDF.glb",
+      "LoSF-UDF": "pcr/pcr00/LoSF-UDF.glb",
+      "POCO": "pcr/pcr00/POCO.glb",
+      "GIFS": "pcr/pcr00/GIFS.glb",
+      "CAP-UDF": "pcr/pcr00/CAP-UDF.glb",
+      "GT": "pcr/pcr00/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 46086,
+       "faces_web": 46086,
+       "decimated": false,
+       "kb_web": 189.8,
+       "err_mean": 0.00027537458749668156
+      },
+      "SALS": {
+       "faces": 88768,
+       "faces_web": 87824,
+       "decimated": false,
+       "kb_web": 353.5,
+       "err_mean": 0.0003213305085794661
+      },
+      "PrimitiveUDF": {
+       "faces": 46341,
+       "faces_web": 46341,
+       "decimated": false,
+       "kb_web": 185.8,
+       "err_mean": 0.00039535968940998913
+      },
+      "UNDC": {
+       "faces": 47580,
+       "faces_web": 47580,
+       "decimated": false,
+       "kb_web": 196.1,
+       "err_mean": 0.0005246722194064289
+      },
+      "GeoUDF": {
+       "faces": 36702,
+       "faces_web": 36702,
+       "decimated": false,
+       "kb_web": 159.8,
+       "err_mean": 0.0004846255715929416
+      },
+      "LoSF-UDF": {
+       "faces": 94588,
+       "faces_web": 94577,
+       "decimated": false,
+       "kb_web": 387.1,
+       "err_mean": 0.001047315498736092
+      },
+      "POCO": {
+       "faces": 46160,
+       "faces_web": 46156,
+       "decimated": false,
+       "kb_web": 188.2,
+       "err_mean": 0.0007106285452956863
+      },
+      "GIFS": {
+       "faces": 59477,
+       "faces_web": 59477,
+       "decimated": false,
+       "kb_web": 339.0,
+       "err_mean": 0.0028551257475147203
+      },
+      "CAP-UDF": {
+       "faces": 258765,
+       "faces_web": 258758,
+       "decimated": false,
+       "kb_web": 1044.3,
+       "err_mean": 0.049855552172658774
+      },
+      "GT": {
+       "faces": 8054,
+       "faces_web": 8054,
+       "decimated": false,
+       "kb_web": 30.6
+      }
+     }
+    },
+    {
+     "key": "pcr01",
+     "dataset": "Non-manifold ABC",
+     "id": "00014452_55263057b8f440a0bb50b260_trimesh_017+00015750_bca56983eee140db9aa4c9a1_trimesh_091",
+     "cam": [
+      0.0536,
+      0.075,
+      2.2035
+     ],
+     "files": {
+      "Ours": "pcr/pcr01/Ours.glb",
+      "SALS": "pcr/pcr01/SALS.glb",
+      "PrimitiveUDF": "pcr/pcr01/PrimitiveUDF.glb",
+      "UNDC": "pcr/pcr01/UNDC.glb",
+      "GeoUDF": "pcr/pcr01/GeoUDF.glb",
+      "LoSF-UDF": "pcr/pcr01/LoSF-UDF.glb",
+      "POCO": "pcr/pcr01/POCO.glb",
+      "GIFS": "pcr/pcr01/GIFS.glb",
+      "CAP-UDF": "pcr/pcr01/CAP-UDF.glb",
+      "GT": "pcr/pcr01/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 241662,
+       "faces_web": 241662,
+       "decimated": false,
+       "kb_web": 1003.8,
+       "err_mean": 0.00042046132164517605
+      },
+      "SALS": {
+       "faces": 438988,
+       "faces_web": 300000,
+       "decimated": true,
+       "kb_web": 1287.5,
+       "err_mean": 0.0005623044788074053
+      },
+      "PrimitiveUDF": {
+       "faces": 236530,
+       "faces_web": 236527,
+       "decimated": false,
+       "kb_web": 945.7,
+       "err_mean": 0.0005222198226263248
+      },
+      "UNDC": {
+       "faces": 249202,
+       "faces_web": 249202,
+       "decimated": false,
+       "kb_web": 1048.3,
+       "err_mean": 0.0006660944868725553
+      },
+      "GeoUDF": {
+       "faces": 187423,
+       "faces_web": 187423,
+       "decimated": false,
+       "kb_web": 851.8,
+       "err_mean": 0.0011010208722401036
+      },
+      "LoSF-UDF": {
+       "faces": 474882,
+       "faces_web": 299999,
+       "decimated": true,
+       "kb_web": 1277.1,
+       "err_mean": 0.0029639798807298916
+      },
+      "POCO": {
+       "faces": 309308,
+       "faces_web": 300000,
+       "decimated": true,
+       "kb_web": 1189.5,
+       "err_mean": 0.020715616674991756
+      },
+      "GIFS": {
+       "faces": 279937,
+       "faces_web": 279937,
+       "decimated": false,
+       "kb_web": 1584.0,
+       "err_mean": 0.0030738649623543095
+      },
+      "CAP-UDF": {
+       "faces": 250743,
+       "faces_web": 250743,
+       "decimated": false,
+       "kb_web": 1146.9,
+       "err_mean": 0.0022238821640400497
+      },
+      "GT": {
+       "faces": 10106,
+       "faces_web": 10106,
+       "decimated": false,
+       "kb_web": 39.1
+      }
+     }
+    },
+    {
+     "key": "pcr02",
+     "dataset": "Non-manifold ABC",
+     "id": "00019908_f97c002abbfe448d8111d962_trimesh_003+00993520_252f32a9edf1094f9b436c94_trimesh_000",
+     "cam": [
+      0.0071,
+      -0.0092,
+      2.0435
+     ],
+     "files": {
+      "Ours": "pcr/pcr02/Ours.glb",
+      "SALS": "pcr/pcr02/SALS.glb",
+      "PrimitiveUDF": "pcr/pcr02/PrimitiveUDF.glb",
+      "UNDC": "pcr/pcr02/UNDC.glb",
+      "GeoUDF": "pcr/pcr02/GeoUDF.glb",
+      "LoSF-UDF": "pcr/pcr02/LoSF-UDF.glb",
+      "POCO": "pcr/pcr02/POCO.glb",
+      "GIFS": "pcr/pcr02/GIFS.glb",
+      "CAP-UDF": "pcr/pcr02/CAP-UDF.glb",
+      "GT": "pcr/pcr02/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 148672,
+       "faces_web": 148672,
+       "decimated": false,
+       "kb_web": 609.9,
+       "err_mean": 0.00022830428699849832
+      },
+      "SALS": {
+       "faces": 280140,
+       "faces_web": 277215,
+       "decimated": false,
+       "kb_web": 1096.6,
+       "err_mean": 0.0002969609184006563
+      },
+      "PrimitiveUDF": {
+       "faces": 148441,
+       "faces_web": 148441,
+       "decimated": false,
+       "kb_web": 579.6,
+       "err_mean": 0.0003871230036130741
+      },
+      "UNDC": {
+       "faces": 151878,
+       "faces_web": 151878,
+       "decimated": false,
+       "kb_web": 633.9,
+       "err_mean": 0.0004494048570774772
+      },
+      "GeoUDF": {
+       "faces": 115220,
+       "faces_web": 115220,
+       "decimated": false,
+       "kb_web": 497.9,
+       "err_mean": 0.0005302752660270076
+      },
+      "LoSF-UDF": {
+       "faces": 291736,
+       "faces_web": 291645,
+       "decimated": false,
+       "kb_web": 1139.2,
+       "err_mean": 0.0010317149231642423
+      },
+      "POCO": {
+       "faces": 228730,
+       "faces_web": 228728,
+       "decimated": false,
+       "kb_web": 877.3,
+       "err_mean": 0.052034529480832425
+      },
+      "GIFS": {
+       "faces": 181422,
+       "faces_web": 181422,
+       "decimated": false,
+       "kb_web": 1041.2,
+       "err_mean": 0.0027046045755035357
+      },
+      "CAP-UDF": {
+       "faces": 155928,
+       "faces_web": 155928,
+       "decimated": false,
+       "kb_web": 677.5,
+       "err_mean": 0.0009132564966261496
+      },
+      "GT": {
+       "faces": 31572,
+       "faces_web": 31572,
+       "decimated": false,
+       "kb_web": 103.0
+      }
+     }
+    },
+    {
+     "key": "pcr03",
+     "dataset": "Thingi10K",
+     "id": "98195",
+     "cam": [
+      -0.0055,
+      0.0084,
+      2.3908
+     ],
+     "files": {
+      "Ours": "pcr/pcr03/Ours.glb",
+      "SALS": "pcr/pcr03/SALS.glb",
+      "PrimitiveUDF": "pcr/pcr03/PrimitiveUDF.glb",
+      "UNDC": "pcr/pcr03/UNDC.glb",
+      "GeoUDF": "pcr/pcr03/GeoUDF.glb",
+      "LoSF-UDF": "pcr/pcr03/LoSF-UDF.glb",
+      "POCO": "pcr/pcr03/POCO.glb",
+      "GIFS": "pcr/pcr03/GIFS.glb",
+      "CAP-UDF": "pcr/pcr03/CAP-UDF.glb",
+      "GT": "pcr/pcr03/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 42022,
+       "faces_web": 42022,
+       "decimated": false,
+       "kb_web": 171.5,
+       "err_mean": 0.00027208452264198033
+      },
+      "SALS": {
+       "faces": 81344,
+       "faces_web": 80748,
+       "decimated": false,
+       "kb_web": 317.5,
+       "err_mean": 0.000263717989561633
+      },
+      "PrimitiveUDF": {
+       "faces": 41932,
+       "faces_web": 41932,
+       "decimated": false,
+       "kb_web": 163.5,
+       "err_mean": 0.0003196868422836698
+      },
+      "UNDC": {
+       "faces": 43004,
+       "faces_web": 43004,
+       "decimated": false,
+       "kb_web": 180.0,
+       "err_mean": 0.000593149173923813
+      },
+      "GeoUDF": {
+       "faces": 31794,
+       "faces_web": 31794,
+       "decimated": false,
+       "kb_web": 135.7,
+       "err_mean": 0.0004003745609452279
+      },
+      "LoSF-UDF": {
+       "faces": 73944,
+       "faces_web": 73625,
+       "decimated": false,
+       "kb_web": 290.7,
+       "err_mean": 0.0011456481747009327
+      },
+      "POCO": {
+       "faces": 171724,
+       "faces_web": 171722,
+       "decimated": false,
+       "kb_web": 633.6,
+       "err_mean": 0.0018523683486842087
+      },
+      "GIFS": {
+       "faces": 58951,
+       "faces_web": 58951,
+       "decimated": false,
+       "kb_web": 334.2,
+       "err_mean": 0.0035748571390720628
+      },
+      "CAP-UDF": {
+       "faces": 132661,
+       "faces_web": 132661,
+       "decimated": false,
+       "kb_web": 516.1,
+       "err_mean": 0.0017939352511755445
+      },
+      "GT": {
+       "faces": 15488,
+       "faces_web": 15487,
+       "decimated": false,
+       "kb_web": 51.9
+      }
+     }
+    },
+    {
+     "key": "pcr04",
+     "dataset": "Thingi10K",
+     "id": "370518",
+     "cam": [
+      -0.0227,
+      -0.0009,
+      2.9903
+     ],
+     "files": {
+      "Ours": "pcr/pcr04/Ours.glb",
+      "SALS": "pcr/pcr04/SALS.glb",
+      "PrimitiveUDF": "pcr/pcr04/PrimitiveUDF.glb",
+      "UNDC": "pcr/pcr04/UNDC.glb",
+      "GeoUDF": "pcr/pcr04/GeoUDF.glb",
+      "LoSF-UDF": "pcr/pcr04/LoSF-UDF.glb",
+      "POCO": "pcr/pcr04/POCO.glb",
+      "GIFS": "pcr/pcr04/GIFS.glb",
+      "CAP-UDF": "pcr/pcr04/CAP-UDF.glb",
+      "GT": "pcr/pcr04/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 19898,
+       "faces_web": 19898,
+       "decimated": false,
+       "kb_web": 86.8,
+       "err_mean": 0.0005239007669883972
+      },
+      "SALS": {
+       "faces": 40208,
+       "faces_web": 39775,
+       "decimated": false,
+       "kb_web": 165.3,
+       "err_mean": 0.00044286504676983407
+      },
+      "PrimitiveUDF": {
+       "faces": 19848,
+       "faces_web": 19848,
+       "decimated": false,
+       "kb_web": 82.3,
+       "err_mean": 0.0005078105740642615
+      },
+      "UNDC": {
+       "faces": 21062,
+       "faces_web": 21062,
+       "decimated": false,
+       "kb_web": 89.8,
+       "err_mean": 0.0007389361832719825
+      },
+      "GeoUDF": {
+       "faces": 15932,
+       "faces_web": 15932,
+       "decimated": false,
+       "kb_web": 71.4,
+       "err_mean": 0.0006970512179520445
+      },
+      "LoSF-UDF": {
+       "faces": 40944,
+       "faces_web": 40924,
+       "decimated": false,
+       "kb_web": 176.9,
+       "err_mean": 0.00207393916458922
+      },
+      "POCO": {
+       "faces": 85998,
+       "faces_web": 85996,
+       "decimated": false,
+       "kb_web": 323.6,
+       "err_mean": 0.0011387271972494765
+      },
+      "GIFS": {
+       "faces": 30819,
+       "faces_web": 30819,
+       "decimated": false,
+       "kb_web": 172.3,
+       "err_mean": 0.006999849167155374
+      },
+      "CAP-UDF": {
+       "faces": 107747,
+       "faces_web": 107743,
+       "decimated": false,
+       "kb_web": 459.5,
+       "err_mean": 0.0025770826516835327
+      },
+      "GT": {
+       "faces": 48990,
+       "faces_web": 48990,
+       "decimated": false,
+       "kb_web": 157.2
+      }
+     }
+    },
+    {
+     "key": "pcr05",
+     "dataset": "Thin Thingi10K",
+     "id": "58111",
+     "cam": [
+      -0.0032,
+      0.0058,
+      2.2729
+     ],
+     "files": {
+      "Ours": "pcr/pcr05/Ours.glb",
+      "SALS": "pcr/pcr05/SALS.glb",
+      "PrimitiveUDF": "pcr/pcr05/PrimitiveUDF.glb",
+      "UNDC": "pcr/pcr05/UNDC.glb",
+      "GeoUDF": "pcr/pcr05/GeoUDF.glb",
+      "LoSF-UDF": "pcr/pcr05/LoSF-UDF.glb",
+      "POCO": "pcr/pcr05/POCO.glb",
+      "GIFS": "pcr/pcr05/GIFS.glb",
+      "CAP-UDF": "pcr/pcr05/CAP-UDF.glb",
+      "GT": "pcr/pcr05/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 94140,
+       "faces_web": 94140,
+       "decimated": false,
+       "kb_web": 386.6,
+       "err_mean": 0.00035949660550555905
+      },
+      "SALS": {
+       "faces": 177700,
+       "faces_web": 173820,
+       "decimated": false,
+       "kb_web": 705.1,
+       "err_mean": 0.0007950643211046567
+      },
+      "PrimitiveUDF": {
+       "faces": 92598,
+       "faces_web": 92596,
+       "decimated": false,
+       "kb_web": 366.8,
+       "err_mean": 0.0003713675165566012
+      },
+      "UNDC": {
+       "faces": 95144,
+       "faces_web": 95144,
+       "decimated": false,
+       "kb_web": 387.2,
+       "err_mean": 0.0006004174631119284
+      },
+      "GeoUDF": {
+       "faces": 75309,
+       "faces_web": 75309,
+       "decimated": false,
+       "kb_web": 327.6,
+       "err_mean": 0.0009406278459887025
+      },
+      "LoSF-UDF": {
+       "faces": 189168,
+       "faces_web": 188879,
+       "decimated": false,
+       "kb_web": 785.0,
+       "err_mean": 0.00244985721475525
+      },
+      "POCO": {
+       "faces": 403474,
+       "faces_web": 300000,
+       "decimated": true,
+       "kb_web": 1196.4,
+       "err_mean": 0.005036603408416203
+      },
+      "GIFS": {
+       "faces": 116004,
+       "faces_web": 116004,
+       "decimated": false,
+       "kb_web": 595.1,
+       "err_mean": 0.0038370664274248027
+      },
+      "CAP-UDF": {
+       "faces": 261245,
+       "faces_web": 261245,
+       "decimated": false,
+       "kb_web": 1093.1,
+       "err_mean": 0.0020401986145149095
+      },
+      "GT": {
+       "faces": 12808,
+       "faces_web": 12808,
+       "decimated": false,
+       "kb_web": 46.5
+      }
+     }
+    },
+    {
+     "key": "pcr06",
+     "dataset": "Thin Thingi10K",
+     "id": "579370",
+     "cam": [
+      0.0158,
+      0.0042,
+      2.7865
+     ],
+     "files": {
+      "Ours": "pcr/pcr06/Ours.glb",
+      "SALS": "pcr/pcr06/SALS.glb",
+      "PrimitiveUDF": "pcr/pcr06/PrimitiveUDF.glb",
+      "UNDC": "pcr/pcr06/UNDC.glb",
+      "GeoUDF": "pcr/pcr06/GeoUDF.glb",
+      "LoSF-UDF": "pcr/pcr06/LoSF-UDF.glb",
+      "POCO": "pcr/pcr06/POCO.glb",
+      "GIFS": "pcr/pcr06/GIFS.glb",
+      "CAP-UDF": "pcr/pcr06/CAP-UDF.glb",
+      "GT": "pcr/pcr06/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 34186,
+       "faces_web": 34186,
+       "decimated": false,
+       "kb_web": 141.4,
+       "err_mean": 0.00042260784153826917
+      },
+      "SALS": {
+       "faces": 61512,
+       "faces_web": 60003,
+       "decimated": false,
+       "kb_web": 253.9,
+       "err_mean": 0.000600871945271194
+      },
+      "PrimitiveUDF": {
+       "faces": 24054,
+       "faces_web": 24054,
+       "decimated": false,
+       "kb_web": 103.9,
+       "err_mean": 0.0005503925900832531
+      },
+      "UNDC": {
+       "faces": 34710,
+       "faces_web": 34710,
+       "decimated": false,
+       "kb_web": 143.8,
+       "err_mean": 0.000760487111859072
+      },
+      "GeoUDF": {
+       "faces": 23410,
+       "faces_web": 23410,
+       "decimated": false,
+       "kb_web": 115.5,
+       "err_mean": 0.0013074305185101951
+      },
+      "LoSF-UDF": {
+       "faces": 54076,
+       "faces_web": 54050,
+       "decimated": false,
+       "kb_web": 226.7,
+       "err_mean": 0.0014665142525012841
+      },
+      "POCO": {
+       "faces": 141760,
+       "faces_web": 141760,
+       "decimated": false,
+       "kb_web": 524.5,
+       "err_mean": 0.0008416789550262793
+      },
+      "GIFS": {
+       "faces": 42163,
+       "faces_web": 42163,
+       "decimated": false,
+       "kb_web": 221.9,
+       "err_mean": 0.003561374176359335
+      },
+      "CAP-UDF": {
+       "faces": 309286,
+       "faces_web": 299999,
+       "decimated": true,
+       "kb_web": 1135.2,
+       "err_mean": 0.049173395472319976
+      },
+      "GT": {
+       "faces": 7578,
+       "faces_web": 7578,
+       "decimated": false,
+       "kb_web": 28.3
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "gen",
+   "title": "Garments & indoor scenes",
+   "ours": "Ours",
+   "methods": [
+    {
+     "key": "Ours",
+     "label": "HEDGE-PCR (Ours)"
+    },
+    {
+     "key": "SALS",
+     "label": "SALS"
+    },
+    {
+     "key": "PrimitiveUDF",
+     "label": "PrimitiveUDF"
+    },
+    {
+     "key": "UNDC",
+     "label": "UNDC"
+    },
+    {
+     "key": "GeoUDF",
+     "label": "GeoUDF"
+    },
+    {
+     "key": "GT",
+     "label": "Ground Truth"
+    }
+   ],
+   "samples": [
+    {
+     "key": "gen00",
+     "dataset": "DeepFashion3D",
+     "id": "76-5",
+     "cam": [
+      0.0034,
+      -0.0182,
+      2.4256
+     ],
+     "files": {
+      "Ours": "gen/gen00/Ours.glb",
+      "SALS": "gen/gen00/SALS.glb",
+      "PrimitiveUDF": "gen/gen00/PrimitiveUDF.glb",
+      "UNDC": "gen/gen00/UNDC.glb",
+      "GeoUDF": "gen/gen00/GeoUDF.glb",
+      "GT": "gen/gen00/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 46214,
+       "faces_web": 46214,
+       "decimated": false,
+       "kb_web": 161.6
+      },
+      "SALS": {
+       "faces": 90144,
+       "faces_web": 89328,
+       "decimated": false,
+       "kb_web": 295.0
+      },
+      "PrimitiveUDF": {
+       "faces": 46592,
+       "faces_web": 46592,
+       "decimated": false,
+       "kb_web": 153.2
+      },
+      "UNDC": {
+       "faces": 47262,
+       "faces_web": 47262,
+       "decimated": false,
+       "kb_web": 163.8
+      },
+      "GeoUDF": {
+       "faces": 37378,
+       "faces_web": 37378,
+       "decimated": false,
+       "kb_web": 130.9
+      },
+      "GT": {
+       "faces": 73152,
+       "faces_web": 73152,
+       "decimated": false,
+       "kb_web": 221.5
+      }
+     }
+    },
+    {
+     "key": "gen01",
+     "dataset": "DeepFashion3D",
+     "id": "567-1",
+     "cam": [
+      0.0095,
+      -0.0156,
+      2.7236
+     ],
+     "files": {
+      "Ours": "gen/gen01/Ours.glb",
+      "SALS": "gen/gen01/SALS.glb",
+      "PrimitiveUDF": "gen/gen01/PrimitiveUDF.glb",
+      "UNDC": "gen/gen01/UNDC.glb",
+      "GeoUDF": "gen/gen01/GeoUDF.glb",
+      "GT": "gen/gen01/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 47418,
+       "faces_web": 47418,
+       "decimated": false,
+       "kb_web": 164.0
+      },
+      "SALS": {
+       "faces": 92872,
+       "faces_web": 92128,
+       "decimated": false,
+       "kb_web": 304.6
+      },
+      "PrimitiveUDF": {
+       "faces": 47638,
+       "faces_web": 47638,
+       "decimated": false,
+       "kb_web": 155.2
+      },
+      "UNDC": {
+       "faces": 48540,
+       "faces_web": 48540,
+       "decimated": false,
+       "kb_web": 165.5
+      },
+      "GeoUDF": {
+       "faces": 37976,
+       "faces_web": 37976,
+       "decimated": false,
+       "kb_web": 132.4
+      },
+      "GT": {
+       "faces": 52800,
+       "faces_web": 52800,
+       "decimated": false,
+       "kb_web": 163.1
+      }
+     }
+    },
+    {
+     "key": "gen02",
+     "dataset": "Synthetic Rooms",
+     "id": "rooms_04_00000219",
+     "cam": [
+      0.0008,
+      0.056,
+      2.134
+     ],
+     "files": {
+      "Ours": "gen/gen02/Ours.glb",
+      "SALS": "gen/gen02/SALS.glb",
+      "PrimitiveUDF": "gen/gen02/PrimitiveUDF.glb",
+      "UNDC": "gen/gen02/UNDC.glb",
+      "GeoUDF": "gen/gen02/GeoUDF.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 85782,
+       "faces_web": 85782,
+       "decimated": false,
+       "kb_web": 288.1
+      },
+      "SALS": {
+       "faces": 398324,
+       "faces_web": 300000,
+       "decimated": true,
+       "kb_web": 959.1
+      },
+      "PrimitiveUDF": {
+       "faces": 86032,
+       "faces_web": 86021,
+       "decimated": false,
+       "kb_web": 270.0
+      },
+      "UNDC": {
+       "faces": 84042,
+       "faces_web": 84042,
+       "decimated": false,
+       "kb_web": 268.5
+      },
+      "GeoUDF": {
+       "faces": 73768,
+       "faces_web": 73768,
+       "decimated": false,
+       "kb_web": 248.8
+      }
+     }
+    },
+    {
+     "key": "gen03",
+     "dataset": "Synthetic Rooms",
+     "id": "rooms_05_00000622",
+     "cam": [
+      -0.0003,
+      0.0735,
+      2.4483
+     ],
+     "files": {
+      "Ours": "gen/gen03/Ours.glb",
+      "SALS": "gen/gen03/SALS.glb",
+      "PrimitiveUDF": "gen/gen03/PrimitiveUDF.glb",
+      "UNDC": "gen/gen03/UNDC.glb",
+      "GeoUDF": "gen/gen03/GeoUDF.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 97838,
+       "faces_web": 97838,
+       "decimated": false,
+       "kb_web": 329.6
+      },
+      "SALS": {
+       "faces": 451160,
+       "faces_web": 300000,
+       "decimated": true,
+       "kb_web": 970.8
+      },
+      "PrimitiveUDF": {
+       "faces": 96390,
+       "faces_web": 96388,
+       "decimated": false,
+       "kb_web": 306.8
+      },
+      "UNDC": {
+       "faces": 96638,
+       "faces_web": 96638,
+       "decimated": false,
+       "kb_web": 316.3
+      },
+      "GeoUDF": {
+       "faces": 80972,
+       "faces_web": 80972,
+       "decimated": false,
+       "kb_web": 282.1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "mc",
+   "title": "Mesh compression",
+   "ours": "W1",
+   "emax": 0.01,
+   "methods": [
+    {
+     "key": "W1",
+     "label": "HEDGE-MC (Ours)"
+    },
+    {
+     "key": "SIR-SNC-32",
+     "label": "SIR-SNC"
+    },
+    {
+     "key": "V-DMC",
+     "label": "V-DMC"
+    },
+    {
+     "key": "SparsePCGC",
+     "label": "SparsePCGC"
+    },
+    {
+     "key": "G-PCC",
+     "label": "G-PCC"
+    },
+    {
+     "key": "Draco",
+     "label": "Draco"
+    },
+    {
+     "key": "GT",
+     "label": "Ground Truth"
+    }
+   ],
+   "samples": [
+    {
+     "key": "mc00",
+     "dataset": "RWTT",
+     "id": "RWT071__dragon",
+     "cam": [
+      -0.0119,
+      -0.0145,
+      2.2517
+     ],
+     "files": {
+      "W1": "mc/mc00/W1.glb",
+      "SIR-SNC-32": "mc/mc00/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc00/V-DMC.glb",
+      "SparsePCGC": "mc/mc00/SparsePCGC.glb",
+      "G-PCC": "mc/mc00/G-PCC.glb",
+      "Draco": "mc/mc00/Draco.glb",
+      "GT": "mc/mc00/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 181128,
+       "faces_web": 181128,
+       "decimated": false,
+       "kb_web": 772.5,
+       "kb": 6.003,
+       "cd": 4.530373960733414,
+       "fscore": 0.6283726507260792,
+       "nc": 0.9536957795056156,
+       "setting": "R192"
+      },
+      "SIR-SNC-32": {
+       "faces": 717645,
+       "faces_web": 299999,
+       "decimated": true,
+       "kb_web": 1220.1,
+       "kb": 7.641,
+       "cd": 4.8246728256344795,
+       "fscore": 0.5848595725472763,
+       "nc": 0.9504688824734767,
+       "setting": "res0384"
+      },
+      "V-DMC": {
+       "faces": 385472,
+       "faces_web": 300000,
+       "decimated": true,
+       "kb_web": 1229.9,
+       "kb": 7.321,
+       "cd": 4.630398470908403,
+       "fscore": 0.6092146893953694,
+       "nc": 0.9406300948814978,
+       "setting": "qp44_t0005_b7"
+      },
+      "SparsePCGC": {
+       "faces": 1036147,
+       "faces_web": 299999,
+       "decimated": true,
+       "kb_web": 1212.8,
+       "kb": 6.69,
+       "cd": 5.216681398451328,
+       "fscore": 0.5728547276361383,
+       "nc": 0.933402329904438,
+       "setting": "r4"
+      },
+      "G-PCC": {
+       "faces": 157313,
+       "faces_web": 157311,
+       "decimated": false,
+       "kb_web": 691.8,
+       "kb": 9.442,
+       "cd": 6.348980125039816,
+       "fscore": 0.4188980614363797,
+       "nc": 0.8879780731632407,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 405554,
+       "faces_web": 20132,
+       "decimated": false,
+       "kb_web": 86.3,
+       "kb": 117.578,
+       "cd": 8.004456758499146,
+       "fscore": 0.22178455730984933,
+       "nc": 0.6958125091276989,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 405554,
+       "faces_web": 299999,
+       "decimated": true,
+       "kb_web": 945.7
+      }
+     }
+    },
+    {
+     "key": "mc01",
+     "dataset": "AOM",
+     "id": "candle_stick_C0-L5_deq_tri",
+     "cam": [
+      -0.0054,
+      -0.0158,
+      2.437
+     ],
+     "files": {
+      "W1": "mc/mc01/W1.glb",
+      "SIR-SNC-32": "mc/mc01/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc01/V-DMC.glb",
+      "SparsePCGC": "mc/mc01/SparsePCGC.glb",
+      "G-PCC": "mc/mc01/G-PCC.glb",
+      "Draco": "mc/mc01/Draco.glb",
+      "GT": "mc/mc01/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 83348,
+       "faces_web": 83348,
+       "decimated": false,
+       "kb_web": 376.4,
+       "kb": 2.579,
+       "cd": 4.354679957032204,
+       "fscore": 0.6673373098188466,
+       "nc": 0.9330137209377012,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 202079,
+       "faces_web": 202077,
+       "decimated": false,
+       "kb_web": 794.1,
+       "kb": 2.642,
+       "cd": 4.873829893767834,
+       "fscore": 0.5955924422555774,
+       "nc": 0.9515126823689467,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 109440,
+       "faces_web": 108722,
+       "decimated": false,
+       "kb_web": 448.1,
+       "kb": 2.756,
+       "cd": 4.729127511382103,
+       "fscore": 0.6348635728574353,
+       "nc": 0.9378956956636129,
+       "setting": "qp44_t0005_b7"
+      },
+      "SparsePCGC": {
+       "faces": 787910,
+       "faces_web": 299999,
+       "decimated": true,
+       "kb_web": 1237.5,
+       "kb": 3.414,
+       "cd": 5.458933301270008,
+       "fscore": 0.5515309089920527,
+       "nc": 0.89828771536667,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 115393,
+       "faces_web": 115393,
+       "decimated": false,
+       "kb_web": 497.9,
+       "kb": 5.306,
+       "cd": 8.051017299294472,
+       "fscore": 0.2827370774881931,
+       "nc": 0.8551940282186341,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 271800,
+       "faces_web": 12628,
+       "decimated": false,
+       "kb_web": 53.1,
+       "kb": 48.589,
+       "cd": 7.349514402449131,
+       "fscore": 0.29006387217980323,
+       "nc": 0.7366097476732885,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 271800,
+       "faces_web": 271800,
+       "decimated": false,
+       "kb_web": 815.9
+      }
+     }
+    },
+    {
+     "key": "mc02",
+     "dataset": "AOM",
+     "id": "orbiter_space_shutter_C0-L5_deq_tri",
+     "cam": [
+      -0.1623,
+      -0.0757,
+      2.7051
+     ],
+     "files": {
+      "W1": "mc/mc02/W1.glb",
+      "SIR-SNC-32": "mc/mc02/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc02/V-DMC.glb",
+      "SparsePCGC": "mc/mc02/SparsePCGC.glb",
+      "G-PCC": "mc/mc02/G-PCC.glb",
+      "Draco": "mc/mc02/Draco.glb",
+      "GT": "mc/mc02/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 58290,
+       "faces_web": 58290,
+       "decimated": false,
+       "kb_web": 259.0,
+       "kb": 1.816,
+       "cd": 4.167712293565273,
+       "fscore": 0.7253328189273492,
+       "nc": 0.8987599436848599,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 139142,
+       "faces_web": 139142,
+       "decimated": false,
+       "kb_web": 562.5,
+       "kb": 1.963,
+       "cd": 5.779356695711613,
+       "fscore": 0.6008088867172942,
+       "nc": 0.8895468353803482,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 1220736,
+       "faces_web": 282327,
+       "decimated": false,
+       "kb_web": 1196.2,
+       "kb": 17.13,
+       "cd": 4.453521687537432,
+       "fscore": 0.6639246236437698,
+       "nc": 0.839728278063496,
+       "setting": "qp44_t0005_b6_cc128"
+      },
+      "SparsePCGC": {
+       "faces": 553091,
+       "faces_web": 300000,
+       "decimated": true,
+       "kb_web": 1216.5,
+       "kb": 2.875,
+       "cd": 4.896342754364014,
+       "fscore": 0.6537560347187703,
+       "nc": 0.8701667555268084,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 77755,
+       "faces_web": 77755,
+       "decimated": false,
+       "kb_web": 351.5,
+       "kb": 3.728,
+       "cd": 6.338088773190975,
+       "fscore": 0.4594173565130414,
+       "nc": 0.8383781854021832,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 149984,
+       "faces_web": 10439,
+       "decimated": false,
+       "kb_web": 42.5,
+       "kb": 53.634,
+       "cd": 7.403593510389328,
+       "fscore": 0.31010111603759893,
+       "nc": 0.7385289475443645,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 149984,
+       "faces_web": 149984,
+       "decimated": false,
+       "kb_web": 472.8
+      }
+     }
+    },
+    {
+     "key": "mc03",
+     "dataset": "Objaverse",
+     "id": "objaverse_4e4d4126ca826066678d4ef5a81cf1125100c5d25cf171169b2ae0441ddee532",
+     "cam": [
+      0.0004,
+      0.0054,
+      2.8708
+     ],
+     "files": {
+      "W1": "mc/mc03/W1.glb",
+      "SIR-SNC-32": "mc/mc03/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc03/V-DMC.glb",
+      "SparsePCGC": "mc/mc03/SparsePCGC.glb",
+      "G-PCC": "mc/mc03/G-PCC.glb",
+      "Draco": "mc/mc03/Draco.glb",
+      "GT": "mc/mc03/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 168726,
+       "faces_web": 168726,
+       "decimated": false,
+       "kb_web": 737.0,
+       "kb": 4.724,
+       "cd": 5.289245396852493,
+       "fscore": 0.5270686259158508,
+       "nc": 0.9131565722420983,
+       "setting": "R192"
+      },
+      "SIR-SNC-32": {
+       "faces": 706726,
+       "faces_web": 300000,
+       "decimated": true,
+       "kb_web": 1231.3,
+       "kb": 6.764,
+       "cd": 5.54715795442462,
+       "fscore": 0.4840882671483871,
+       "nc": 0.9072734881575868,
+       "setting": "res0384"
+      },
+      "V-DMC": {
+       "faces": 92480,
+       "faces_web": 92288,
+       "decimated": false,
+       "kb_web": 387.1,
+       "kb": 6.311,
+       "cd": 5.679634399712086,
+       "fscore": 0.47840885214719436,
+       "nc": 0.8940801303290977,
+       "setting": "qp38_t003"
+      },
+      "SparsePCGC": {
+       "faces": 1086124,
+       "faces_web": 299999,
+       "decimated": true,
+       "kb_web": 1254.6,
+       "kb": 5.969,
+       "cd": 7.860070094466209,
+       "fscore": 0.44443139054818714,
+       "nc": 0.8667943108163032,
+       "setting": "r4"
+      },
+      "G-PCC": {
+       "faces": 160795,
+       "faces_web": 160795,
+       "decimated": false,
+       "kb_web": 697.0,
+       "kb": 7.349,
+       "cd": 6.946313660591841,
+       "fscore": 0.33591041440691816,
+       "nc": 0.8458713159463471,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 17166,
+       "faces_web": 9241,
+       "decimated": false,
+       "kb_web": 41.7,
+       "kb": 8.255,
+       "cd": 7.299238350242376,
+       "fscore": 0.3095799948317075,
+       "nc": 0.8208341899019697,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 17166,
+       "faces_web": 17166,
+       "decimated": false,
+       "kb_web": 59.9
+      }
+     }
+    },
+    {
+     "key": "mc04",
+     "dataset": "ScanNet",
+     "id": "scene0063_00",
+     "cam": [
+      -0.0082,
+      0.0651,
+      2.4329
+     ],
+     "files": {
+      "W1": "mc/mc04/W1.glb",
+      "SIR-SNC-32": "mc/mc04/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc04/V-DMC.glb",
+      "SparsePCGC": "mc/mc04/SparsePCGC.glb",
+      "G-PCC": "mc/mc04/G-PCC.glb",
+      "Draco": "mc/mc04/Draco.glb",
+      "GT": "mc/mc04/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 39988,
+       "faces_web": 39988,
+       "decimated": false,
+       "kb_web": 180.0,
+       "kb": 1.87,
+       "cd": 3.2394174486398697,
+       "fscore": 0.8796793298515013,
+       "nc": 0.9350147060717748,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 113987,
+       "faces_web": 113987,
+       "decimated": false,
+       "kb_web": 484.0,
+       "kb": 2.296,
+       "cd": 5.389961414039135,
+       "fscore": 0.6256408341318512,
+       "nc": 0.8760500585993345,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 227328,
+       "faces_web": 98183,
+       "decimated": false,
+       "kb_web": 443.8,
+       "kb": 5.96,
+       "cd": 7.090662606060505,
+       "fscore": 0.7580783943212674,
+       "nc": 0.8611804036606302,
+       "setting": "qp44_t0005_b6_cc128"
+      },
+      "SparsePCGC": {
+       "faces": 386751,
+       "faces_web": 300000,
+       "decimated": true,
+       "kb_web": 1194.4,
+       "kb": 2.73,
+       "cd": 3.9747138507664204,
+       "fscore": 0.786369110407854,
+       "nc": 0.9176729614301824,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 39855,
+       "faces_web": 39855,
+       "decimated": false,
+       "kb_web": 185.1,
+       "kb": 3.446,
+       "cd": 4.552455618977547,
+       "fscore": 0.6849831437985683,
+       "nc": 0.9093340119744063,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 143442,
+       "faces_web": 6461,
+       "decimated": false,
+       "kb_web": 32.6,
+       "kb": 41.521,
+       "cd": 7.439743727445602,
+       "fscore": 0.3193979567963815,
+       "nc": 0.7366496866470563,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 143442,
+       "faces_web": 143442,
+       "decimated": false,
+       "kb_web": 460.4
+      }
+     }
+    },
+    {
+     "key": "mc05",
+     "dataset": "ScanNet",
+     "id": "scene0526_01",
+     "cam": [
+      -0.0612,
+      0.0408,
+      2.3783
+     ],
+     "files": {
+      "W1": "mc/mc05/W1.glb",
+      "SIR-SNC-32": "mc/mc05/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc05/V-DMC.glb",
+      "SparsePCGC": "mc/mc05/SparsePCGC.glb",
+      "G-PCC": "mc/mc05/G-PCC.glb",
+      "Draco": "mc/mc05/Draco.glb",
+      "GT": "mc/mc05/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 77846,
+       "faces_web": 77846,
+       "decimated": false,
+       "kb_web": 341.1,
+       "kb": 2.679,
+       "cd": 4.138946067541838,
+       "fscore": 0.7117815513971424,
+       "nc": 0.9546034694472367,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 212770,
+       "faces_web": 212770,
+       "decimated": false,
+       "kb_web": 874.3,
+       "kb": 2.883,
+       "cd": 5.609013140201569,
+       "fscore": 0.53513878642364,
+       "nc": 0.9353009574528643,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 140864,
+       "faces_web": 97510,
+       "decimated": false,
+       "kb_web": 441.1,
+       "kb": 4.443,
+       "cd": 6.606187205761671,
+       "fscore": 0.63609886795419,
+       "nc": 0.9137111826068923,
+       "setting": "qp44_t0005_b6_cc128"
+      },
+      "SparsePCGC": {
+       "faces": 643001,
+       "faces_web": 299999,
+       "decimated": true,
+       "kb_web": 1229.1,
+       "kb": 3.465,
+       "cd": 5.93471247702837,
+       "fscore": 0.5944816240717848,
+       "nc": 0.941810496569477,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 68355,
+       "faces_web": 68355,
+       "decimated": false,
+       "kb_web": 313.8,
+       "kb": 5.212,
+       "cd": 5.671771243214607,
+       "fscore": 0.4823340831579711,
+       "nc": 0.9274611989846686,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 93311,
+       "faces_web": 11760,
+       "decimated": false,
+       "kb_web": 54.7,
+       "kb": 30.646,
+       "cd": 8.028317242860794,
+       "fscore": 0.23903631824359645,
+       "nc": 0.8202378591001327,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 93311,
+       "faces_web": 93311,
+       "decimated": false,
+       "kb_web": 308.7
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

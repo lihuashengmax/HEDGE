@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shape as Line Segments: Topology-Flexible Surface Representation and Its Applications</title>
+<meta name="description" content="SALS: an accurate, topology-flexible surface representation built on attributed line segments, with the DV-Edge representation, edge-centric convolution, and the HEDGE-PCR / HEDGE-MC frameworks for point cloud surface reconstruction and mesh compression.">
+<meta property="og:title" content="Shape as Line Segments (SALS)">
+<meta property="og:description" content="Topology-flexible surface representation and its applications to point cloud surface reconstruction and mesh compression.">
+<meta property="og:image" content="assets/img/method_1_3.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 16h24M16 4v24' stroke='%23B9C3CA' stroke-width='2'/%3E%3Cpath d='M7 25C11 10 21 8 26 7' stroke='%233D6FB6' stroke-width='2.5' fill='none'/%3E%3Ccircle cx='16' cy='12.3' r='3.2' fill='%23E89B0C'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "./assets/vendor/three/three.module.min.js",
+  "three/addons/": "./assets/vendor/three/addons/"
+} }
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <a class="nav-mark" href="#top" aria-label="Back to top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 16h24M16 4v24" stroke="currentColor" stroke-opacity=".28" stroke-width="2"/><path d="M7 25C11 10 21 8 26 7" stroke="var(--surface)" stroke-width="2.5" fill="none"/><circle cx="16" cy="12.3" r="3.2" fill="var(--segment)"/></svg>
+    <span>SALS</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#abstract">Abstract</a>
+    <a href="#representation">Representation</a>
+    <a href="#network">Network</a>
+    <a href="#explore">Explore meshes</a>
+    <a href="#results">Results</a>
+    <a href="#citation">Citation</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============================== HERO ============================== -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="venue">Journal extension of SALS (ICLR 2025) &nbsp;/&nbsp; under review at IEEE TPAMI</p>
+    <h1>Shape as<br>Line Segments</h1>
+    <p class="subtitle">Topology-flexible surface representation and its applications</p>
+
+    <ul class="authors">
+      <li><a href="#">Kun Guo</a></li>
+      <li><a href="#">Siyu Ren</a></li>
+      <li><a href="#">Jianqiang Wang</a></li>
+      <li><a href="#">Yuming Zhao</a></li>
+      <li><a href="#">Junhui Hou</a><sup title="Corresponding author">✉</sup></li>
+    </ul>
+    <p class="affil">Department of Computer Science, City University of Hong Kong</p>
+
+    <div class="links">
+      <a class="btn btn-primary" href="#" data-todo="arXiv link">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2h7l4 4v12H5z M12 2v4h4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Paper</a>
+      <a class="btn" href="#" data-todo="GitHub repository">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 6 3 10l4 4M13 6l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>Code</a>
+      <a class="btn" href="#explore">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2 17 6v8l-7 4-7-4V6z M3 6l7 4 7-4 M10 10v8" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Interactive results</a>
+      <a class="btn" href="#" data-todo="conference paper link (ICLR 2025)">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4h12v12H4z M7 8h6 M7 11h6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Conference version</a>
+    </div>
+  </div>
+
+  <figure class="hero-demo">
+    <canvas id="lsf" aria-label="Animated 2D line segment field: grid edges that cross a curve record an intersection, and dual vertices joined across those edges trace the extracted surface."></canvas>
+    <figcaption>
+      <div class="layer-toggles" role="group" aria-label="Show layers">
+        <button type="button" class="lt" data-layer="surface" aria-pressed="true"><i class="sw sw-surface"></i>Surface</button>
+        <button type="button" class="lt" data-layer="segments" aria-pressed="true"><i class="sw sw-segment"></i>Crossed edges</button>
+        <button type="button" class="lt" data-layer="mesh" aria-pressed="true"><i class="sw sw-mesh"></i>Extracted surface</button>
+      </div>
+      <p>A 2D line segment field, live. Every grid edge that crosses the surface stores an intersection flag and ratio; joining the dual vertices across those edges recovers the surface, open ends and thin gaps included. Move the pointer to push the shape around.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ============================== ABSTRACT ============================== -->
+<section class="block" id="abstract">
+  <h2 class="side">Abstract</h2>
+  <div class="body prose">
+    <p class="lede">Distance fields measure how far a point is from the <em>closest</em> surface. When a surface is extracted from them, that closest surface is not always the one crossing the cube edge being interpolated, and the gradient is ill-defined exactly where two surfaces are equidistant. Both errors show up as distorted geometry.</p>
+    <p>We propose Shape as Line Segments (SALS), an accurate and efficient geometry representation built on attributed line segments that handles <em>arbitrary</em> structures. A differentiable <em>Line Segment Field</em> (LSF) captures the spatial relationship between line segments and the surface: each segment carries an intersection flag and a ratio, from which an edge-based dual contouring extracts the surface. Anchoring the LSF to a grid gives the <em>regularly structured line segment field</em> and, from it, the compact Dual Vertex–Edge (DV-Edge) representation, a sparse, grid-aligned form that networks can predict directly and decode into meshes efficiently.</p>
+    <p>For DV-Edge we design an edge-centric convolution operator for edge-level feature aggregation, build a Hybrid voxel-EDGE (HEDGE) decoder on top of it, and develop two frameworks: HEDGE-PCR for point cloud surface reconstruction and HEDGE-MC for mesh compression. Extensive experiments show clear gains over state-of-the-art methods on both tasks while remaining efficient.</p>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="contrib-h">
+  <h2 class="side" id="contrib-h">What is new</h2>
+  <div class="body">
+    <dl class="contrib">
+      <div><dt>Line Segment Field</dt><dd>An implicit field over line segments rather than points, with a matching edge-based dual contouring. No inside/outside, no closest-point ambiguity, so open, non-manifold and thin structures are represented as they are.</dd></div>
+      <div><dt>DV-Edge and edge-centric convolution</dt><dd>Grid-edge intersection flags plus pre-solved dual vertices on a sparse grid: 6 dimensions per cell instead of 15. An edge-centric operator aggregates features where the attributes actually live.</dd></div>
+      <div><dt>HEDGE-PCR and HEDGE-MC</dt><dd>One decoder design, two tasks: surface reconstruction from 40K-point clouds, trained on just 100 Thingi10K shapes, and neural mesh compression with a learned entropy model.</dd></div>
+    </dl>
+    <p class="note">Compared with the conference version, this paper adds DV-Edge, the edge-centric operator and modules, and the mesh compression framework.</p>
+  </div>
+</section>
+
+<!-- ============================== REPRESENTATION ============================== -->
+<section class="block" id="representation">
+  <h2 class="side">Why line segments</h2>
+  <div class="body">
+    <div class="split">
+      <figure class="plate plate-narrow">
+        <img src="assets/img/intro.webp" width="2400" height="2234" loading="lazy" alt="Four 2D diagrams comparing marching cubes, dual contouring, distance-field gradients and SALS on a grid with two nearby surfaces.">
+      </figure>
+      <div class="prose">
+        <p>Marching cubes and dual contouring place a vertex on each cube edge by interpolating the distance values at its two ends. With two surfaces close together, a distance value can describe the <em>other</em> surface, and the interpolated point lands in empty space (a). Dual contouring inherits the same error through its intersection points (b). For unsigned fields, the gradient is undefined midway between surfaces, so normals are unreliable (c).</p>
+        <p>SALS asks a different question of each edge: does this segment cross the surface, and where? The answer is exact by construction, and the normal comes from the gradient of the ratio, not of a distance (d).</p>
+        <p class="figlabel">Gray: grid vertices and edges. Blue: ground-truth surface. Orange: reconstruction. Green / red: correct / erroneous edge intersections. Pink: normals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="lsf-h">
+  <h2 class="side" id="lsf-h">Representation</h2>
+  <div class="body">
+    <figure class="plate">
+      <img src="assets/img/method_1_2.webp" width="2400" height="550" loading="lazy" alt="Line segment field attributes and surface extraction steps.">
+      <figcaption><b>Line segment field.</b> (a) intersection flag <i>o</i> and (b) ratio <i>s</i> of a query segment; (c) local geometry near the intersection; (d) solving a QEF in each cube and (e) connecting triangles across adjacent cubes.</figcaption>
+    </figure>
+    <figure class="plate">
+      <img src="assets/img/method_1_3.webp" width="2400" height="752" loading="lazy" alt="Derivation from the line segment field to the regularly structured line segment field to DV-Edge.">
+      <figcaption><b>From LSF to DV-Edge.</b> Restricting query segments to grid edges gives the regularly structured field (15 values per cell). Storing the solved dual vertex instead of raw intersections gives DV-Edge: 3 flags and one dual vertex, 6 values per cell, with no error accumulated from re-solving the QEF.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================== NETWORK ============================== -->
+<section class="block" id="network">
+  <h2 class="side">Network</h2>
+  <div class="body">
+    <figure class="plate">
+      <img src="assets/img/method_2_5.webp" width="2400" height="692" loading="lazy" alt="Encoders for point cloud reconstruction and mesh compression feeding a shared decoder.">
+      <figcaption><b>HEDGE-PCR and HEDGE-MC.</b> Task-specific encoders, one shared decoder. Voxel features are upsampled and pruned, moved to grid edges, refined by edge-centric blocks, and decoded into intersection flags and dual vertices. For compression, latent features are entropy-coded and their coordinates coded losslessly.</figcaption>
+    </figure>
+    <div class="pair">
+      <figure class="plate">
+        <img src="assets/img/method_2_3.webp" width="1081" height="730" loading="lazy" alt="Edge-centric convolution operator diagram.">
+        <figcaption><b>Edge-centric convolution.</b> Each intersected edge spawns one quad, so DV-Edge is assembled edge by edge. The operator aggregates over the 14 edges that share a cell face with <i>e</i>, in a local frame aligned with <i>e</i>, with weights shared across x-, y- and z-edges.</figcaption>
+      </figure>
+      <figure class="plate">
+        <img src="assets/img/method_2_4.webp" width="1581" height="836" loading="lazy" alt="Edge-centric block and edge intersection refinement module.">
+        <figcaption><b>Edge-centric modules.</b> (a) edge-centric block; (b) edge intersection refinement, which feeds the current decisions of neighbouring edges back in for <i>T</i> rounds to correct holes and spurious faces.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== VIEWER ============================== -->
+<section class="explore" id="explore" aria-labelledby="explore-h">
+  <div class="explore-head">
+    <h2 id="explore-h">Explore the meshes</h2>
+    <p>Every result from the paper's figures, as real geometry. Drag to orbit; all views move together. Hold <kbd>Ctrl</kbd> or <kbd>⌘</kbd> while scrolling to zoom, right-drag to pan.</p>
+  </div>
+
+  <div class="viewer" id="viewer">
+    <div class="vw-tasks" role="tablist" aria-label="Task"></div>
+    <div class="vw-samples" role="listbox" aria-label="Shape"></div>
+
+    <div class="vw-toolbar">
+      <div class="seg" role="group" aria-label="Layout">
+        <button type="button" data-mode="grid" aria-pressed="true">All methods</button>
+        <button type="button" data-mode="compare" aria-pressed="false">Split compare</button>
+      </div>
+      <div class="seg" role="group" aria-label="Shading">
+        <button type="button" data-shade="surface" aria-pressed="true">Surface</button>
+        <button type="button" data-shade="error" aria-pressed="false">Error map</button>
+        <button type="button" data-shade="wire" aria-pressed="false">Wireframe</button>
+      </div>
+      <button type="button" class="ghost" data-act="reset">Reset view</button>
+    </div>
+
+    <div class="vw-stage">
+      <canvas class="vw-canvas"></canvas>
+      <div class="vw-overlay" tabindex="0" aria-label="3D view. Drag to orbit."></div>
+      <div class="vw-hint" aria-live="polite"></div>
+    </div>
+
+    <div class="vw-foot">
+      <div class="colorbar" aria-hidden="true"><span>0</span><i></i><span class="cb-max"></span></div>
+      <p class="vw-note"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== RESULTS ============================== -->
+<section class="block" id="results">
+  <h2 class="side">Surface reconstruction</h2>
+  <div class="body">
+    <figure class="plate">
+      <img src="assets/img/pcr_1.webp" width="2400" height="2048" loading="lazy" alt="Visual comparison of point cloud surface reconstruction methods with error heatmaps.">
+      <figcaption>ABC, non-manifold ABC, Thingi10K and thin Thingi10K. Error heatmaps run from blue (lowest) to red (0.008).</figcaption>
+    </figure>
+    <figure class="plate">
+      <img src="assets/img/pcr_4.webp" width="2400" height="839" loading="lazy" alt="Reconstruction of two highly detailed statues.">
+      <figcaption>Highly detailed shapes from 2,560K input points, all methods at resolution 1024.</figcaption>
+    </figure>
+    <figure class="plate">
+      <img src="assets/img/pcr_3.webp" width="2400" height="408" loading="lazy" alt="Reconstruction of a Waymo street scene.">
+      <figcaption>Generalization to a real Waymo LiDAR scene.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="block" aria-labelledby="mc-h">
+  <h2 class="side" id="mc-h">Mesh compression</h2>
+  <div class="body">
+    <figure class="plate">
+      <img src="assets/img/meshcom_1.webp" width="2400" height="1388" loading="lazy" alt="Rate-distortion curves of mesh compression methods on four datasets.">
+      <figcaption>Rate–distortion on AOM, ScanNet, RWTT and Objaverse. Axis breaks make room for Draco's larger bitstreams.</figcaption>
+    </figure>
+    <figure class="plate">
+      <img src="assets/img/meshcom_2.webp" width="2400" height="2505" loading="lazy" alt="Visual comparison of decompressed meshes with sizes and Chamfer distances.">
+      <figcaption>Decompressed meshes annotated with compressed size and CD; error heatmaps from blue to red (0.01).</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============================== CITATION ============================== -->
+<section class="block" id="citation">
+  <h2 class="side">Citation</h2>
+  <div class="body">
+    <div class="bib">
+      <button type="button" class="copy" data-copy="#bibtex">Copy BibTeX</button>
+<pre id="bibtex"><code>@article{guo2026sals,
+  title   = {Shape as Line Segments: Topology-Flexible Surface
+             Representation and Its Applications},
+  author  = {Guo, Kun and Ren, Siyu and Wang, Jianqiang and
+             Zhao, Yuming and Hou, Junhui},
+  journal = {arXiv preprint},
+  year    = {2026}
+}
+
+@inproceedings{ren2025shape,
+  title     = {Shape as Line Segments: Accurate and Flexible
+               Implicit Surface Representation},
+  author    = {Ren, Siyu and Hou, Junhui},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025}
+}</code></pre>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>Supported in part by the Natural Science Foundation of China (62422118, 62561160155) and the Hong Kong Research Grants Council (11220426, RFS2627-1S02, N_CityU1114/25).</p>
+  <p>Contact: <a href="mailto:kunguo5-c@my.cityu.edu.hk">kunguo5-c@my.cityu.edu.hk</a></p>
+</footer>
+
+<script type="module" src="assets/js/hero.js"></script>
+<script type="module" src="assets/js/viewer.js"></script>
+<script>
+document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+  const t = document.querySelector(b.dataset.copy).innerText;
+  try { await navigator.clipboard.writeText(t); b.textContent = 'Copied'; }
+  catch { b.textContent = 'Select and copy manually'; }
+  setTimeout(() => (b.textContent = 'Copy BibTeX'), 1800);
+}));
+</script>
+</body>
+</html>

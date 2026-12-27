@@ -165,7 +165,7 @@ groups.append(g)
 # 2. garments & indoor scenes (Fig. pcr_2)
 GEN_M = [('Ours', 'HEDGE-PCR (Ours)'), ('SALS', 'SALS'), ('PrimitiveUDF', 'PrimitiveUDF'), ('UNDC', 'UNDC'), ('GeoUDF', 'GeoUDF'), ('GT', 'Ground Truth')]
 g = dict(id='gen', title='Garments & indoor scenes', ours='Ours', emax=None, maxf=MAXF, methods=GEN_M, samples=[])
-for sid, ds in [('cloth__76-5', 'DeepFashion3D'), ('cloth__567-1', 'DeepFashion3D'), ('cloth__230-1', 'DeepFashion3D'), ('cloth__385-2', 'DeepFashion3D'),
+for sid, ds in [('cloth__76-5', 'DeepFashion3D'), ('cloth__567-1', 'DeepFashion3D'),
                 ('rooms__rooms_04_00000219', 'Synthetic Rooms'), ('rooms__rooms_05_00000622', 'Synthetic Rooms'), ('rooms__rooms_04_00000165', 'Synthetic Rooms'),
                 ('rooms__rooms_05_00000567', 'Synthetic Rooms'), ('rooms__rooms_06_00000409', 'Synthetic Rooms')]:
     g['samples'].append(dict(id=sid.split('__', 1)[1], dataset=ds, files=plain_files(FR / sid / 'work', [k for k, _ in GEN_M])))

@@ -53,7 +53,7 @@ Converted from the paper's figure data in `tpami_vis` (all in each figure's came
 | Tab | Source | Shapes | Methods |
 |---|---|---|---|
 | Surface reconstruction (Fig. pcr_1) | `render/*/work/*_err.npz` | 7 | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, LoSF-UDF, POCO, GIFS, CAP-UDF, GT |
-| Garments & indoor scenes (Fig. pcr_2) | `fig_render/{cloth,rooms}__*/work/*.npz` | 4 + 5 | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, GT (garments only) |
+| Garments & indoor scenes (Fig. pcr_2) | `fig_render/{cloth,rooms}__*/work/*.npz` | 2 + 5 (230-1 and 385-2 left out) | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, GT (garments only) |
 | Detailed shapes & LiDAR (Figs. pcr_4, pcr_3) | `fig_render/detail/*`, `fig_render/waymo__banner_L45` | 3 | Ours, Ours noise-aug. (Waymo), SALS (Waymo), PrimitiveUDF, UNDC, GeoUDF, GT |
 | Mesh compression (Figs. meshcom_2/3/4) | `vis_fig5/render_view`, `vis_fig5/render`, `repr_vis/renders_final4`, `repr_vis/renders_cmp` | 15 + 4 ShapeNet + 2 Objaverse-XL | Ours (W1), SIR-SNC, SIR-SNC-32, V-DMC, SparsePCGC, G-PCC, Draco, GT |
 | Representation fidelity (Fig. meshcom_3) | `repr_vis/renders_v2/*/work/*.npz` | 2 | DV-Edge R512 / R768, TSDF R512, Points + Poisson, GT |

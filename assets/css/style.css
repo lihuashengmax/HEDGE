@@ -139,10 +139,22 @@ h1 { margin: 0; font-weight: 760; font-size: clamp(3.1rem, 7.4vw, 6.6rem); line-
 
 .viewer { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; }
 .vw-tasks { display: flex; flex-wrap: wrap; gap: 0 28px; border-bottom: 1px solid var(--rule); }
-.vw-tasks button { appearance: none; border: 0; background: none; padding: 10px 0 12px; margin-bottom: -1px; font: 600 1.0625rem var(--sans);
+.vw-tasks button { appearance: none; border: 0; background: none; padding: 10px 0 12px; margin-bottom: -1px; font: 650 1.1875rem var(--sans);
   color: var(--graphite); border-bottom: 2px solid transparent; cursor: pointer; letter-spacing: -.01em; }
 .vw-tasks button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--ink); }
 .vw-tasks button:hover { color: var(--ink); }
+.vw-subtasks { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: -2px; }
+.vw-subtasks:empty { display: none; }
+@media (max-width: 560px) {
+  .vw-tasks { flex-wrap: nowrap; overflow-x: auto; gap: 0 18px; scrollbar-width: none; }
+  .vw-tasks button { flex: 0 0 auto; font-size: .9375rem; }
+  .vw-subtasks { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .vw-subtasks button { flex: 0 0 auto; }
+}
+.vw-subtasks button { appearance: none; border: 1px solid transparent; background: none; padding: 5px 12px; border-radius: 999px;
+  font: 550 .875rem var(--sans); color: var(--graphite); cursor: pointer; }
+.vw-subtasks button:hover { color: var(--ink); border-color: var(--rule); }
+.vw-subtasks button[aria-selected="true"] { color: var(--ink); background: var(--plate); border-color: var(--ink); }
 
 .vw-samples { display: flex; gap: 10px; overflow-x: auto; padding: 4px 2px 8px; scrollbar-width: thin; }
 .vw-samples button { flex: 0 0 auto; width: 128px; padding: 0; border: 1px solid var(--rule); background: var(--plate); cursor: pointer; text-align: left;

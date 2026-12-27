@@ -1,12 +1,35 @@
 {
- "version": "202612261921",
+ "version": "202612261947",
+ "tasks": [
+  {
+   "id": "recon",
+   "title": "Point cloud reconstruction",
+   "groups": [
+    "pcr",
+    "gen",
+    "detail"
+   ]
+  },
+  {
+   "id": "comp",
+   "title": "Mesh compression",
+   "groups": [
+    "mc",
+    "repr"
+   ]
+  }
+ ],
  "groups": [
   {
    "id": "pcr",
-   "title": "Surface reconstruction",
+   "title": "ABC & Thingi10K",
    "ours": "Ours",
    "emax": 0.008,
    "methods": [
+    {
+     "key": "Input",
+     "label": "Input points"
+    },
     {
      "key": "Ours",
      "label": "HEDGE-PCR (Ours)"
@@ -59,6 +82,7 @@
       2.6411
      ],
      "files": {
+      "Input": "pcr/pcr00/Input.glb",
       "Ours": "pcr/pcr00/Ours.glb",
       "SALS": "pcr/pcr00/SALS.glb",
       "PrimitiveUDF": "pcr/pcr00/PrimitiveUDF.glb",
@@ -149,6 +173,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 30.6
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 174.4
       }
      },
      "err": true
@@ -163,6 +191,7 @@
       2.2035
      ],
      "files": {
+      "Input": "pcr/pcr01/Input.glb",
       "Ours": "pcr/pcr01/Ours.glb",
       "SALS": "pcr/pcr01/SALS.glb",
       "PrimitiveUDF": "pcr/pcr01/PrimitiveUDF.glb",
@@ -253,6 +282,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 39.1
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 183.5
       }
      },
      "err": true
@@ -267,6 +300,7 @@
       2.0435
      ],
      "files": {
+      "Input": "pcr/pcr02/Input.glb",
       "Ours": "pcr/pcr02/Ours.glb",
       "SALS": "pcr/pcr02/SALS.glb",
       "PrimitiveUDF": "pcr/pcr02/PrimitiveUDF.glb",
@@ -357,6 +391,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 103.0
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 179.9
       }
      },
      "err": true
@@ -371,6 +409,7 @@
       2.3908
      ],
      "files": {
+      "Input": "pcr/pcr03/Input.glb",
       "Ours": "pcr/pcr03/Ours.glb",
       "SALS": "pcr/pcr03/SALS.glb",
       "PrimitiveUDF": "pcr/pcr03/PrimitiveUDF.glb",
@@ -461,6 +500,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 51.9
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 170.2
       }
      },
      "err": true
@@ -475,6 +518,7 @@
       2.9903
      ],
      "files": {
+      "Input": "pcr/pcr04/Input.glb",
       "Ours": "pcr/pcr04/Ours.glb",
       "SALS": "pcr/pcr04/SALS.glb",
       "PrimitiveUDF": "pcr/pcr04/PrimitiveUDF.glb",
@@ -565,6 +609,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 157.2
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 166.3
       }
      },
      "err": true
@@ -579,6 +627,7 @@
       2.2729
      ],
      "files": {
+      "Input": "pcr/pcr05/Input.glb",
       "Ours": "pcr/pcr05/Ours.glb",
       "SALS": "pcr/pcr05/SALS.glb",
       "PrimitiveUDF": "pcr/pcr05/PrimitiveUDF.glb",
@@ -669,6 +718,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 46.5
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 179.7
       }
      },
      "err": true
@@ -683,6 +736,7 @@
       2.7865
      ],
      "files": {
+      "Input": "pcr/pcr06/Input.glb",
       "Ours": "pcr/pcr06/Ours.glb",
       "SALS": "pcr/pcr06/SALS.glb",
       "PrimitiveUDF": "pcr/pcr06/PrimitiveUDF.glb",
@@ -773,6 +827,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 28.3
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 173.1
       }
      },
      "err": true
@@ -785,6 +843,10 @@
    "ours": "Ours",
    "emax": null,
    "methods": [
+    {
+     "key": "Input",
+     "label": "Input points"
+    },
     {
      "key": "Ours",
      "label": "HEDGE-PCR (Ours)"
@@ -821,6 +883,7 @@
       2.4256
      ],
      "files": {
+      "Input": "gen/gen00/Input.glb",
       "Ours": "gen/gen00/Ours.glb",
       "SALS": "gen/gen00/SALS.glb",
       "PrimitiveUDF": "gen/gen00/PrimitiveUDF.glb",
@@ -870,6 +933,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 221.5
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 167.9
       }
      },
      "err": false
@@ -884,6 +951,7 @@
       2.7236
      ],
      "files": {
+      "Input": "gen/gen01/Input.glb",
       "Ours": "gen/gen01/Ours.glb",
       "SALS": "gen/gen01/SALS.glb",
       "PrimitiveUDF": "gen/gen01/PrimitiveUDF.glb",
@@ -933,6 +1001,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 163.1
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 168.4
       }
      },
      "err": false
@@ -947,6 +1019,7 @@
       2.134
      ],
      "files": {
+      "Input": "gen/gen04/Input.glb",
       "Ours": "gen/gen04/Ours.glb",
       "SALS": "gen/gen04/SALS.glb",
       "PrimitiveUDF": "gen/gen04/PrimitiveUDF.glb",
@@ -988,6 +1061,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 248.8
+      },
+      "Input": {
+       "points": 81967,
+       "kb_web": 336.0
       }
      },
      "err": false
@@ -1002,6 +1079,7 @@
       2.4483
      ],
      "files": {
+      "Input": "gen/gen05/Input.glb",
       "Ours": "gen/gen05/Ours.glb",
       "SALS": "gen/gen05/SALS.glb",
       "PrimitiveUDF": "gen/gen05/PrimitiveUDF.glb",
@@ -1043,6 +1121,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 282.1
+      },
+      "Input": {
+       "points": 82984,
+       "kb_web": 338.3
       }
      },
      "err": false
@@ -1057,6 +1139,7 @@
       2.1994
      ],
      "files": {
+      "Input": "gen/gen06/Input.glb",
       "Ours": "gen/gen06/Ours.glb",
       "SALS": "gen/gen06/SALS.glb",
       "PrimitiveUDF": "gen/gen06/PrimitiveUDF.glb",
@@ -1098,6 +1181,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 181.3
+      },
+      "Input": {
+       "points": 84155,
+       "kb_web": 338.0
       }
      },
      "err": false
@@ -1112,6 +1199,7 @@
       2.5712
      ],
      "files": {
+      "Input": "gen/gen07/Input.glb",
       "Ours": "gen/gen07/Ours.glb",
       "SALS": "gen/gen07/SALS.glb",
       "PrimitiveUDF": "gen/gen07/PrimitiveUDF.glb",
@@ -1153,6 +1241,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 212.1
+      },
+      "Input": {
+       "points": 78361,
+       "kb_web": 317.9
       }
      },
      "err": false
@@ -1167,6 +1259,7 @@
       2.5369
      ],
      "files": {
+      "Input": "gen/gen08/Input.glb",
       "Ours": "gen/gen08/Ours.glb",
       "SALS": "gen/gen08/SALS.glb",
       "PrimitiveUDF": "gen/gen08/PrimitiveUDF.glb",
@@ -1208,6 +1301,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 204.9
+      },
+      "Input": {
+       "points": 77656,
+       "kb_web": 316.2
       }
      },
      "err": false
@@ -1220,6 +1317,10 @@
    "ours": "Ours",
    "emax": null,
    "methods": [
+    {
+     "key": "Input",
+     "label": "Input points"
+    },
     {
      "key": "Ours",
      "label": "HEDGE-PCR (Ours)"
@@ -1260,6 +1361,7 @@
       4.0923
      ],
      "files": {
+      "Input": "detail/detail00/Input.glb",
       "Ours": "detail/detail00/Ours.glb",
       "PrimitiveUDF": "detail/detail00/PrimitiveUDF.glb",
       "UNDC": "detail/detail00/UNDC.glb",
@@ -1301,6 +1403,10 @@
        "decimated": true,
        "color": false,
        "kb_web": 3075.6
+      },
+      "Input": {
+       "points": 400000,
+       "kb_web": 3125.7
       }
      },
      "label": "Wukong",
@@ -1316,6 +1422,7 @@
       5.1209
      ],
      "files": {
+      "Input": "detail/detail01/Input.glb",
       "Ours": "detail/detail01/Ours.glb",
       "PrimitiveUDF": "detail/detail01/PrimitiveUDF.glb",
       "UNDC": "detail/detail01/UNDC.glb",
@@ -1357,6 +1464,10 @@
        "decimated": true,
        "color": false,
        "kb_web": 3043.7
+      },
+      "Input": {
+       "points": 400000,
+       "kb_web": 3125.7
       }
      },
      "label": "Loong",
@@ -1372,6 +1483,7 @@
       1.7535
      ],
      "files": {
+      "Input": "detail/detail02/Input.glb",
       "Ours": "detail/detail02/Ours.glb",
       "OursAug": "detail/detail02/OursAug.glb",
       "SALS": "detail/detail02/SALS.glb",
@@ -1413,6 +1525,10 @@
        "decimated": false,
        "color": false,
        "kb_web": 3562.2
+      },
+      "Input": {
+       "points": 400000,
+       "kb_web": 3125.7
       }
      },
      "label": "Waymo",
@@ -1422,7 +1538,7 @@
   },
   {
    "id": "mc",
-   "title": "Mesh compression",
+   "title": "Decompressed meshes",
    "ours": "W1",
    "emax": 0.01,
    "methods": [

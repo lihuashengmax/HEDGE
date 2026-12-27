@@ -153,7 +153,7 @@ MC_M = [('W1', 'HEDGE-MC (Ours)'), ('SIR-SNC', 'SIR-SNC'), ('SIR-SNC-32', 'SIR-S
 groups = []
 
 # 1. point cloud surface reconstruction (Fig. pcr_1)
-g = dict(id='pcr', title='Surface reconstruction', ours='Ours', emax=0.008, maxf=MAXF, methods=PCR_M, samples=[])
+g = dict(id='pcr', title='ABC & Thingi10K', ours='Ours', emax=0.008, maxf=MAXF, methods=PCR_M, samples=[])
 for sid, ds in [('ABC__00019203_1bcd132f82c84761b4e9851d_trimesh_001', 'ABC'),
                 ('Non-manifold_ABC__00014452_55263057b8f440a0bb50b260_trimesh_017+00015750_bca56983eee140db9aa4c9a1_trimesh_091', 'Non-manifold ABC'),
                 ('Non-manifold_ABC__00019908_f97c002abbfe448d8111d962_trimesh_003+00993520_252f32a9edf1094f9b436c94_trimesh_000', 'Non-manifold ABC'),
@@ -188,7 +188,7 @@ SN_METRICS = {  # read off renders_final4/panel.png (size KB / CD x1e-3)
     'plant': {'G-PCC': (65.38, 5.04), 'SparsePCGC': (72.47, 5.04), 'SIR-SNC': (51.93, 4.27), 'SIR-SNC-32': (43.35, 4.22), 'W1': (46.36, 4.07)},
     'mech': {'G-PCC': (35.23, 5.15), 'SparsePCGC': (77.50, 4.71), 'SIR-SNC': (40.91, 4.30), 'SIR-SNC-32': (35.58, 4.27), 'W1': (34.62, 4.10)},
 }
-g = dict(id='mc', title='Mesh compression', ours='W1', emax=0.01, maxf=MAXF, methods=MC_M, samples=[])
+g = dict(id='mc', title='Decompressed meshes', ours='W1', emax=0.01, maxf=MAXF, methods=MC_M, samples=[])
 for base in ['render_view', 'render']:
     for d in sorted((V5 / base).iterdir()):
         if not (d / 'work').is_dir(): continue
@@ -223,7 +223,8 @@ groups.append(g)
 ONLY = os.environ.get('ONLY')   # e.g. ONLY=mc,repr to rebuild some groups and keep the rest of the manifest
 old = json.loads((OUT / 'manifest.json').read_text()) if (OUT / 'manifest.json').exists() else dict(groups=[])
 old_by_id = {x['id']: x for x in old['groups']}
-manifest = dict(groups=[])
+manifest = dict(tasks=[dict(id='recon', title='Point cloud reconstruction', groups=['pcr', 'gen', 'detail']),
+                       dict(id='comp', title='Mesh compression', groups=['mc', 'repr'])], groups=[])
 for g in groups:
     if ONLY and g['id'] not in ONLY.split(',') and g['id'] in old_by_id:
         manifest['groups'].append(old_by_id[g['id']]); continue
@@ -252,5 +253,6 @@ for g in groups:
     (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=1))
 
 (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=1))
+print('Run tools/convert_inputs.py next to add the input point clouds.')
 tot = sum(p.stat().st_size for p in OUT.rglob('*.glb')) / 1e6
 print(f'TOTAL {tot:.1f} MB')

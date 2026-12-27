@@ -95,3 +95,16 @@ assets/vendor/three/     three.js r170 + addons
 assets/fonts/            Schibsted Grotesk, Source Serif 4 (OFL)
 tools/                   conversion and thumbnail scripts
 ```
+
+### Input point clouds
+
+`tools/convert_inputs.py` adds the input point cloud of each reconstruction sample as an extra view
+("Input points"). It reads `work/Input.npz` (the sphere mesh used for the paper figures), recovers the point
+centres and writes `assets/meshes/<group>/<key>/Input.glb`. The ABC/Thingi10K, garment and room inputs are
+included. The two statues and the Waymo scene are not: their `Input.npz` files are about 1.2 GB each, too large
+to copy here. To add them, run on your computer from `project_page`:
+
+    python tools/convert_inputs.py
+
+(needs numpy and gltfpack, like `convert.py`; it skips samples that already have an input view only if you
+remove nothing, so it is safe to re-run).

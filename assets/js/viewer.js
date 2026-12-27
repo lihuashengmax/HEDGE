@@ -7,13 +7,13 @@ import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 const ROOT = 'assets/meshes/';
 const root = document.getElementById('viewer');
 const $ = s => root.querySelector(s);
-const tasksEl = $('.vw-tasks'), samplesEl = $('.vw-samples'), stage = $('.vw-stage'), overlay = $('.vw-overlay');
+const tasksEl = $('.vw-tasks'), subEl = $('.vw-subtasks'), samplesEl = $('.vw-samples'), stage = $('.vw-stage'), overlay = $('.vw-overlay');
 const canvas = $('.vw-canvas'), hint = $('.vw-hint'), note = $('.vw-note'), colorbar = $('.colorbar');
 
 // Short descriptions shown under the viewer, per task. Edit freely.
 const NOTES = {
-  pcr: 'Inputs are 40K-point clouds. Under each method: Chamfer distance to the ground truth (mean of the two point-to-surface distances, 100K samples each way). Error maps use the paper\u2019s colour scale (0 to 0.008).',
-  gen: 'Models trained on 100 Thingi10K shapes, tested on DeepFashion3D garments and Synthetic Rooms scenes without fine-tuning.',
+  pcr: 'The first view is the 40K-point input. Under each method: Chamfer distance to the ground truth (mean of the two point-to-surface distances, 100K samples each way). Error maps use the paper\u2019s colour scale (0 to 0.008).',
+  gen: 'Models trained on 100 Thingi10K shapes, tested on DeepFashion3D garments and Synthetic Rooms scenes without fine-tuning. The first view is the input point cloud.',
   detail: 'Detailed statues reconstructed from 2,560K points at resolution 1024, and a Waymo LiDAR street scene. These meshes have several million faces and are simplified to 1M for the browser; SALS results for the two statues are not included here.',
   mc: 'Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3). Error maps run from 0 to 0.01 and are available for AOM, ScanNet, RWTT and Objaverse.',
   repr: 'Meshes recovered directly from each representation, without any network. Under each method: surface Chamfer distance and Chamfer distance (\u00d710\u207b\u00b3). Simplified to 1M faces for the browser.',
@@ -45,6 +45,18 @@ const matSurface = new THREE.MeshStandardMaterial({ color: SURFACE, roughness: 0
   polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
 const matError = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.8, metalness: 0, side: THREE.DoubleSide, flatShading: true,
   polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 });
+// input point clouds: round points, sized per cell in render()
+const disc = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d');
+  g.beginPath(); g.arc(32, 32, 30, 0, Math.PI * 2); g.fillStyle = '#fff'; g.fill(); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+const matPoints = new THREE.PointsMaterial({ color: 0x3D6FB6, map: disc, alphaTest: 0.5, sizeAttenuation: false, size: 2 });
+// depth cue: near points light, far points dark, so the cloud reads as a 3D shape rather than a flat silhouette
+const depthU = { uNear: { value: 2.6 }, uFar: { value: 4.6 } };
+matPoints.onBeforeCompile = sh => {
+  Object.assign(sh.uniforms, depthU);
+  sh.vertexShader = 'varying float vDepth;\n' + sh.vertexShader.replace('#include <project_vertex>', '#include <project_vertex>\n  vDepth = -mvPosition.z;');
+  sh.fragmentShader = 'uniform float uNear, uFar;\nvarying float vDepth;\n' + sh.fragmentShader.replace('#include <opaque_fragment>',
+    'float dq = clamp((vDepth - uNear) / (uFar - uNear), 0.0, 1.0);\n  outgoingLight *= mix(1.6, 0.4, dq);\n#include <opaque_fragment>');
+};
 const matWire = new THREE.MeshBasicMaterial({ color: 0x16232d, wireframe: true, transparent: true, opacity: 0.12, depthWrite: false });
 
 const controls = new OrbitControls(camera, overlay);
@@ -84,13 +96,13 @@ function load(url) {
   const entry = { mesh: null, wire: null, progress: 0, ready: false, error: false };
   cache.set(url, entry);
   loader.load(ROOT + url + (manifest?.version ? '?v=' + manifest.version : ''), gltf => {
-    let geom = null;
-    gltf.scene.traverse(o => { if (o.isMesh && !geom) geom = o.geometry; });
+    let src = null;
+    gltf.scene.traverse(o => { if ((o.isMesh || o.isPoints) && !src) src = o; });
+    const geom = src.geometry;
     geom.deleteAttribute('normal');
     // apply the node transform gltfpack may add for dequantisation
-    const src = gltf.scene.getObjectByProperty('isMesh', true);
     src.updateWorldMatrix(true, false);
-    const mesh = new THREE.Mesh(geom, matSurface);
+    const mesh = src.isPoints ? new THREE.Points(geom, matPoints) : new THREE.Mesh(geom, matSurface);
     mesh.matrixAutoUpdate = false; mesh.matrix.copy(src.matrixWorld);
     mesh.userData.hasColor = !!geom.attributes.color;
     mesh.visible = false; scene.add(mesh);
@@ -102,7 +114,7 @@ function load(url) {
 }
 
 function applyShade(entry) {
-  if (!entry.mesh) return;
+  if (!entry.mesh || entry.mesh.isPoints) return;
   const m = entry.mesh;
   m.material = shade === 'error' && m.userData.hasColor ? matError : matSurface;
   if (shade === 'wire') {
@@ -131,6 +143,7 @@ const fmt = (x, d = 2) => Number(x).toFixed(d);
 
 function metricHTML(m) {
   const info = sample.info[m] || {};
+  if (m === 'Input') return info.points >= 1e6 ? `<b>${(info.points / 1e6).toFixed(2)}M</b>points` : `<b>${Math.round(info.points / 1000)}K</b>points`;
   if (m === 'GT') return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(info.faces < 10000 ? 1 : 0)}K</b>faces`;
   if (group.id === 'mc' && info.kb != null) return `<b>${fmt(info.kb)} KB</b>CD ${fmt(info.cd)}`;
   if (group.id === 'repr' && info.scd != null) return `<b>${fmt(info.scd, 3)}</b>Surf. CD \u00b7 CD ${fmt(info.cd, 3)}`;
@@ -138,15 +151,32 @@ function metricHTML(m) {
   return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(0)}K</b>faces`;
 }
 
+const tasks = () => manifest.tasks || [{ id: 'all', title: '', groups: manifest.groups.map(g => g.id) }];
+const taskOf = gid => tasks().find(t => t.groups.includes(gid));
+const lastGroup = {};   // task id -> last sub-tab opened
+
 function buildTasks() {
   tasksEl.innerHTML = '';
-  manifest.groups.forEach(g => {
+  tasks().forEach(t => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.role = 'tab'; b.textContent = t.title; b.dataset.t = t.id;
+    b.addEventListener('click', () => selectGroup(lastGroup[t.id] || t.groups[0]));
+    tasksEl.append(b);
+  });
+}
+
+function buildSubtasks() {
+  const t = taskOf(group.id);
+  subEl.innerHTML = '';
+  t.groups.forEach(id => {
+    const g = manifest.groups.find(x => x.id === id); if (!g) return;
     const b = document.createElement('button');
     b.type = 'button'; b.role = 'tab'; b.textContent = g.title; b.dataset.g = g.id;
     b.setAttribute('aria-selected', g === group);
     b.addEventListener('click', () => selectGroup(g.id));
-    tasksEl.append(b);
+    subEl.append(b);
   });
+  tasksEl.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t.id));
 }
 
 function buildSamples() {
@@ -189,7 +219,7 @@ function buildCells() {
   } else {
     const avail = group.methods.filter(m => sample.files[m.key]);
     if (!pair.l || !sample.files[pair.l]) pair.l = group.ours;
-    if (!pair.r || !sample.files[pair.r] || pair.r === pair.l) pair.r = avail.find(m => m.key !== pair.l && m.key !== 'GT')?.key || 'GT';
+    if (!pair.r || !sample.files[pair.r] || pair.r === pair.l) pair.r = avail.find(m => m.key !== pair.l && m.key !== 'GT' && m.key !== 'Input')?.key || 'GT';
     const el = document.createElement('div'); el.className = 'vw-cell';
     const opts = sel => avail.map(m => `<option value="${m.key}"${m.key === sel ? ' selected' : ''}>${m.label}</option>`).join('');
     el.innerHTML = `
@@ -255,7 +285,8 @@ function refreshCells() {
 // ---------- selection ----------
 function selectGroup(id) {
   group = manifest.groups.find(g => g.id === id);
-  tasksEl.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.g === id));
+  lastGroup[taskOf(id).id] = id;
+  buildSubtasks();
   pair = { l: null, r: null };
   colorbar.querySelector('.cb-max').textContent = group.emax ?? '';
   const anyDec = group.id !== 'detail' && group.id !== 'repr' && group.samples.some(s => Object.values(s.info).some(i => i.decimated));
@@ -298,6 +329,14 @@ function sizeRenderer() {
   }
 }
 
+// point size in drawing-buffer pixels: grows with the cell and with zoom, shrinks for denser clouds
+function pointSize(h) {
+  const d = camera.position.distanceTo(controls.target); depthU.uNear.value = d - 1; depthU.uFar.value = d + 1;
+  const n = sample.info.Input?.points || 40000;
+  const zoom = 3.6 / Math.max(camera.position.distanceTo(controls.target), 0.4);
+  return THREE.MathUtils.clamp(h * renderer.getPixelRatio() / 320 * Math.sqrt(40000 / n) * Math.sqrt(zoom), 1, 6);
+}
+
 function showOnly(url) {
   cache.forEach((e, u) => {
     const on = u === url && e.ready;
@@ -318,13 +357,14 @@ function render() {
       const x = r.left - sr.left, y = H - (r.bottom - sr.top), w = r.width, h = r.height;
       camera.aspect = w / h; camera.updateProjectionMatrix();
       renderer.setViewport(x, y, w, h); renderer.setScissor(x, y, w, h);
+      matPoints.size = pointSize(h);
       showOnly(sample.files[c.method]); renderer.render(scene, camera);
     }
   } else if (cells[0]) {
     const r = cells[0].el.getBoundingClientRect();
     const x = r.left - sr.left, y = H - (r.bottom - sr.top), w = r.width, h = r.height;
     camera.aspect = w / h; camera.updateProjectionMatrix();
-    renderer.setViewport(x, y, w, h);
+    renderer.setViewport(x, y, w, h); matPoints.size = pointSize(h);
     const sx = Math.round(w * split);
     renderer.setScissor(x, y, sx, h); showOnly(sample.files[pair.l]); renderer.render(scene, camera);
     renderer.setScissor(x + sx, y, w - sx, h); showOnly(sample.files[pair.r]); renderer.render(scene, camera);
@@ -355,7 +395,7 @@ fetch(ROOT + 'manifest.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r
 // Used by tools/make_thumbs.mjs to render sample thumbnails.
 window.__salsThumb = async (gid, k, size = 256) => {
   const g = manifest.groups.find(x => x.id === gid), s = g.samples.find(x => x.key === k);
-  const m = s.files.GT ? 'GT' : s.files[g.ours] ? g.ours : Object.keys(s.files)[0];
+  const m = s.files.GT ? 'GT' : s.files[g.ours] ? g.ours : Object.keys(s.files).find(k => k !== 'Input');
   const e = load(s.files[m]);
   while (!e.ready) await new Promise(r => setTimeout(r, 50));
   const c = new THREE.Vector3().fromArray(s.cam);

@@ -1,4 +1,5 @@
 {
+ "version": "202612261912",
  "groups": [
   {
    "id": "pcr",
@@ -76,7 +77,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 189.8,
-       "err_mean": 0.00027537458749668156
+       "cd": 0.00022633126804428075
       },
       "SALS": {
        "faces": 88768,
@@ -84,7 +85,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 353.5,
-       "err_mean": 0.0003213305085794661
+       "cd": 0.00035117308700222317
       },
       "PrimitiveUDF": {
        "faces": 46341,
@@ -92,7 +93,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 185.8,
-       "err_mean": 0.00039535968940998913
+       "cd": 0.0005671631451952048
       },
       "UNDC": {
        "faces": 47580,
@@ -100,7 +101,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 196.1,
-       "err_mean": 0.0005246722194064289
+       "cd": 0.00047705560820542525
       },
       "GeoUDF": {
        "faces": 36702,
@@ -108,7 +109,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 159.8,
-       "err_mean": 0.0004846255715929416
+       "cd": 0.0005558537950569118
       },
       "LoSF-UDF": {
        "faces": 94588,
@@ -116,7 +117,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 387.1,
-       "err_mean": 0.001047315498736092
+       "cd": 0.001657137813308071
       },
       "POCO": {
        "faces": 46160,
@@ -124,7 +125,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 188.2,
-       "err_mean": 0.0007106285452956863
+       "cd": 0.000755196434319477
       },
       "GIFS": {
        "faces": 59477,
@@ -132,7 +133,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 339.0,
-       "err_mean": 0.0028551257475147203
+       "cd": 0.0020963352282766046
       },
       "CAP-UDF": {
        "faces": 258765,
@@ -140,7 +141,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 1044.3,
-       "err_mean": 0.049855552172658774
+       "cd": 0.02515255935641851
       },
       "GT": {
        "faces": 8054,
@@ -180,7 +181,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 1003.8,
-       "err_mean": 0.00042046132164517605
+       "cd": 0.0003955798534469892
       },
       "SALS": {
        "faces": 438988,
@@ -188,7 +189,7 @@
        "decimated": true,
        "color": true,
        "kb_web": 1287.5,
-       "err_mean": 0.0005623044788074053
+       "cd": 0.0006156904125846933
       },
       "PrimitiveUDF": {
        "faces": 236530,
@@ -196,7 +197,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 945.7,
-       "err_mean": 0.0005222198226263248
+       "cd": 0.0005639987599314584
       },
       "UNDC": {
        "faces": 249202,
@@ -204,7 +205,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 1048.3,
-       "err_mean": 0.0006660944868725553
+       "cd": 0.000580005067013326
       },
       "GeoUDF": {
        "faces": 187423,
@@ -212,7 +213,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 851.8,
-       "err_mean": 0.0011010208722401036
+       "cd": 0.0009236869538276192
       },
       "LoSF-UDF": {
        "faces": 474882,
@@ -220,7 +221,7 @@
        "decimated": true,
        "color": true,
        "kb_web": 1277.1,
-       "err_mean": 0.0029639798807298916
+       "cd": 0.001733304251589512
       },
       "POCO": {
        "faces": 309308,
@@ -228,7 +229,7 @@
        "decimated": true,
        "color": true,
        "kb_web": 1189.5,
-       "err_mean": 0.020715616674991756
+       "cd": 0.011372371135766399
       },
       "GIFS": {
        "faces": 279937,
@@ -236,7 +237,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 1584.0,
-       "err_mean": 0.0030738649623543095
+       "cd": 0.002112454027236495
       },
       "CAP-UDF": {
        "faces": 250743,
@@ -244,7 +245,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 1146.9,
-       "err_mean": 0.0022238821640400497
+       "cd": 0.001587455673364073
       },
       "GT": {
        "faces": 10106,
@@ -284,7 +285,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 609.9,
-       "err_mean": 0.00022830428699849832
+       "cd": 0.0002099510218124822
       },
       "SALS": {
        "faces": 280140,
@@ -292,7 +293,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 1096.6,
-       "err_mean": 0.0002969609184006563
+       "cd": 0.00038438541101048514
       },
       "PrimitiveUDF": {
        "faces": 148441,
@@ -300,7 +301,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 579.6,
-       "err_mean": 0.0003871230036130741
+       "cd": 0.0003906517862890186
       },
       "UNDC": {
        "faces": 151878,
@@ -308,7 +309,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 633.9,
-       "err_mean": 0.0004494048570774772
+       "cd": 0.00042594587432090973
       },
       "GeoUDF": {
        "faces": 115220,
@@ -316,7 +317,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 497.9,
-       "err_mean": 0.0005302752660270076
+       "cd": 0.0004950169691221889
       },
       "LoSF-UDF": {
        "faces": 291736,
@@ -324,7 +325,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 1139.2,
-       "err_mean": 0.0010317149231642423
+       "cd": 0.0008409868556831641
       },
       "POCO": {
        "faces": 228730,
@@ -332,7 +333,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 877.3,
-       "err_mean": 0.052034529480832425
+       "cd": 0.02766154557336982
       },
       "GIFS": {
        "faces": 181422,
@@ -340,7 +341,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 1041.2,
-       "err_mean": 0.0027046045755035357
+       "cd": 0.0020881267665580866
       },
       "CAP-UDF": {
        "faces": 155928,
@@ -348,7 +349,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 677.5,
-       "err_mean": 0.0009132564966261496
+       "cd": 0.0008108947991636211
       },
       "GT": {
        "faces": 31572,
@@ -388,7 +389,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 171.5,
-       "err_mean": 0.00027208452264198033
+       "cd": 0.0001872527211619433
       },
       "SALS": {
        "faces": 81344,
@@ -396,7 +397,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 317.5,
-       "err_mean": 0.000263717989561633
+       "cd": 0.00025441504263341597
       },
       "PrimitiveUDF": {
        "faces": 41932,
@@ -404,7 +405,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 163.5,
-       "err_mean": 0.0003196868422836698
+       "cd": 0.0003896660375277687
       },
       "UNDC": {
        "faces": 43004,
@@ -412,7 +413,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 180.0,
-       "err_mean": 0.000593149173923813
+       "cd": 0.0005153188116791617
       },
       "GeoUDF": {
        "faces": 31794,
@@ -420,7 +421,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 135.7,
-       "err_mean": 0.0004003745609452279
+       "cd": 0.0004721659915553751
       },
       "LoSF-UDF": {
        "faces": 73944,
@@ -428,7 +429,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 290.7,
-       "err_mean": 0.0011456481747009327
+       "cd": 0.0028625237131728433
       },
       "POCO": {
        "faces": 171724,
@@ -436,7 +437,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 633.6,
-       "err_mean": 0.0018523683486842087
+       "cd": 0.001677283168516158
       },
       "GIFS": {
        "faces": 58951,
@@ -444,7 +445,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 334.2,
-       "err_mean": 0.0035748571390720628
+       "cd": 0.002385771670034749
       },
       "CAP-UDF": {
        "faces": 132661,
@@ -452,7 +453,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 516.1,
-       "err_mean": 0.0017939352511755445
+       "cd": 0.0012903252296979442
       },
       "GT": {
        "faces": 15488,
@@ -492,7 +493,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 86.8,
-       "err_mean": 0.0005239007669883972
+       "cd": 0.0003439564243256785
       },
       "SALS": {
        "faces": 40208,
@@ -500,7 +501,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 165.3,
-       "err_mean": 0.00044286504676983407
+       "cd": 0.0003988391322491323
       },
       "PrimitiveUDF": {
        "faces": 19848,
@@ -508,7 +509,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 82.3,
-       "err_mean": 0.0005078105740642615
+       "cd": 0.0009235564523449425
       },
       "UNDC": {
        "faces": 21062,
@@ -516,7 +517,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 89.8,
-       "err_mean": 0.0007389361832719825
+       "cd": 0.0006538460243598703
       },
       "GeoUDF": {
        "faces": 15932,
@@ -524,7 +525,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 71.4,
-       "err_mean": 0.0006970512179520445
+       "cd": 0.0009826761321273488
       },
       "LoSF-UDF": {
        "faces": 40944,
@@ -532,7 +533,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 176.9,
-       "err_mean": 0.00207393916458922
+       "cd": 0.0020116770738045904
       },
       "POCO": {
        "faces": 85998,
@@ -540,7 +541,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 323.6,
-       "err_mean": 0.0011387271972494765
+       "cd": 0.0008029377154867604
       },
       "GIFS": {
        "faces": 30819,
@@ -548,7 +549,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 172.3,
-       "err_mean": 0.006999849167155374
+       "cd": 0.00438103709409442
       },
       "CAP-UDF": {
        "faces": 107747,
@@ -556,7 +557,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 459.5,
-       "err_mean": 0.0025770826516835327
+       "cd": 0.0014529893181614564
       },
       "GT": {
        "faces": 48990,
@@ -596,7 +597,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 386.6,
-       "err_mean": 0.00035949660550555905
+       "cd": 0.00030674920325601915
       },
       "SALS": {
        "faces": 177700,
@@ -604,7 +605,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 705.1,
-       "err_mean": 0.0007950643211046567
+       "cd": 0.0005827160376827413
       },
       "PrimitiveUDF": {
        "faces": 92598,
@@ -612,7 +613,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 366.8,
-       "err_mean": 0.0003713675165566012
+       "cd": 0.0006478316018909782
       },
       "UNDC": {
        "faces": 95144,
@@ -620,7 +621,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 387.2,
-       "err_mean": 0.0006004174631119284
+       "cd": 0.000538116854389358
       },
       "GeoUDF": {
        "faces": 75309,
@@ -628,7 +629,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 327.6,
-       "err_mean": 0.0009406278459887025
+       "cd": 0.0009074324622983201
       },
       "LoSF-UDF": {
        "faces": 189168,
@@ -636,7 +637,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 785.0,
-       "err_mean": 0.00244985721475525
+       "cd": 0.0024821209512421983
       },
       "POCO": {
        "faces": 403474,
@@ -644,7 +645,7 @@
        "decimated": true,
        "color": true,
        "kb_web": 1196.4,
-       "err_mean": 0.005036603408416203
+       "cd": 0.003481220856957873
       },
       "GIFS": {
        "faces": 116004,
@@ -652,7 +653,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 595.1,
-       "err_mean": 0.0038370664274248027
+       "cd": 0.0030385841916272674
       },
       "CAP-UDF": {
        "faces": 261245,
@@ -660,7 +661,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 1093.1,
-       "err_mean": 0.0020401986145149095
+       "cd": 0.001475203199488559
       },
       "GT": {
        "faces": 12808,
@@ -700,7 +701,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 141.4,
-       "err_mean": 0.00042260784153826917
+       "cd": 0.00039918781699503614
       },
       "SALS": {
        "faces": 61512,
@@ -708,7 +709,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 253.9,
-       "err_mean": 0.000600871945271194
+       "cd": 0.0012097095704208351
       },
       "PrimitiveUDF": {
        "faces": 24054,
@@ -716,7 +717,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 103.9,
-       "err_mean": 0.0005503925900832531
+       "cd": 0.0026695937945224123
       },
       "UNDC": {
        "faces": 34710,
@@ -724,7 +725,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 143.8,
-       "err_mean": 0.000760487111859072
+       "cd": 0.000751556538152812
       },
       "GeoUDF": {
        "faces": 23410,
@@ -732,7 +733,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 115.5,
-       "err_mean": 0.0013074305185101951
+       "cd": 0.0028138849569638523
       },
       "LoSF-UDF": {
        "faces": 54076,
@@ -740,7 +741,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 226.7,
-       "err_mean": 0.0014665142525012841
+       "cd": 0.0018025826830017373
       },
       "POCO": {
        "faces": 141760,
@@ -748,7 +749,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 524.5,
-       "err_mean": 0.0008416789550262793
+       "cd": 0.0007264990447568792
       },
       "GIFS": {
        "faces": 42163,
@@ -756,7 +757,7 @@
        "decimated": false,
        "color": true,
        "kb_web": 221.9,
-       "err_mean": 0.003561374176359335
+       "cd": 0.00288008315991095
       },
       "CAP-UDF": {
        "faces": 309286,
@@ -764,7 +765,7 @@
        "decimated": true,
        "color": true,
        "kb_web": 1135.2,
-       "err_mean": 0.049173395472319976
+       "cd": 0.021707359506591983
       },
       "GT": {
        "faces": 7578,

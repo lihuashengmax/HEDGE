@@ -12,7 +12,7 @@ const canvas = $('.vw-canvas'), hint = $('.vw-hint'), note = $('.vw-note'), colo
 
 // Short descriptions shown under the viewer, per task. Edit freely.
 const NOTES = {
-  pcr: 'Inputs are 40K-point clouds. Under each method: mean distance from its vertices to the ground-truth surface. Error maps use the paper\u2019s colour scale (0 to 0.008).',
+  pcr: 'Inputs are 40K-point clouds. Under each method: Chamfer distance to the ground truth (mean of the two point-to-surface distances, 100K samples each way). Error maps use the paper\u2019s colour scale (0 to 0.008).',
   gen: 'Models trained on 100 Thingi10K shapes, tested on DeepFashion3D garments and Synthetic Rooms scenes without fine-tuning.',
   detail: 'Detailed statues reconstructed from 2,560K points at resolution 1024, and a Waymo LiDAR street scene. These meshes have several million faces and are simplified to 1M for the browser; SALS results for the two statues are not included here.',
   mc: 'Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3). Error maps run from 0 to 0.01 and are available for AOM, ScanNet, RWTT and Objaverse.',
@@ -83,7 +83,7 @@ function load(url) {
   if (cache.has(url)) return cache.get(url);
   const entry = { mesh: null, wire: null, progress: 0, ready: false, error: false };
   cache.set(url, entry);
-  loader.load(ROOT + url, gltf => {
+  loader.load(ROOT + url + (manifest?.version ? '?v=' + manifest.version : ''), gltf => {
     let geom = null;
     gltf.scene.traverse(o => { if (o.isMesh && !geom) geom = o.geometry; });
     geom.deleteAttribute('normal');
@@ -134,7 +134,7 @@ function metricHTML(m) {
   if (m === 'GT') return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(info.faces < 10000 ? 1 : 0)}K</b>faces`;
   if (group.id === 'mc' && info.kb != null) return `<b>${fmt(info.kb)} KB</b>CD ${fmt(info.cd)}`;
   if (group.id === 'repr' && info.scd != null) return `<b>${fmt(info.scd, 3)}</b>Surf. CD \u00b7 CD ${fmt(info.cd, 3)}`;
-  if (info.err_mean != null) return `<b>${fmt(info.err_mean * 1e3, 3)}</b>mean dist. \u00d710\u207b\u00b3`;
+  if (group.id === 'pcr' && info.cd != null) return `<b>${fmt(info.cd * 1e3, 3)}</b>Chamfer dist. \u00d710\u207b\u00b3`;
   return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(0)}K</b>faces`;
 }
 
@@ -160,7 +160,7 @@ function buildSamples() {
     const n = group.samples.filter(x => x.dataset === s.dataset).length;
     const label = s.label || (n > 1 ? `${s.dataset} ${counts[s.dataset]}` : s.dataset);
     b.title = `${s.dataset}: ${s.id}`;
-    b.innerHTML = `<img src="${ROOT}thumbs/${s.key}.webp" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph'}))"><span>${label}</span>`;
+    b.innerHTML = `<img src="${ROOT}thumbs/${s.key}.webp?v=${manifest.version || ''}" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph'}))"><span>${label}</span>`;
     b.addEventListener('click', () => selectSample(s.key));
     samplesEl.append(b);
   });
@@ -347,7 +347,7 @@ new ResizeObserver(() => {
 }).observe(stage);
 
 // ---------- boot ----------
-fetch(ROOT + 'manifest.json').then(r => r.json()).then(m => {
+fetch(ROOT + 'manifest.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.json()).then(m => {
   manifest = m; group = m.groups[0];
   buildTasks(); selectGroup(group.id);
 }).catch(() => { note.textContent = 'The meshes could not be loaded. If you opened this file directly from disk, serve the folder over HTTP (for example: python -m http.server).'; });

@@ -139,9 +139,11 @@ def stats_mc(path, keys):
         if x: out[k] = dict(kb=x['kb'], cd=x['cd'], fscore=x['f'], nc=x['nc'], setting=x['setting'])
     return out
 
+# Per-shape Chamfer distance (run tools/pcr_chamfer.py first; it writes tools/pcr_cd.json)
+PCR_CD = json.loads((Path(__file__).parent / 'pcr_cd.json').read_text()) if (Path(__file__).parent / 'pcr_cd.json').exists() else {}
 def stats_pcr(path):
-    st = json.loads(path.read_text())
-    return {k: dict(err_mean=v['vertex_dist_mean']) for k, v in st.items() if isinstance(v, dict) and 'vertex_dist_mean' in v}
+    rows = PCR_CD.get(path.parent.name, {})
+    return {k: dict(cd=r['cd']) for k, r in rows.items() if k in ('Ours', 'SALS', 'PrimitiveUDF', 'UNDC', 'GeoUDF', 'LoSF-UDF', 'POCO', 'GIFS', 'CAP-UDF') or k == OURS_VARIANT}
 
 PCR_M = [('Ours', 'HEDGE-PCR (Ours)'), ('SALS', 'SALS'), ('PrimitiveUDF', 'PrimitiveUDF'), ('UNDC', 'UNDC'), ('GeoUDF', 'GeoUDF'),
          ('LoSF-UDF', 'LoSF-UDF'), ('POCO', 'POCO'), ('GIFS', 'GIFS'), ('CAP-UDF', 'CAP-UDF'), ('GT', 'Ground Truth')]

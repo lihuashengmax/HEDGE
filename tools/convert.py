@@ -172,8 +172,9 @@ for sid, ds in [('cloth__76-5', 'DeepFashion3D'), ('cloth__567-1', 'DeepFashion3
 groups.append(g)
 
 # 3. detailed shapes (Fig. pcr_4) and the Waymo scene (Fig. pcr_3)
-DET_M = [('Ours', 'HEDGE-PCR (Ours)'), ('SALS', 'SALS'), ('PrimitiveUDF', 'PrimitiveUDF'),
-         ('UNDC', 'UNDC'), ('GeoUDF', 'GeoUDF'), ('GT', 'Ground Truth')]
+# GT last: Waymo has none, so the other views keep the same positions as for the statues
+DET_M = [('Ours', 'HEDGE-PCR (Ours)'), ('SALS', 'SALS'), ('PrimitiveUDF', 'PrimitiveUDF'), ('UNDC', 'UNDC'), ('GeoUDF', 'GeoUDF'),
+         ('GT', 'Ground Truth')]
 g = dict(id='detail', title='Detailed shapes & LiDAR', ours='Ours', emax=None, maxf=1000000, methods=DET_M, samples=[])
 for sid, ds, label in [('detail/wukong', 'Detailed', 'Wukong'), ('detail/loong', 'Detailed', 'Loong'), ('waymo__banner_L45', 'Waymo', 'Waymo')]:
     files = plain_files(FR / sid / 'work', [k for k, _ in DET_M] + ['OursAug'])

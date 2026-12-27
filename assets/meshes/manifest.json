@@ -1,5 +1,5 @@
 {
- "version": "202612262218",
+ "version": "202612262311",
  "tasks": [
   {
    "id": "recon",
@@ -1359,6 +1359,7 @@
      "files": {
       "Input": "detail/detail00/Input.glb",
       "Ours": "detail/detail00/Ours.glb",
+      "SALS": "detail/detail00/SALS.glb",
       "PrimitiveUDF": "detail/detail00/PrimitiveUDF.glb",
       "UNDC": "detail/detail00/UNDC.glb",
       "GeoUDF": "detail/detail00/GeoUDF.glb",
@@ -1407,6 +1408,14 @@
       "Input": {
        "points": 400000,
        "kb_web": 3125.7
+      },
+      "SALS": {
+       "faces": 15641792,
+       "faces_web": 3732826,
+       "decimated": true,
+       "color": true,
+       "kb_web": 15447.2,
+       "cd": 0.0002195288470829837
       }
      },
      "label": "Wukong",
@@ -1424,6 +1433,7 @@
      "files": {
       "Input": "detail/detail01/Input.glb",
       "Ours": "detail/detail01/Ours.glb",
+      "SALS": "detail/detail01/SALS.glb",
       "PrimitiveUDF": "detail/detail01/PrimitiveUDF.glb",
       "UNDC": "detail/detail01/UNDC.glb",
       "GeoUDF": "detail/detail01/GeoUDF.glb",
@@ -1472,6 +1482,14 @@
       "Input": {
        "points": 400000,
        "kb_web": 3125.7
+      },
+      "SALS": {
+       "faces": 15024164,
+       "faces_web": 3385396,
+       "decimated": true,
+       "color": true,
+       "kb_web": 13472.2,
+       "cd": 0.00019719379633897915
       }
      },
      "label": "Loong",

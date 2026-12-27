@@ -54,14 +54,14 @@ Converted from the paper's figure data in `tpami_vis` (all in each figure's came
 |---|---|---|---|
 | Surface reconstruction (Fig. pcr_1) | `render/*/work/*_err.npz` | 7 | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, LoSF-UDF, POCO, GIFS, CAP-UDF, GT |
 | Garments & indoor scenes (Fig. pcr_2) | `fig_render/{cloth,rooms}__*/work/*.npz` | 2 + 5 (230-1 and 385-2 left out) | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, GT (garments only) |
-| Detailed shapes & LiDAR (Figs. pcr_4, pcr_3) | `fig_render/detail/*`, `fig_render/waymo__banner_L45` | 3 | Ours (Waymo: noise-aug. model), SALS (Waymo), PrimitiveUDF, UNDC, GeoUDF, GT (statues) |
+| Detailed shapes & LiDAR (Figs. pcr_4, pcr_3) | `fig_render/detail/*`, `fig_render/waymo__banner_L45` | 3 | Ours (Waymo: noise-aug. model), SALS, PrimitiveUDF, UNDC, GeoUDF, GT (statues) |
 | Mesh compression (Figs. meshcom_2/3/4) | `vis_fig5/render_view`, `vis_fig5/render`, `repr_vis/renders_final4`, `repr_vis/renders_cmp` | 15 + 4 ShapeNet + 2 Objaverse-XL | Ours (W1), SIR-SNC, SIR-SNC-32, V-DMC, SparsePCGC, G-PCC, Draco, GT |
 | Representation fidelity (Fig. meshcom_3) | `repr_vis/renders_v2/*/work/*.npz` | 2 | DV-Edge R512 / R768, TSDF R512, Points + Poisson, GT |
 
 Not included:
 - Ablation meshes (`render_abl`, `vis/`), as requested.
 - Noise / sparse-input robustness (Fig. pcr_5): `render_robust` only contains rendered PNGs, no meshes.
-- SALS on the two detailed statues: `fig_render/detail/*/work/SALS.npz` are 518 MB and 546 MB and could not be transferred. To add them, run `tools/convert.py` on your machine (see below); it picks them up automatically.
+- SALS on the two detailed statues comes from `SALS_f32.npz` (float32 copy made by `tools/shrink_npz.py`). These meshes have ~15M faces and many non-manifold edges, so quadric simplification stops at ~3.5M faces (13-15 MB per GLB) instead of 1M.
 - Neural implicit representation experiment (`ir_1`): that section is commented out in `main.tex`.
 
 Notes:

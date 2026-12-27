@@ -12,8 +12,10 @@ out = {}
 for name in ['wukong', 'loong']:
     w = os.path.join(SRC, 'fig_render', 'detail', name, 'work')
     gv, gf = load(os.path.join(w, 'GT.npz')); P = samp(gv, gf); rows = {}
-    for m in ['Ours', 'PrimitiveUDF', 'UNDC', 'GeoUDF']:
-        v, f = load(os.path.join(w, m + '.npz'))
+    for m in ['Ours', 'SALS', 'PrimitiveUDF', 'UNDC', 'GeoUDF']:
+        p = os.path.join(w, m + '.npz')
+        if m == 'SALS' and os.path.exists(os.path.join(w, 'SALS_f32.npz')): p = os.path.join(w, 'SALS_f32.npz')   # half-size copy, see shrink_npz.py
+        v, f = load(p)
         a, _, _ = pcu.closest_points_on_mesh(samp(v, f), gv, gf)
         c, _, _ = pcu.closest_points_on_mesh(P, v, f)
         rows[m] = dict(acc=float(a.mean()), comp=float(c.mean()), cd=float((a.mean() + c.mean()) / 2))

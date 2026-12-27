@@ -14,7 +14,7 @@ const canvas = $('.vw-canvas'), hint = $('.vw-hint'), note = $('.vw-note'), colo
 const NOTES = {
   pcr: 'The first view is the 40K-point input. Under each method: Chamfer distance to the ground truth (mean of the two point-to-surface distances, 100K samples each way). Error maps use the paper\u2019s colour scale (0 to 0.008).',
   gen: 'Models trained on 100 Thingi10K shapes, tested on DeepFashion3D garments and Synthetic Rooms scenes without fine-tuning. The first view is the input point cloud.',
-  detail: 'Detailed statues reconstructed from 2,560K points at resolution 1024, and a Waymo LiDAR street scene. These meshes have several million faces and are simplified to 1M for the browser; SALS results for the two statues are not included here.',
+  detail: 'Detailed statues reconstructed from 2,560K points at resolution 1024, and a Waymo LiDAR street scene. These meshes have several million faces and are simplified to 1M for the browser; SALS results for the two statues are not included here. Statue error maps show each vertex\u2019s distance to the ground truth, from 0 to 0.001 of the shape\u2019s half-diagonal (the Waymo scene has no ground truth).',
   mc: 'Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3). Error maps run from 0 to 0.01 and are available for AOM, ScanNet, RWTT and Objaverse.',
   repr: 'Meshes recovered directly from each representation, without any network. Under each method: surface Chamfer distance and Chamfer distance (\u00d710\u207b\u00b3). Simplified to 1M faces for the browser.',
 };

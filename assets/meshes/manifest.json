@@ -1,5 +1,5 @@
 {
- "version": "202612261947",
+ "version": "202612262138",
  "tasks": [
   {
    "id": "recon",
@@ -1315,7 +1315,7 @@
    "id": "detail",
    "title": "Detailed shapes & LiDAR",
    "ours": "Ours",
-   "emax": null,
+   "emax": 0.001,
    "methods": [
     {
      "key": "Input",
@@ -1373,29 +1373,29 @@
        "faces": 4969450,
        "faces_web": 999999,
        "decimated": true,
-       "color": false,
-       "kb_web": 3418.7
+       "color": true,
+       "kb_web": 4226.3
       },
       "PrimitiveUDF": {
        "faces": 5552463,
        "faces_web": 999999,
        "decimated": true,
-       "color": false,
-       "kb_web": 3493.4
+       "color": true,
+       "kb_web": 4771.9
       },
       "UNDC": {
        "faces": 5153040,
        "faces_web": 1000000,
        "decimated": true,
-       "color": false,
-       "kb_web": 3282.0
+       "color": true,
+       "kb_web": 4106.5
       },
       "GeoUDF": {
        "faces": 5089287,
        "faces_web": 999997,
        "decimated": true,
-       "color": false,
-       "kb_web": 3111.4
+       "color": true,
+       "kb_web": 4100.6
       },
       "GT": {
        "faces": 6408569,
@@ -1410,7 +1410,7 @@
       }
      },
      "label": "Wukong",
-     "err": false
+     "err": true
     },
     {
      "key": "detail01",
@@ -1434,29 +1434,29 @@
        "faces": 3977182,
        "faces_web": 999999,
        "decimated": true,
-       "color": false,
-       "kb_web": 3494.2
+       "color": true,
+       "kb_web": 4141.7
       },
       "PrimitiveUDF": {
        "faces": 5618837,
        "faces_web": 999999,
        "decimated": true,
-       "color": false,
-       "kb_web": 3390.0
+       "color": true,
+       "kb_web": 4629.5
       },
       "UNDC": {
        "faces": 4065570,
        "faces_web": 999998,
        "decimated": true,
-       "color": false,
-       "kb_web": 3358.1
+       "color": true,
+       "kb_web": 4034.3
       },
       "GeoUDF": {
        "faces": 4221452,
        "faces_web": 999998,
        "decimated": true,
-       "color": false,
-       "kb_web": 3075.7
+       "color": true,
+       "kb_web": 4015.1
       },
       "GT": {
        "faces": 1318542,
@@ -1471,7 +1471,7 @@
       }
      },
      "label": "Loong",
-     "err": false
+     "err": true
     },
     {
      "key": "detail02",

@@ -46,19 +46,19 @@ g13 = dict(id='mc', title='AOM, ScanNet, RWTT & Objaverse', ours='W1', emax=mc['
                     dict(key='GT', label='Ground Truth')],
            samples=[keep(samples[i], ['W1', 'SIR-SNC-32', 'V-DMC', 'SparsePCGC', 'G-PCC', 'Draco', 'GT']) for i in FIG13])
 
-g14 = dict(id='sn', title='ShapeNet', ours='W1', emax=None,
+g14 = dict(id='sn', title='ShapeNet', ours='W1', emax=0.01,
            methods=[dict(key='W1', label='HEDGE-MC (Ours)'), dict(key='V-DMC', label='V-DMC'), dict(key='SIR-SNC-32', label='SIR-SNC'),
                     dict(key='SparsePCGC', label='SparsePCGC'), dict(key='G-PCC', label='G-PCC'), dict(key='GT', label='Ground Truth')],
            samples=[])
 for sid, nums in FIG14.items():
-    s = keep(samples[sid], ['W1', 'V-DMC', 'SIR-SNC-32', 'SparsePCGC', 'G-PCC', 'GT']); s['err'] = False
+    s = keep(samples[sid], ['W1', 'V-DMC', 'SIR-SNC-32', 'SparsePCGC', 'G-PCC', 'GT'])
     s['label'] = sid[3:].capitalize()
     for k, (kb, cd) in nums.items():
         if k in s['info']: s['info'][k].update(kb=kb, cd=cd)
     g14['samples'].append(s)
 
 # Fig. 15: one sample per shape, the representation meshes and the decompressed meshes side by side
-g15 = dict(id='repr', title='Representation & compression', ours='W1', ours_also=['DV-Edge_R512'], emax=None,
+g15 = dict(id='repr', title='Representation & compression', ours='W1', ours_also=['DV-Edge_R512'], emax=0.01,
            methods=[dict(key='GT', label='Ground Truth'), dict(key='Point-Poisson', label='Point-Poisson'), dict(key='TSDF_R512', label='TSDF (R=512)'),
                     dict(key='DV-Edge_R512', label='DV-Edge (Ours, R=512)'), dict(key='G-PCC', label='G-PCC'), dict(key='SparsePCGC', label='SparsePCGC'),
                     dict(key='SIR-SNC-32', label='SIR-SNC'), dict(key='W1', label='HEDGE-MC (Ours)')],
@@ -70,7 +70,7 @@ for rs, sid in zip(rp['samples'], ['plant', 'mech']):
     info = {k: rs['info'][k] for k in ['GT', 'Point-Poisson', 'TSDF_R512', 'DV-Edge_R512']}
     info.update({k: dict(d['info'][k]) for k in ['G-PCC', 'SparsePCGC', 'SIR-SNC-32', 'W1']})
     for k, (kb, cd) in FIG15[sid].items(): info[k].update(kb=kb, cd=cd)
-    g15['samples'].append(dict(key=rs['key'], dataset='Objaverse-XL', id=sid, label=sid.capitalize(), cam=rs['cam'], files=files, info=info, err=False))
+    g15['samples'].append(dict(key=rs['key'], dataset='Objaverse-XL', id=sid, label=sid.capitalize(), cam=rs['cam'], files=files, info=info, err=any(i.get('color') for k, i in info.items() if k != 'GT')))
 
 m['groups'] = [g for g in m['groups'] if g['id'] not in ('mc', 'repr')] + [g13, g14, g15]
 for t in m['tasks']:

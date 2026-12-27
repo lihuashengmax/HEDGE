@@ -1,5 +1,5 @@
 {
- "version": "202612262355",
+ "version": "202612270035",
  "tasks": [
   {
    "id": "recon",
@@ -2208,7 +2208,7 @@
    "id": "sn",
    "title": "ShapeNet",
    "ours": "W1",
-   "emax": null,
+   "emax": 0.01,
    "methods": [
     {
      "key": "W1",
@@ -2258,8 +2258,8 @@
        "faces": 443940,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 985.1,
+       "color": true,
+       "kb_web": 1164.2,
        "kb": 9.85,
        "cd": 2.92
       },
@@ -2267,8 +2267,8 @@
        "faces": 4778688,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 906.6,
+       "color": true,
+       "kb_web": 1072.8,
        "kb": 36.55,
        "cd": 3.98
       },
@@ -2276,8 +2276,8 @@
        "faces": 1446569,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 960.7,
+       "color": true,
+       "kb_web": 1216.2,
        "kb": 10.74,
        "cd": 3.57
       },
@@ -2285,8 +2285,8 @@
        "faces": 413823,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 927.9,
+       "color": true,
+       "kb_web": 1177.1,
        "kb": 21.24,
        "cd": 4.3
       },
@@ -2294,8 +2294,8 @@
        "faces": 418278,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 929.7,
+       "color": true,
+       "kb_web": 1195.0,
        "kb": 18.5,
        "cd": 4.49
       },
@@ -2307,7 +2307,7 @@
        "kb_web": 815.0
       }
      },
-     "err": false,
+     "err": true,
      "label": "Airplane"
     },
     {
@@ -2332,8 +2332,8 @@
        "faces": 663304,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 1029.9,
+       "color": true,
+       "kb_web": 1202.8,
        "kb": 20.25,
        "cd": 3.13
       },
@@ -2341,8 +2341,8 @@
        "faces": 1172416,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 968.4,
+       "color": true,
+       "kb_web": 1233.1,
        "kb": 22.33,
        "cd": 3.87
       },
@@ -2350,8 +2350,8 @@
        "faces": 2529631,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 938.1,
+       "color": true,
+       "kb_web": 1142.5,
        "kb": 24.87,
        "cd": 3.38
       },
@@ -2359,8 +2359,8 @@
        "faces": 635263,
        "faces_web": 299998,
        "decimated": true,
-       "color": false,
-       "kb_web": 933.8,
+       "color": true,
+       "kb_web": 1171.2,
        "kb": 35.97,
        "cd": 4.41
       },
@@ -2368,8 +2368,8 @@
        "faces": 639789,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 936.8,
+       "color": true,
+       "kb_web": 1204.1,
        "kb": 44.15,
        "cd": 4.63
       },
@@ -2381,7 +2381,7 @@
        "kb_web": 606.5
       }
      },
-     "err": false,
+     "err": true,
      "label": "Chandelier"
     },
     {
@@ -2406,8 +2406,8 @@
        "faces": 143046,
        "faces_web": 143046,
        "decimated": false,
-       "color": false,
-       "kb_web": 447.1,
+       "color": true,
+       "kb_web": 525.8,
        "kb": 3.13,
        "cd": 2.25
       },
@@ -2415,8 +2415,8 @@
        "faces": 266944,
        "faces_web": 126328,
        "decimated": false,
-       "color": false,
-       "kb_web": 384.8,
+       "color": true,
+       "kb_web": 511.5,
        "kb": 4.23,
        "cd": 4.0
       },
@@ -2424,8 +2424,8 @@
        "faces": 695386,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 928.5,
+       "color": true,
+       "kb_web": 1102.4,
        "kb": 4.33,
        "cd": 2.82
       },
@@ -2433,8 +2433,8 @@
        "faces": 229628,
        "faces_web": 229593,
        "decimated": false,
-       "color": false,
-       "kb_web": 694.9,
+       "color": true,
+       "kb_web": 868.9,
        "kb": 3.31,
        "cd": 4.7
       },
@@ -2442,8 +2442,8 @@
        "faces": 127464,
        "faces_web": 127450,
        "decimated": false,
-       "color": false,
-       "kb_web": 393.9,
+       "color": true,
+       "kb_web": 495.7,
        "kb": 3.79,
        "cd": 3.11
       },
@@ -2455,7 +2455,7 @@
        "kb_web": 140.4
       }
      },
-     "err": false,
+     "err": true,
      "label": "Faucet"
     },
     {
@@ -2480,8 +2480,8 @@
        "faces": 518842,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 1013.0,
+       "color": true,
+       "kb_web": 1186.5,
        "kb": 12.28,
        "cd": 2.9
       },
@@ -2489,8 +2489,8 @@
        "faces": 958848,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 919.3,
+       "color": true,
+       "kb_web": 1129.9,
        "kb": 15.83,
        "cd": 3.81
       },
@@ -2498,8 +2498,8 @@
        "faces": 1697207,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 949.1,
+       "color": true,
+       "kb_web": 1186.1,
        "kb": 13.19,
        "cd": 3.19
       },
@@ -2507,8 +2507,8 @@
        "faces": 455982,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 924.2,
+       "color": true,
+       "kb_web": 1144.9,
        "kb": 21.99,
        "cd": 3.68
       },
@@ -2516,8 +2516,8 @@
        "faces": 354225,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 929.5,
+       "color": true,
+       "kb_web": 1204.2,
        "kb": 12.76,
        "cd": 4.5
       },
@@ -2529,7 +2529,7 @@
        "kb_web": 879.7
       }
      },
-     "err": false,
+     "err": true,
      "label": "Lamp"
     }
    ]
@@ -2541,7 +2541,7 @@
    "ours_also": [
     "DV-Edge_R512"
    ],
-   "emax": null,
+   "emax": 0.01,
    "methods": [
     {
      "key": "GT",
@@ -2609,8 +2609,8 @@
        "faces": 1058226,
        "faces_web": 1000000,
        "decimated": true,
-       "color": false,
-       "kb_web": 3077.3,
+       "color": true,
+       "kb_web": 3749.6,
        "cd": 5.006969680660269,
        "scd": 1.4992865066319099,
        "nc": 0.8276913403694077
@@ -2619,8 +2619,8 @@
        "faces": 1324558,
        "faces_web": 1000000,
        "decimated": true,
-       "color": false,
-       "kb_web": 3198.9,
+       "color": true,
+       "kb_web": 3749.4,
        "cd": 4.086030095391365,
        "scd": 0.4755921270298387,
        "nc": 0.8037976972775067
@@ -2629,8 +2629,8 @@
        "faces": 1210018,
        "faces_web": 999999,
        "decimated": true,
-       "color": false,
-       "kb_web": 3391.2,
+       "color": true,
+       "kb_web": 3629.5,
        "cd": 3.8443987631559406,
        "scd": 0.1310322074146027,
        "nc": 0.8493363273931441
@@ -2639,8 +2639,8 @@
        "faces": 973748,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 951.7,
+       "color": true,
+       "kb_web": 1207.9,
        "kb": 65.38,
        "cd": 5.04
       },
@@ -2648,8 +2648,8 @@
        "faces": 1023892,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 951.8,
+       "color": true,
+       "kb_web": 1192.7,
        "kb": 72.47,
        "cd": 5.04
       },
@@ -2657,8 +2657,8 @@
        "faces": 4338336,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 974.7,
+       "color": true,
+       "kb_web": 1213.3,
        "kb": 51.93,
        "cd": 4.27
       },
@@ -2666,13 +2666,13 @@
        "faces": 1625160,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 1082.4,
+       "color": true,
+       "kb_web": 1270.5,
        "kb": 46.36,
        "cd": 4.06
       }
      },
-     "err": false
+     "err": true
     },
     {
      "key": "repr01",
@@ -2706,8 +2706,8 @@
        "faces": 1143697,
        "faces_web": 1000000,
        "decimated": true,
-       "color": false,
-       "kb_web": 3054.6,
+       "color": true,
+       "kb_web": 3619.8,
        "cd": 4.6844497514202805,
        "scd": 1.0264052168749376,
        "nc": 0.9332446253201565
@@ -2716,8 +2716,8 @@
        "faces": 1371773,
        "faces_web": 1000000,
        "decimated": true,
-       "color": false,
-       "kb_web": 3101.0,
+       "color": true,
+       "kb_web": 3500.9,
        "cd": 4.169516555169664,
        "scd": 0.25039878191629245,
        "nc": 0.9145241991957447
@@ -2726,8 +2726,8 @@
        "faces": 1296016,
        "faces_web": 1000000,
        "decimated": true,
-       "color": false,
-       "kb_web": 3391.0,
+       "color": true,
+       "kb_web": 3620.5,
        "cd": 4.050984645605623,
        "scd": 0.04161797217192218,
        "nc": 0.9445038086933568
@@ -2736,8 +2736,8 @@
        "faces": 859248,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 950.1,
+       "color": true,
+       "kb_web": 1247.3,
        "kb": 35.22,
        "cd": 5.15
       },
@@ -2745,8 +2745,8 @@
        "faces": 1115657,
        "faces_web": 300000,
        "decimated": true,
-       "color": false,
-       "kb_web": 946.8,
+       "color": true,
+       "kb_web": 1160.0,
        "kb": 77.5,
        "cd": 4.71
       },
@@ -2754,8 +2754,8 @@
        "faces": 3878240,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 964.4,
+       "color": true,
+       "kb_web": 1197.9,
        "kb": 40.91,
        "cd": 4.3
       },
@@ -2763,13 +2763,13 @@
        "faces": 1280556,
        "faces_web": 299999,
        "decimated": true,
-       "color": false,
-       "kb_web": 1055.9,
+       "color": true,
+       "kb_web": 1225.8,
        "kb": 34.62,
        "cd": 4.1
       }
      },
-     "err": false
+     "err": true
     }
    ]
   }

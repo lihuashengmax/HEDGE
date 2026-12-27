@@ -125,3 +125,4 @@ Figs. 13-15 and arranges them in three tabs (run it after `convert.py`). Notes:
 - Sizes and CDs in the ShapeNet and representation tabs are the figures' own annotations.
 - V-DMC for the ShapeNet airplane and faucet: the folder's earlier `cmp_V-DMC.npz` (kept as `old_cc_V-DMC.npz`) had missing parts; the page uses the replacement run that matches the figure.
 - `tools/remove_unused_meshes.py` lists mesh files the page no longer uses (`--yes` deletes them).
+- Error maps for the ShapeNet and representation & compression tabs were baked into the GLBs afterwards (vertex-to-GT distance in the npz coordinates, jet, 0-0.01, the same convention as the Fig. 13 error npz files). Re-running `convert.py` produces plain meshes for these two tabs.

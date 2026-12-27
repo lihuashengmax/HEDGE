@@ -16,8 +16,8 @@ const NOTES = {
   gen: 'Models trained on 100 Thingi10K shapes, tested on DeepFashion3D garments and Synthetic Rooms scenes without fine-tuning. The first view is the input point cloud.',
   detail: 'Detailed statues reconstructed from 2,560K points at resolution 1024, and a Waymo LiDAR street scene. These meshes have several million faces and are simplified for the browser (to 1M faces; the SALS statues keep about 3.5M, since their many non-manifold edges stop further simplification). For the statues, the number under each method is the Chamfer distance (\u00d710\u207b\u00b3, full-resolution meshes, 100K samples each way). Statue error maps show each vertex\u2019s distance to the ground truth, from 0 to 0.001 of the shape\u2019s half-diagonal (the Waymo scene has no ground truth).',
   mc: 'The meshes of Fig. 13. Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3). Error maps run from 0 to 0.01.',
-  sn: 'The ShapeNet meshes of Fig. 14. Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3), as annotated in the paper.',
-  repr: 'The Objaverse-XL meshes of Fig. 15. First row: meshes recovered directly from each representation, without any network (surface Chamfer distance and Chamfer distance, \u00d710\u207b\u00b3). Second row: decompressed meshes (compressed size and Chamfer distance, \u00d710\u207b\u00b3). Simplified to at most 1M faces for the browser.',
+  sn: 'The ShapeNet meshes of Fig. 14. Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3), as annotated in the paper. Error maps run from 0 to 0.01, as in Fig. 13.',
+  repr: 'The Objaverse-XL meshes of Fig. 15. First row: meshes recovered directly from each representation, without any network (surface Chamfer distance and Chamfer distance, \u00d710\u207b\u00b3). Second row: decompressed meshes (compressed size and Chamfer distance, \u00d710\u207b\u00b3). Error maps for both rows run from 0 to 0.01, as in Fig. 13. Simplified to at most 1M faces for the browser.',
 };
 const DECIMATION_NOTE = ' Very dense meshes are simplified for the browser; the figures in the paper use the full meshes.';
 

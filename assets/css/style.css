@@ -188,6 +188,8 @@ html.vw-dragging, html.vw-dragging * { -webkit-user-select: none !important; use
 .vw-label { position: absolute; left: 12px; top: 10px; right: 12px; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; pointer-events: none; }
 .vw-name { font: 650 .875rem/1.2 var(--sans); letter-spacing: -.005em; white-space: nowrap; }
 .vw-cell.ours .vw-name { padding-bottom: 3px; border-bottom: 2px solid var(--segment); }
+.vw-empty .vw-name { color: var(--graphite); }
+.vw-na { position: absolute; inset: 0; display: grid; place-items: center; padding: 0 16px; text-align: center; font: 500 .875rem var(--sans); color: var(--graphite); pointer-events: none; }
 .vw-metric { position: absolute; left: 12px; bottom: 10px; font: 500 .75rem/1.35 var(--sans); color: var(--graphite); pointer-events: none; }
 .vw-metric b { display: block; font-size: .9375rem; font-weight: 650; color: var(--ink); }
 .vw-cell.ours .vw-metric b { color: #9a5f00; }

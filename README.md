@@ -55,8 +55,9 @@ Converted from the paper's figure data in `tpami_vis` (all in each figure's came
 | Surface reconstruction (Fig. pcr_1) | `render/*/work/*_err.npz` | 7 | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, LoSF-UDF, POCO, GIFS, CAP-UDF, GT |
 | Garments & indoor scenes (Fig. pcr_2) | `fig_render/{cloth,rooms}__*/work/*.npz` | 2 + 5 (230-1 and 385-2 left out) | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, GT (garments only) |
 | Detailed shapes & LiDAR (Figs. pcr_4, pcr_3) | `fig_render/detail/*`, `fig_render/waymo__banner_L45` | 3 | Ours (Waymo: noise-aug. model), SALS, PrimitiveUDF, UNDC, GeoUDF, GT (statues) |
-| Mesh compression (Figs. meshcom_2/3/4) | `vis_fig5/render_view`, `vis_fig5/render`, `repr_vis/renders_final4`, `repr_vis/renders_cmp` | 15 + 4 ShapeNet + 2 Objaverse-XL | Ours (W1), SIR-SNC, SIR-SNC-32, V-DMC, SparsePCGC, G-PCC, Draco, GT |
-| Representation fidelity (Fig. meshcom_3) | `repr_vis/renders_v2/*/work/*.npz` | 2 | DV-Edge R512 / R768, TSDF R512, Points + Poisson, GT |
+| Mesh compression: AOM, ScanNet, RWTT & Objaverse (Fig. 13, meshcom_2) | `vis_fig5/render_view`, `vis_fig5/render` | 6 | HEDGE-MC (W1), SIR-SNC (= SIR-SNC-32 files), V-DMC, SparsePCGC, G-PCC, Draco, GT |
+| Mesh compression: ShapeNet (Fig. 14, meshcom_4) | `repr_vis/renders_final4` | 4 | HEDGE-MC, V-DMC, SIR-SNC (= SIR-SNC-32), SparsePCGC, G-PCC, GT |
+| Mesh compression: representation & compression (Fig. 15, meshcom_3) | `repr_vis/renders_v2`, `repr_vis/renders_cmp` | 2 | GT, Point-Poisson, TSDF R512, DV-Edge R512; G-PCC, SparsePCGC, SIR-SNC (= SIR-SNC-32), HEDGE-MC |
 
 Not included:
 - Ablation meshes (`render_abl`, `vis/`), as requested.
@@ -114,3 +115,13 @@ remove nothing, so it is safe to re-run).
 `tools/pcr_chamfer.py` (ABC/Thingi10K) and `tools/detail_chamfer.py` (Wukong, Loong) compute the numbers shown
 under each method: mean of the two point-to-surface distances, 100K samples each way, on the full-resolution
 meshes. Results are in `tools/pcr_cd.json` and `tools/detail_cd.json` (needs `pip install point-cloud-utils trimesh`).
+
+### Mesh compression tabs
+
+`tools/convert.py` converts every compression result it finds; `tools/mc_layout.py` then keeps only the meshes of
+Figs. 13-15 and arranges them in three tabs (run it after `convert.py`). Notes:
+- The paper's "SIR-SNC" is the `SIR-SNC-32` output: the Fig. 13 annotations equal its stats, and the Fig. 14/15
+  renders match its meshes.
+- Sizes and CDs in the ShapeNet and representation tabs are the figures' own annotations.
+- V-DMC for the ShapeNet airplane and faucet: the folder's earlier `cmp_V-DMC.npz` (kept as `old_cc_V-DMC.npz`) had missing parts; the page uses the replacement run that matches the figure.
+- `tools/remove_unused_meshes.py` lists mesh files the page no longer uses (`--yes` deletes them).

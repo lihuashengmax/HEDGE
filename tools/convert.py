@@ -257,6 +257,6 @@ for g in groups:
     (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=1))
 
 (OUT / 'manifest.json').write_text(json.dumps(manifest, indent=1))
-print('Run tools/convert_inputs.py next to add the input point clouds.')
+print('Next: tools/convert_inputs.py (input point clouds), then tools/mc_layout.py (compression tabs as in Figs. 13-15).')
 tot = sum(p.stat().st_size for p in OUT.rglob('*.glb')) / 1e6
 print(f'TOTAL {tot:.1f} MB')

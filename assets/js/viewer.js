@@ -15,8 +15,9 @@ const NOTES = {
   pcr: 'The first view is the 40K-point input. Under each method: Chamfer distance to the ground truth (mean of the two point-to-surface distances, 100K samples each way). Error maps use the paper\u2019s colour scale (0 to 0.008).',
   gen: 'Models trained on 100 Thingi10K shapes, tested on DeepFashion3D garments and Synthetic Rooms scenes without fine-tuning. The first view is the input point cloud.',
   detail: 'Detailed statues reconstructed from 2,560K points at resolution 1024, and a Waymo LiDAR street scene. These meshes have several million faces and are simplified for the browser (to 1M faces; the SALS statues keep about 3.5M, since their many non-manifold edges stop further simplification). For the statues, the number under each method is the Chamfer distance (\u00d710\u207b\u00b3, full-resolution meshes, 100K samples each way). Statue error maps show each vertex\u2019s distance to the ground truth, from 0 to 0.001 of the shape\u2019s half-diagonal (the Waymo scene has no ground truth).',
-  mc: 'Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3). Error maps run from 0 to 0.01 and are available for AOM, ScanNet, RWTT and Objaverse.',
-  repr: 'Meshes recovered directly from each representation, without any network. Under each method: surface Chamfer distance and Chamfer distance (\u00d710\u207b\u00b3). Simplified to 1M faces for the browser.',
+  mc: 'The meshes of Fig. 13. Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3). Error maps run from 0 to 0.01.',
+  sn: 'The ShapeNet meshes of Fig. 14. Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3), as annotated in the paper.',
+  repr: 'The Objaverse-XL meshes of Fig. 15. First row: meshes recovered directly from each representation, without any network (surface Chamfer distance and Chamfer distance, \u00d710\u207b\u00b3). Second row: decompressed meshes (compressed size and Chamfer distance, \u00d710\u207b\u00b3). Simplified to at most 1M faces for the browser.',
 };
 const DECIMATION_NOTE = ' Very dense meshes are simplified for the browser; the figures in the paper use the full meshes.';
 
@@ -155,6 +156,7 @@ function evict() {
 }
 
 // ---------- UI building ----------
+const isOurs = k => k === group.ours || (group.ours_also || []).includes(k);
 const methodLabel = k => group.methods.find(m => m.key === k)?.label || k;
 const fmt = (x, d = 2) => Number(x).toFixed(d);
 
@@ -162,8 +164,8 @@ function metricHTML(m) {
   const info = sample.info[m] || {};
   if (m === 'Input') return info.points >= 1e6 ? `<b>${(info.points / 1e6).toFixed(2)}M</b>points` : `<b>${Math.round(info.points / 1000)}K</b>points`;
   if (m === 'GT') return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(info.faces < 10000 ? 1 : 0)}K</b>faces`;
-  if (group.id === 'mc' && info.kb != null) return `<b>${fmt(info.kb)} KB</b>CD ${fmt(info.cd)}`;
-  if (group.id === 'repr' && info.scd != null) return `<b>${fmt(info.scd, 3)}</b>Surf. CD \u00b7 CD ${fmt(info.cd, 3)}`;
+  if (info.kb != null) return `<b>${fmt(info.kb)} KB</b>CD ${fmt(info.cd)}`;
+  if (info.scd != null) return `<b>${fmt(info.scd, 3)}</b>Surf. CD \u00b7 CD ${fmt(info.cd, 3)}`;
   if ((group.id === 'pcr' || group.id === 'detail') && info.cd != null) return `<b>${fmt(info.cd * 1e3, 3)}</b>Chamfer dist. \u00d710\u207b\u00b3`;
   return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(0)}K</b>faces`;
 }
@@ -223,10 +225,16 @@ function buildCells() {
     const cols = wide < 560 ? 2 : wide < 900 ? 3 : n <= 3 ? n : n <= 6 ? 3 : n <= 8 ? 4 : 5;
     overlay.style.setProperty('--cols', cols);
     group.methods.forEach(({ key: m }) => {
-      if (!sample.files[m]) return;
+      if (!sample.files[m]) {
+        // keep the slot when other shapes of this group have the method, so views never shift position
+        if (!group.samples.some(x => x.files[m])) return;
+        const el = document.createElement('div'); el.className = 'vw-cell vw-empty';
+        el.innerHTML = `<div class="vw-label"><span class="vw-name">${methodLabel(m)}</span></div><div class="vw-na">${m === 'GT' ? 'No ground truth for this shape' : 'Not available for this shape'}</div>`;
+        overlay.append(el); return;
+      }
       const el = document.createElement('div');
-      el.className = 'vw-cell' + (m === group.ours ? ' ours' : '');
-      const cmp = m !== group.ours ? `<button type="button" class="vw-cmp" data-m="${m}">Compare with ours</button>` : '';
+      el.className = 'vw-cell' + (isOurs(m) ? ' ours' : '');
+      const cmp = !isOurs(m) ? `<button type="button" class="vw-cmp" data-m="${m}">Compare with ours</button>` : '';
       el.innerHTML = `<div class="vw-label"><span class="vw-name">${methodLabel(m)}</span>${cmp}</div><div class="vw-metric">${metricHTML(m)}</div><div class="vw-load"><i></i></div>`;
       overlay.append(el); cells.push({ el, method: m });
     });

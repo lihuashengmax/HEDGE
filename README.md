@@ -126,3 +126,10 @@ Figs. 13-15 and arranges them in three tabs (run it after `convert.py`). Notes:
 - V-DMC for the ShapeNet airplane and faucet: the folder's earlier `cmp_V-DMC.npz` (kept as `old_cc_V-DMC.npz`) had missing parts; the page uses the replacement run that matches the figure.
 - `tools/remove_unused_meshes.py` lists mesh files the page no longer uses (`--yes` deletes them).
 - Error maps for the ShapeNet and representation & compression tabs were baked into the GLBs afterwards (vertex-to-GT distance in the npz coordinates, jet, 0-0.01, the same convention as the Fig. 13 error npz files). Re-running `convert.py` produces plain meshes for these two tabs.
+
+### Noisy inputs (Fig. 11)
+
+`tools/noise_convert.py` converts `render_robust/{abc_sals50_orig_noise010__00990546, abc_nm_sals50_orig_noise010__00991623}/work/*`
+(clean and noisy 40K-point inputs, HEDGE-PCRs, SALSs, PrimitiveUDF, UNDCs, GeoUDFs = noise fine-tuned GeoUDF, GT) and adds
+the "Noisy inputs" tab. CDs are taken from each `work/metrics.json`; error maps are vertex-to-GT distance, 0-0.02.
+

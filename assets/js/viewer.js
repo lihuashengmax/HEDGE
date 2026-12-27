@@ -13,6 +13,7 @@ const canvas = $('.vw-canvas'), hint = $('.vw-hint'), note = $('.vw-note'), colo
 // Short descriptions shown under the viewer, per task. Edit freely.
 const NOTES = {
   pcr: 'The first view is the 40K-point input. Under each method: Chamfer distance to the ground truth (mean of the two point-to-surface distances, 100K samples each way). Error maps use the paper\u2019s colour scale (0 to 0.008).',
+  noise: 'The two shapes of Fig. 11: 40K-point inputs with Gaussian noise of standard deviation 0.01, next to the clean points they were made from. Under each method: Chamfer distance (\u00d710\u207b\u00b3, paper protocol). Error maps show each vertex\u2019s distance to the ground truth, from 0 to 0.02.',
   gen: 'Models trained on 100 Thingi10K shapes, tested on DeepFashion3D garments and Synthetic Rooms scenes without fine-tuning. The first view is the input point cloud.',
   detail: 'Detailed statues reconstructed from 2,560K points at resolution 1024, and a Waymo LiDAR street scene. These meshes have several million faces and are simplified for the browser (to 1M faces; the SALS statues keep about 3.5M, since their many non-manifold edges stop further simplification). For the statues, the number under each method is the Chamfer distance (\u00d710\u207b\u00b3, full-resolution meshes, 100K samples each way). Statue error maps show each vertex\u2019s distance to the ground truth, from 0 to 0.001 of the shape\u2019s half-diagonal (the Waymo scene has no ground truth).',
   mc: 'The meshes of Fig. 13. Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3). Error maps run from 0 to 0.01.',
@@ -162,11 +163,11 @@ const fmt = (x, d = 2) => Number(x).toFixed(d);
 
 function metricHTML(m) {
   const info = sample.info[m] || {};
-  if (m === 'Input') return info.points >= 1e6 ? `<b>${(info.points / 1e6).toFixed(2)}M</b>points` : `<b>${Math.round(info.points / 1000)}K</b>points`;
+  if (info.points != null) return info.points >= 1e6 ? `<b>${(info.points / 1e6).toFixed(2)}M</b>points` : `<b>${Math.round(info.points / 1000)}K</b>points`;
   if (m === 'GT') return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(info.faces < 10000 ? 1 : 0)}K</b>faces`;
   if (info.kb != null) return `<b>${fmt(info.kb)} KB</b>CD ${fmt(info.cd)}`;
   if (info.scd != null) return `<b>${fmt(info.scd, 3)}</b>Surf. CD \u00b7 CD ${fmt(info.cd, 3)}`;
-  if ((group.id === 'pcr' || group.id === 'detail') && info.cd != null) return `<b>${fmt(info.cd * 1e3, 3)}</b>Chamfer dist. \u00d710\u207b\u00b3`;
+  if (['pcr', 'detail', 'noise'].includes(group.id) && info.cd != null) return `<b>${fmt(info.cd * 1e3, 3)}</b>Chamfer dist. \u00d710\u207b\u00b3`;
   return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(0)}K</b>faces`;
 }
 
@@ -245,7 +246,7 @@ function buildCells() {
   } else {
     const avail = group.methods.filter(m => sample.files[m.key]);
     if (!pair.l || !sample.files[pair.l]) pair.l = group.ours;
-    if (!pair.r || !sample.files[pair.r] || pair.r === pair.l) pair.r = avail.find(m => m.key !== pair.l && m.key !== 'GT' && m.key !== 'Input')?.key || 'GT';
+    if (!pair.r || !sample.files[pair.r] || pair.r === pair.l) pair.r = avail.find(m => m.key !== pair.l && m.key !== 'GT' && sample.info[m.key]?.points == null)?.key || 'GT';
     const el = document.createElement('div'); el.className = 'vw-cell';
     const opts = sel => avail.map(m => `<option value="${m.key}"${m.key === sel ? ' selected' : ''}>${m.label}</option>`).join('');
     el.innerHTML = `

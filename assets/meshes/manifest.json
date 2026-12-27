@@ -1,11 +1,12 @@
 {
- "version": "202612270035",
+ "version": "202612270105",
  "tasks": [
   {
    "id": "recon",
    "title": "Point cloud reconstruction",
    "groups": [
     "pcr",
+    "noise",
     "gen",
     "detail"
    ]
@@ -832,6 +833,204 @@
       "Input": {
        "points": 40000,
        "kb_web": 173.1
+      }
+     },
+     "err": true
+    }
+   ]
+  },
+  {
+   "id": "noise",
+   "title": "Noisy inputs (\u03c3 = 0.01)",
+   "ours": "Ours",
+   "emax": 0.02,
+   "methods": [
+    {
+     "key": "Clean",
+     "label": "Clean points"
+    },
+    {
+     "key": "Input",
+     "label": "Noisy input (\u03c3 = 0.01)"
+    },
+    {
+     "key": "Ours",
+     "label": "HEDGE-PCR (Ours)"
+    },
+    {
+     "key": "SALS",
+     "label": "SALS"
+    },
+    {
+     "key": "PrimitiveUDF",
+     "label": "PrimitiveUDF"
+    },
+    {
+     "key": "UNDC",
+     "label": "UNDC"
+    },
+    {
+     "key": "GeoUDF",
+     "label": "GeoUDF"
+    },
+    {
+     "key": "GT",
+     "label": "Ground Truth"
+    }
+   ],
+   "samples": [
+    {
+     "key": "noise00",
+     "dataset": "ABC",
+     "id": "00990546",
+     "cam": [
+      0.0,
+      -0.0,
+      4.8286
+     ],
+     "files": {
+      "Clean": "noise/noise00/Clean.glb",
+      "Input": "noise/noise00/Input.glb",
+      "Ours": "noise/noise00/Ours.glb",
+      "SALS": "noise/noise00/SALS.glb",
+      "PrimitiveUDF": "noise/noise00/PrimitiveUDF.glb",
+      "UNDC": "noise/noise00/UNDC.glb",
+      "GeoUDF": "noise/noise00/GeoUDF.glb",
+      "GT": "noise/noise00/GT.glb"
+     },
+     "info": {
+      "Clean": {
+       "points": 40000,
+       "kb_web": 184.9
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 186.7
+      },
+      "Ours": {
+       "faces": 241430,
+       "faces_web": 241430,
+       "decimated": false,
+       "color": true,
+       "kb_web": 1162.4,
+       "cd": 0.009079369716346264
+      },
+      "SALS": {
+       "faces": 206412,
+       "faces_web": 139825,
+       "decimated": false,
+       "color": true,
+       "kb_web": 899.3,
+       "cd": 0.012960060499608517
+      },
+      "PrimitiveUDF": {
+       "faces": 371632,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1470.7,
+       "cd": 0.011017260141670704
+      },
+      "UNDC": {
+       "faces": 111702,
+       "faces_web": 111702,
+       "decimated": false,
+       "color": true,
+       "kb_web": 638.9,
+       "cd": 0.011750409379601479
+      },
+      "GeoUDF": {
+       "faces": 123029,
+       "faces_web": 123029,
+       "decimated": false,
+       "color": true,
+       "kb_web": 890.9,
+       "cd": 0.011632125824689865
+      },
+      "GT": {
+       "faces": 5146,
+       "faces_web": 5146,
+       "decimated": false,
+       "color": false,
+       "kb_web": 20.6
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "noise01",
+     "dataset": "Non-manifold ABC",
+     "id": "00991623",
+     "cam": [
+      -0.0,
+      0.0604,
+      4.1657
+     ],
+     "files": {
+      "Clean": "noise/noise01/Clean.glb",
+      "Input": "noise/noise01/Input.glb",
+      "Ours": "noise/noise01/Ours.glb",
+      "SALS": "noise/noise01/SALS.glb",
+      "PrimitiveUDF": "noise/noise01/PrimitiveUDF.glb",
+      "UNDC": "noise/noise01/UNDC.glb",
+      "GeoUDF": "noise/noise01/GeoUDF.glb",
+      "GT": "noise/noise01/GT.glb"
+     },
+     "info": {
+      "Clean": {
+       "points": 40000,
+       "kb_web": 173.6
+      },
+      "Input": {
+       "points": 40000,
+       "kb_web": 178.3
+      },
+      "Ours": {
+       "faces": 97782,
+       "faces_web": 97782,
+       "decimated": false,
+       "color": true,
+       "kb_web": 463.0,
+       "cd": 0.0061638690531253815
+      },
+      "SALS": {
+       "faces": 122944,
+       "faces_web": 96861,
+       "decimated": false,
+       "color": true,
+       "kb_web": 557.0,
+       "cd": 0.008950190618634224
+      },
+      "PrimitiveUDF": {
+       "faces": 155182,
+       "faces_web": 154929,
+       "decimated": false,
+       "color": true,
+       "kb_web": 740.4,
+       "cd": 0.009110730141401291
+      },
+      "UNDC": {
+       "faces": 70836,
+       "faces_web": 70836,
+       "decimated": false,
+       "color": true,
+       "kb_web": 361.1,
+       "cd": 0.007746831048280001
+      },
+      "GeoUDF": {
+       "faces": 58301,
+       "faces_web": 58301,
+       "decimated": false,
+       "color": true,
+       "kb_web": 421.7,
+       "cd": 0.008506339974701405
+      },
+      "GT": {
+       "faces": 6404,
+       "faces_web": 6404,
+       "decimated": false,
+       "color": false,
+       "kb_web": 23.5
       }
      },
      "err": true

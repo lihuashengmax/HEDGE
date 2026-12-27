@@ -177,8 +177,9 @@ DET_M = [('Ours', 'HEDGE-PCR (Ours)'), ('SALS', 'SALS'), ('PrimitiveUDF', 'Primi
 g = dict(id='detail', title='Detailed shapes & LiDAR', ours='Ours', emax=None, maxf=1000000, methods=DET_M, samples=[])
 for sid, ds, label in [('detail/wukong', 'Detailed', 'Wukong'), ('detail/loong', 'Detailed', 'Loong'), ('waymo__banner_L45', 'Waymo', 'Waymo')]:
     files = plain_files(FR / sid / 'work', [k for k, _ in DET_M] + ['OursAug'])
+    ref = files.get('Ours')   # normalisation always from Ours.npz (input points use the same frame)
     if 'OursAug' in files: files['Ours'] = files.pop('OursAug')   # Waymo: the paper figure uses the noise-augmented model as "Ours"
-    g['samples'].append(dict(id=sid.split('/')[-1], dataset=ds, label=label, files=files))
+    g['samples'].append(dict(id=sid.split('/')[-1], dataset=ds, label=label, files=files, ref=ref))
 groups.append(g)
 
 # 4. mesh compression (Figs. meshcom_2 / meshcom_4, ShapeNet and the Objaverse-XL pair of meshcom_3)
@@ -233,7 +234,7 @@ for g in groups:
     out = dict(id=g['id'], title=g['title'], ours=g['ours'], emax=g['emax'], methods=[dict(key=k, label=l) for k, l in g['methods']], samples=[])
     for i, smp in enumerate(g['samples']):
         key = f"{g['id']}{i:02d}"; od = OUT / g['id'] / key; od.mkdir(parents=True, exist_ok=True)
-        ref = smp['files'].get('GT') or smp['files'].get(g['ours']) or next(iter(smp['files'].values()))
+        ref = smp['files'].get('GT') or smp.pop('ref', None) or smp['files'].get(g['ours']) or next(iter(smp['files'].values()))
         c, s = norm_from_gt(ref)
         ent = dict(key=key, dataset=smp['dataset'], id=smp['id'], cam=(-c * s).round(4).tolist(), files={}, info={})
         if smp.get('label'): ent['label'] = smp['label']

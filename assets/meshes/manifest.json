@@ -1,5 +1,5 @@
 {
- "version": "202612262201",
+ "version": "202612262218",
  "tasks": [
   {
    "id": "recon",
@@ -1491,6 +1491,7 @@
       "Ours": "detail/detail02/OursAug.glb",
       "SALS": "detail/detail02/SALS.glb",
       "PrimitiveUDF": "detail/detail02/PrimitiveUDF.glb",
+      "UNDC": "detail/detail02/UNDC.glb",
       "GeoUDF": "detail/detail02/GeoUDF.glb"
      },
      "info": {
@@ -1525,6 +1526,13 @@
       "Input": {
        "points": 400000,
        "kb_web": 3125.7
+      },
+      "UNDC": {
+       "faces": 2376703,
+       "faces_web": 1000000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 2767.4
       }
      },
      "label": "Waymo",

@@ -1,5 +1,5 @@
 {
- "version": "202612262150",
+ "version": "202612262201",
  "tasks": [
   {
    "id": "recon",
@@ -1326,10 +1326,6 @@
      "label": "HEDGE-PCR (Ours)"
     },
     {
-     "key": "OursAug",
-     "label": "HEDGE-PCR, noise-aug."
-    },
-    {
      "key": "SALS",
      "label": "SALS"
     },
@@ -1492,21 +1488,13 @@
      ],
      "files": {
       "Input": "detail/detail02/Input.glb",
-      "Ours": "detail/detail02/Ours.glb",
-      "OursAug": "detail/detail02/OursAug.glb",
+      "Ours": "detail/detail02/OursAug.glb",
       "SALS": "detail/detail02/SALS.glb",
       "PrimitiveUDF": "detail/detail02/PrimitiveUDF.glb",
       "GeoUDF": "detail/detail02/GeoUDF.glb"
      },
      "info": {
       "Ours": {
-       "faces": 753286,
-       "faces_web": 753286,
-       "decimated": false,
-       "color": false,
-       "kb_web": 2361.7
-      },
-      "OursAug": {
        "faces": 466917,
        "faces_web": 466917,
        "decimated": false,

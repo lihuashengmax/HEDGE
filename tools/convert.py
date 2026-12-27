@@ -172,11 +172,13 @@ for sid, ds in [('cloth__76-5', 'DeepFashion3D'), ('cloth__567-1', 'DeepFashion3
 groups.append(g)
 
 # 3. detailed shapes (Fig. pcr_4) and the Waymo scene (Fig. pcr_3)
-DET_M = [('Ours', 'HEDGE-PCR (Ours)'), ('OursAug', 'HEDGE-PCR, noise-aug.'), ('SALS', 'SALS'), ('PrimitiveUDF', 'PrimitiveUDF'),
+DET_M = [('Ours', 'HEDGE-PCR (Ours)'), ('SALS', 'SALS'), ('PrimitiveUDF', 'PrimitiveUDF'),
          ('UNDC', 'UNDC'), ('GeoUDF', 'GeoUDF'), ('GT', 'Ground Truth')]
 g = dict(id='detail', title='Detailed shapes & LiDAR', ours='Ours', emax=None, maxf=1000000, methods=DET_M, samples=[])
 for sid, ds, label in [('detail/wukong', 'Detailed', 'Wukong'), ('detail/loong', 'Detailed', 'Loong'), ('waymo__banner_L45', 'Waymo', 'Waymo')]:
-    g['samples'].append(dict(id=sid.split('/')[-1], dataset=ds, label=label, files=plain_files(FR / sid / 'work', [k for k, _ in DET_M])))
+    files = plain_files(FR / sid / 'work', [k for k, _ in DET_M] + ['OursAug'])
+    if 'OursAug' in files: files['Ours'] = files.pop('OursAug')   # Waymo: the paper figure uses the noise-augmented model as "Ours"
+    g['samples'].append(dict(id=sid.split('/')[-1], dataset=ds, label=label, files=files))
 groups.append(g)
 
 # 4. mesh compression (Figs. meshcom_2 / meshcom_4, ShapeNet and the Objaverse-XL pair of meshcom_3)

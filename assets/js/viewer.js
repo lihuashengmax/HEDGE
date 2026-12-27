@@ -65,6 +65,22 @@ controls.enableZoom = false; controls.zoomSpeed = 0.8; controls.minDistance = 0.
 let dirty = true;
 controls.addEventListener('change', () => (dirty = true));
 
+// Dragging: never start a text selection or a native drag (either one cancels the pointer and the orbit stops),
+// and render at a lower resolution while the view moves so fast drags stay smooth with many meshes on screen.
+let interacting = false, settleTimer;
+overlay.addEventListener('pointerdown', e => {
+  if (e.target.closest('button, select, a')) return;
+  e.preventDefault();
+  window.getSelection()?.removeAllRanges();
+  document.documentElement.classList.add('vw-dragging');
+}, { capture: true });
+const endDrag = () => document.documentElement.classList.remove('vw-dragging');
+window.addEventListener('pointerup', endDrag); window.addEventListener('pointercancel', endDrag);
+overlay.addEventListener('dragstart', e => e.preventDefault());
+overlay.addEventListener('selectstart', e => e.preventDefault());
+controls.addEventListener('start', () => { clearTimeout(settleTimer); interacting = true; dirty = true; });
+controls.addEventListener('end', () => { clearTimeout(settleTimer); settleTimer = setTimeout(() => { interacting = false; dirty = true; }, 350); });
+
 // zoom only with Ctrl/Cmd so the page keeps scrolling normally
 let hintTimer;
 overlay.addEventListener('wheel', e => {
@@ -74,6 +90,7 @@ overlay.addEventListener('wheel', e => {
     const off = camera.position.clone().sub(controls.target).multiplyScalar(s);
     const d = THREE.MathUtils.clamp(off.length(), controls.minDistance, controls.maxDistance);
     camera.position.copy(controls.target).add(off.setLength(d)); dirty = true;
+    interacting = true; clearTimeout(settleTimer); settleTimer = setTimeout(() => { interacting = false; dirty = true; }, 350);
   } else {
     hint.textContent = (navigator.platform || '').includes('Mac') ? 'Hold \u2318 and scroll to zoom' : 'Hold Ctrl and scroll to zoom';
     hint.classList.add('on'); clearTimeout(hintTimer); hintTimer = setTimeout(() => hint.classList.remove('on'), 1200);
@@ -323,7 +340,8 @@ root.querySelector('[data-act="reset"]').addEventListener('click', resetView);
 // ---------- render ----------
 function sizeRenderer() {
   const w = stage.clientWidth, h = stage.clientHeight;
-  const dpr = Math.min(window.devicePixelRatio || 1, mode === 'grid' && cells.length > 6 ? 1.5 : 2);
+  let dpr = Math.min(window.devicePixelRatio || 1, mode === 'grid' && cells.length > 6 ? 1.5 : 2);
+  if (interacting && (mode !== 'grid' || cells.length > 3)) dpr = Math.min(dpr, 1);
   if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) {
     renderer.setPixelRatio(dpr); renderer.setSize(w, h, false); dirty = true;
   }

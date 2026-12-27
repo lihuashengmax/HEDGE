@@ -177,6 +177,9 @@ h1 { margin: 0; font-weight: 760; font-size: clamp(3.1rem, 7.4vw, 6.6rem); line-
 .vw-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
 .vw-overlay { position: relative; display: grid; grid-template-columns: repeat(var(--cols, 5), minmax(0, 1fr)); touch-action: none; cursor: grab; outline-offset: -2px; }
 .vw-overlay:active { cursor: grabbing; }
+.vw-overlay, .vw-overlay * { -webkit-user-select: none; user-select: none; -webkit-user-drag: none; -webkit-touch-callout: none; }
+.vw-overlay select { -webkit-user-select: auto; user-select: auto; }
+html.vw-dragging, html.vw-dragging * { -webkit-user-select: none !important; user-select: none !important; cursor: grabbing !important; }
 .vw-cell { position: relative; aspect-ratio: 1 / 1; box-shadow: inset -1px -1px 0 var(--rule); }
 .vw-overlay.compare { grid-template-columns: 1fr; }
 .vw-overlay.compare .vw-cell { aspect-ratio: 16 / 9; box-shadow: none; }

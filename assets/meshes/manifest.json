@@ -1,5 +1,5 @@
 {
- "version": "202612262138",
+ "version": "202612262150",
  "tasks": [
   {
    "id": "recon",
@@ -1374,28 +1374,32 @@
        "faces_web": 999999,
        "decimated": true,
        "color": true,
-       "kb_web": 4226.3
+       "kb_web": 4226.3,
+       "cd": 6.764077158210487e-05
       },
       "PrimitiveUDF": {
        "faces": 5552463,
        "faces_web": 999999,
        "decimated": true,
        "color": true,
-       "kb_web": 4771.9
+       "kb_web": 4771.9,
+       "cd": 0.001144171559413419
       },
       "UNDC": {
        "faces": 5153040,
        "faces_web": 1000000,
        "decimated": true,
        "color": true,
-       "kb_web": 4106.5
+       "kb_web": 4106.5,
+       "cd": 9.051207549510583e-05
       },
       "GeoUDF": {
        "faces": 5089287,
        "faces_web": 999997,
        "decimated": true,
        "color": true,
-       "kb_web": 4100.6
+       "kb_web": 4100.6,
+       "cd": 0.0003225173482531705
       },
       "GT": {
        "faces": 6408569,
@@ -1435,28 +1439,32 @@
        "faces_web": 999999,
        "decimated": true,
        "color": true,
-       "kb_web": 4141.7
+       "kb_web": 4141.7,
+       "cd": 3.931919810098895e-05
       },
       "PrimitiveUDF": {
        "faces": 5618837,
        "faces_web": 999999,
        "decimated": true,
        "color": true,
-       "kb_web": 4629.5
+       "kb_web": 4629.5,
+       "cd": 0.0009786615144534642
       },
       "UNDC": {
        "faces": 4065570,
        "faces_web": 999998,
        "decimated": true,
        "color": true,
-       "kb_web": 4034.3
+       "kb_web": 4034.3,
+       "cd": 6.420908298518418e-05
       },
       "GeoUDF": {
        "faces": 4221452,
        "faces_web": 999998,
        "decimated": true,
        "color": true,
-       "kb_web": 4015.1
+       "kb_web": 4015.1,
+       "cd": 0.00027473253199826475
       },
       "GT": {
        "faces": 1318542,

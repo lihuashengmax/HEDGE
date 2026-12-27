@@ -108,3 +108,9 @@ to copy here. To add them, run on your computer from `project_page`:
 
 (needs numpy and gltfpack, like `convert.py`; it skips samples that already have an input view only if you
 remove nothing, so it is safe to re-run).
+
+### Per-shape Chamfer distance
+
+`tools/pcr_chamfer.py` (ABC/Thingi10K) and `tools/detail_chamfer.py` (Wukong, Loong) compute the numbers shown
+under each method: mean of the two point-to-surface distances, 100K samples each way, on the full-resolution
+meshes. Results are in `tools/pcr_cd.json` and `tools/detail_cd.json` (needs `pip install point-cloud-utils trimesh`).

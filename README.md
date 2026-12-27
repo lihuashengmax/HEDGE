@@ -28,7 +28,7 @@ python -m http.server 8765
 3. On GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**, branch `main`, folder `/ (root)` (or `/docs` if you used that). Save.
 4. After a minute the page is at `https://<your-username>.github.io/SALS/`. Put that URL in the paper's abstract (`Project Page: \url{...}`).
 
-Size: about 69 MB, mostly `assets/meshes/` (134 GLB files, the largest ~1.6 MB). This is within GitHub's limits (no file over 100 MB, Pages sites under 1 GB).
+Size: about 245 MB, mostly `assets/meshes/` (308 GLB files, the largest ~3.5 MB). This is within GitHub's limits (no file over 100 MB, Pages sites under 1 GB). The viewer only downloads the shape that is selected.
 
 ## What to edit before going public
 
@@ -48,27 +48,38 @@ Naming: the page uses **HEDGE-PCR** (as in the figures) and **HEDGE-MC**. The `.
 
 ## Meshes in the viewer
 
-Converted from the paper's figure data in `tpami_vis`:
+Converted from the paper's figure data in `tpami_vis` (all in each figure's camera frame, so the default view matches the figure):
 
-| Task | Source | Methods |
-|---|---|---|
-| Surface reconstruction (7 shapes) | `render/*/work/*_err.npz` | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, LoSF-UDF, POCO, GIFS, CAP-UDF, GT |
-| Garments & indoor scenes (4) | `fig_render/{cloth,rooms}__*/work/*.npz` | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, GT (garments only) |
-| Mesh compression (6) | `vis_fig5/render_view/*/work/*_err.npz` | Ours (W1), SIR-SNC, V-DMC, SparsePCGC, G-PCC, Draco, GT |
+| Tab | Source | Shapes | Methods |
+|---|---|---|---|
+| Surface reconstruction (Fig. pcr_1) | `render/*/work/*_err.npz` | 7 | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, LoSF-UDF, POCO, GIFS, CAP-UDF, GT |
+| Garments & indoor scenes (Fig. pcr_2) | `fig_render/{cloth,rooms}__*/work/*.npz` | 4 + 5 | Ours, SALS, PrimitiveUDF, UNDC, GeoUDF, GT (garments only) |
+| Detailed shapes & LiDAR (Figs. pcr_4, pcr_3) | `fig_render/detail/*`, `fig_render/waymo__banner_L45` | 3 | Ours, Ours noise-aug. (Waymo), SALS (Waymo), PrimitiveUDF, UNDC, GeoUDF, GT |
+| Mesh compression (Figs. meshcom_2/3/4) | `vis_fig5/render_view`, `vis_fig5/render`, `repr_vis/renders_final4`, `repr_vis/renders_cmp` | 15 + 4 ShapeNet + 2 Objaverse-XL | Ours (W1), SIR-SNC, SIR-SNC-32, V-DMC, SparsePCGC, G-PCC, Draco, GT |
+| Representation fidelity (Fig. meshcom_3) | `repr_vis/renders_v2/*/work/*.npz` | 2 | DV-Edge R512 / R768, TSDF R512, Points + Poisson, GT |
 
-- "Ours" is the raw network output (`Ours_err.npz`, `W1_err.npz`), not the hole-filled variants. To use those, rerun with `OURS_VARIANT=Ours_holefill W1_VARIANT=W1hf`.
-- The error-map colours are the per-vertex colours already stored in the `_err.npz` files (same scale as the paper).
-- Numbers under each method: reconstruction shows `vertex_dist_mean` from each sample's `stats.json`; compression shows `kb` and `cd` from `stats.json`.
-- Meshes above 300K faces are simplified (quadric) for the browser, and the page says so. None of our meshes needed it. Affected: SparsePCGC (all 6 compression shapes), SIR-SNC and V-DMC on some shapes, SALS / POCO / LoSF-UDF / CAP-UDF on a few reconstruction shapes, and the dragon GT. `assets/meshes/manifest.json` lists `faces` and `faces_web` for every mesh.
+Not included:
+- Ablation meshes (`render_abl`, `vis/`), as requested.
+- Noise / sparse-input robustness (Fig. pcr_5): `render_robust` only contains rendered PNGs, no meshes.
+- SALS on the two detailed statues: `fig_render/detail/*/work/SALS.npz` are 518 MB and 546 MB and could not be transferred. To add them, run `tools/convert.py` on your machine (see below); it picks them up automatically.
+- Neural implicit representation experiment (`ir_1`): that section is commented out in `main.tex`.
+
+Notes:
+- "Ours" is the raw network output (`Ours_err.npz`, `W1_err.npz`), not the hole-filled variants. Rerun with `OURS_VARIANT=Ours_holefill W1_VARIANT=W1hf` to switch.
+- **Method naming in compression:** the viewer labels the data `SIR-SNC` and `SIR-SNC-32` exactly as the files are named. The RD-curve legend in the paper says SIR-SNC and SIR-SNC-36, please check which is right and edit the labels in `tools/convert.py` (`MC_M`) or directly in `assets/meshes/manifest.json`.
+- Waymo: both `Ours` and `OursAug` (noise-augmented fine-tune) are shown; the crops in your figure folder use `OursAug`.
+- Error-map colours are the per-vertex colours stored in the `_err.npz` files (same scale as the paper). ShapeNet, Objaverse-XL, garments/rooms, detailed shapes and representation sets have no error maps, so the button is disabled there.
+- Numbers under each method: reconstruction = `vertex_dist_mean` from `stats.json`; compression = `kb` and `cd` from `stats.json`, except ShapeNet and Objaverse-XL where they were read off `renders_final4/panel.png` and `renders_cmp/panel.png`; representation = surface CD and CD from `repr_vis/metrics.json`.
+- Face budgets for the browser: 300K per mesh (1M for detailed shapes, Waymo and representation fidelity). Simplification is quadric (fast-simplification); `manifest.json` lists `faces` and `faces_web` for every mesh.
 - Files are glTF with meshopt compression (`gltfpack -cc`), positions quantised to 16 bits.
 
-To add or change shapes, edit the sample lists in `tools/convert.py` and rerun it from this folder:
+To add or change shapes, edit the group definitions in `tools/convert.py` and rerun it from this folder:
 
 ```bash
 pip install numpy scipy trimesh fast-simplification
 npm install -g gltfpack
-python tools/convert.py assets/meshes
-python tools/make_thumbs.py      # needs the local server running, see the script header
+python tools/convert.py assets/meshes          # set SALS_SRC if tpami_vis is not the parent folder
+python tools/make_thumbs.py                    # needs the local server running, see the script header
 ```
 
 ## Structure

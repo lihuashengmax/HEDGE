@@ -14,9 +14,11 @@ const canvas = $('.vw-canvas'), hint = $('.vw-hint'), note = $('.vw-note'), colo
 const NOTES = {
   pcr: 'Inputs are 40K-point clouds. Under each method: mean distance from its vertices to the ground-truth surface. Error maps use the paper\u2019s colour scale (0 to 0.008).',
   gen: 'Models trained on 100 Thingi10K shapes, tested on DeepFashion3D garments and Synthetic Rooms scenes without fine-tuning.',
-  mc: 'Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3) as reported in the paper. Error maps run from 0 to 0.01.',
+  detail: 'Detailed statues reconstructed from 2,560K points at resolution 1024, and a Waymo LiDAR street scene. These meshes have several million faces and are simplified to 1M for the browser; SALS results for the two statues are not included here.',
+  mc: 'Under each method: compressed size and Chamfer distance (\u00d710\u207b\u00b3). Error maps run from 0 to 0.01 and are available for AOM, ScanNet, RWTT and Objaverse.',
+  repr: 'Meshes recovered directly from each representation, without any network. Under each method: surface Chamfer distance and Chamfer distance (\u00d710\u207b\u00b3). Simplified to 1M faces for the browser.',
 };
-const DECIMATION_NOTE = ' Meshes above 300K faces are simplified for the browser; the figures in the paper use the full meshes.';
+const DECIMATION_NOTE = ' Very dense meshes are simplified for the browser; the figures in the paper use the full meshes.';
 
 const SURFACE = new THREE.Color('#AFC7D1');
 const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
@@ -129,10 +131,11 @@ const fmt = (x, d = 2) => Number(x).toFixed(d);
 
 function metricHTML(m) {
   const info = sample.info[m] || {};
-  if (m === 'GT') return `<b>${(info.faces / 1000).toFixed(info.faces < 10000 ? 1 : 0)}K</b>faces`;
+  if (m === 'GT') return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(info.faces < 10000 ? 1 : 0)}K</b>faces`;
   if (group.id === 'mc' && info.kb != null) return `<b>${fmt(info.kb)} KB</b>CD ${fmt(info.cd)}`;
+  if (group.id === 'repr' && info.scd != null) return `<b>${fmt(info.scd, 3)}</b>Surf. CD \u00b7 CD ${fmt(info.cd, 3)}`;
   if (info.err_mean != null) return `<b>${fmt(info.err_mean * 1e3, 3)}</b>mean dist. \u00d710\u207b\u00b3`;
-  return `<b>${(info.faces / 1000).toFixed(0)}K</b>faces`;
+  return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(0)}K</b>faces`;
 }
 
 function buildTasks() {
@@ -155,7 +158,7 @@ function buildSamples() {
     b.type = 'button'; b.role = 'option'; b.dataset.k = s.key;
     b.setAttribute('aria-selected', s === sample);
     const n = group.samples.filter(x => x.dataset === s.dataset).length;
-    const label = n > 1 ? `${s.dataset} ${counts[s.dataset]}` : s.dataset;
+    const label = s.label || (n > 1 ? `${s.dataset} ${counts[s.dataset]}` : s.dataset);
     b.title = `${s.dataset}: ${s.id}`;
     b.innerHTML = `<img src="${ROOT}thumbs/${s.key}.webp" alt="" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'ph'}))"><span>${label}</span>`;
     b.addEventListener('click', () => selectSample(s.key));
@@ -167,9 +170,9 @@ function buildCells() {
   overlay.innerHTML = ''; cells.length = 0;
   overlay.classList.toggle('compare', mode === 'compare');
   if (mode === 'grid') {
-    const n = group.methods.length;
+    const n = group.methods.filter(m => sample.files[m.key]).length;
     const wide = stage.clientWidth;
-    const cols = wide < 560 ? 2 : wide < 900 ? 3 : n <= 6 ? 3 : n <= 8 ? 4 : 5;
+    const cols = wide < 560 ? 2 : wide < 900 ? 3 : n <= 3 ? n : n <= 6 ? 3 : n <= 8 ? 4 : 5;
     overlay.style.setProperty('--cols', cols);
     group.methods.forEach(({ key: m }) => {
       if (!sample.files[m]) return;
@@ -254,12 +257,8 @@ function selectGroup(id) {
   group = manifest.groups.find(g => g.id === id);
   tasksEl.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.g === id));
   pair = { l: null, r: null };
-  const hasErr = group.id !== 'gen';
-  root.querySelector('[data-shade="error"]').disabled = !hasErr;
-  if (!hasErr && shade === 'error') setShade('surface');
-  colorbar.classList.toggle('off', !hasErr);
   colorbar.querySelector('.cb-max').textContent = group.emax ?? '';
-  const anyDec = group.samples.some(s => Object.values(s.info).some(i => i.decimated));
+  const anyDec = group.id !== 'detail' && group.id !== 'repr' && group.samples.some(s => Object.values(s.info).some(i => i.decimated));
   note.textContent = (NOTES[group.id] || '') + (anyDec ? DECIMATION_NOTE : '');
   buildSamples();
   selectSample(group.samples[0].key);
@@ -268,6 +267,11 @@ function selectGroup(id) {
 function selectSample(k) {
   sample = group.samples.find(s => s.key === k);
   samplesEl.querySelectorAll('button').forEach(b => b.setAttribute('aria-selected', b.dataset.k === k));
+  const hasErr = !!sample.err;
+  const eb = root.querySelector('[data-shade="error"]');
+  eb.disabled = !hasErr; eb.title = hasErr ? '' : 'No error maps for this shape';
+  if (!hasErr && shade === 'error') setShade('surface');
+  colorbar.classList.toggle('off', !hasErr);
   buildCells(); ensureLoaded(); evict(); resetView();
 }
 

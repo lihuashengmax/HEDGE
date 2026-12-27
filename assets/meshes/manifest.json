@@ -74,6 +74,7 @@
        "faces": 46086,
        "faces_web": 46086,
        "decimated": false,
+       "color": true,
        "kb_web": 189.8,
        "err_mean": 0.00027537458749668156
       },
@@ -81,6 +82,7 @@
        "faces": 88768,
        "faces_web": 87824,
        "decimated": false,
+       "color": true,
        "kb_web": 353.5,
        "err_mean": 0.0003213305085794661
       },
@@ -88,6 +90,7 @@
        "faces": 46341,
        "faces_web": 46341,
        "decimated": false,
+       "color": true,
        "kb_web": 185.8,
        "err_mean": 0.00039535968940998913
       },
@@ -95,6 +98,7 @@
        "faces": 47580,
        "faces_web": 47580,
        "decimated": false,
+       "color": true,
        "kb_web": 196.1,
        "err_mean": 0.0005246722194064289
       },
@@ -102,6 +106,7 @@
        "faces": 36702,
        "faces_web": 36702,
        "decimated": false,
+       "color": true,
        "kb_web": 159.8,
        "err_mean": 0.0004846255715929416
       },
@@ -109,6 +114,7 @@
        "faces": 94588,
        "faces_web": 94577,
        "decimated": false,
+       "color": true,
        "kb_web": 387.1,
        "err_mean": 0.001047315498736092
       },
@@ -116,6 +122,7 @@
        "faces": 46160,
        "faces_web": 46156,
        "decimated": false,
+       "color": true,
        "kb_web": 188.2,
        "err_mean": 0.0007106285452956863
       },
@@ -123,6 +130,7 @@
        "faces": 59477,
        "faces_web": 59477,
        "decimated": false,
+       "color": true,
        "kb_web": 339.0,
        "err_mean": 0.0028551257475147203
       },
@@ -130,6 +138,7 @@
        "faces": 258765,
        "faces_web": 258758,
        "decimated": false,
+       "color": true,
        "kb_web": 1044.3,
        "err_mean": 0.049855552172658774
       },
@@ -137,9 +146,11 @@
        "faces": 8054,
        "faces_web": 8054,
        "decimated": false,
+       "color": false,
        "kb_web": 30.6
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "pcr01",
@@ -167,6 +178,7 @@
        "faces": 241662,
        "faces_web": 241662,
        "decimated": false,
+       "color": true,
        "kb_web": 1003.8,
        "err_mean": 0.00042046132164517605
       },
@@ -174,6 +186,7 @@
        "faces": 438988,
        "faces_web": 300000,
        "decimated": true,
+       "color": true,
        "kb_web": 1287.5,
        "err_mean": 0.0005623044788074053
       },
@@ -181,6 +194,7 @@
        "faces": 236530,
        "faces_web": 236527,
        "decimated": false,
+       "color": true,
        "kb_web": 945.7,
        "err_mean": 0.0005222198226263248
       },
@@ -188,6 +202,7 @@
        "faces": 249202,
        "faces_web": 249202,
        "decimated": false,
+       "color": true,
        "kb_web": 1048.3,
        "err_mean": 0.0006660944868725553
       },
@@ -195,6 +210,7 @@
        "faces": 187423,
        "faces_web": 187423,
        "decimated": false,
+       "color": true,
        "kb_web": 851.8,
        "err_mean": 0.0011010208722401036
       },
@@ -202,6 +218,7 @@
        "faces": 474882,
        "faces_web": 299999,
        "decimated": true,
+       "color": true,
        "kb_web": 1277.1,
        "err_mean": 0.0029639798807298916
       },
@@ -209,6 +226,7 @@
        "faces": 309308,
        "faces_web": 300000,
        "decimated": true,
+       "color": true,
        "kb_web": 1189.5,
        "err_mean": 0.020715616674991756
       },
@@ -216,6 +234,7 @@
        "faces": 279937,
        "faces_web": 279937,
        "decimated": false,
+       "color": true,
        "kb_web": 1584.0,
        "err_mean": 0.0030738649623543095
       },
@@ -223,6 +242,7 @@
        "faces": 250743,
        "faces_web": 250743,
        "decimated": false,
+       "color": true,
        "kb_web": 1146.9,
        "err_mean": 0.0022238821640400497
       },
@@ -230,9 +250,11 @@
        "faces": 10106,
        "faces_web": 10106,
        "decimated": false,
+       "color": false,
        "kb_web": 39.1
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "pcr02",
@@ -260,6 +282,7 @@
        "faces": 148672,
        "faces_web": 148672,
        "decimated": false,
+       "color": true,
        "kb_web": 609.9,
        "err_mean": 0.00022830428699849832
       },
@@ -267,6 +290,7 @@
        "faces": 280140,
        "faces_web": 277215,
        "decimated": false,
+       "color": true,
        "kb_web": 1096.6,
        "err_mean": 0.0002969609184006563
       },
@@ -274,6 +298,7 @@
        "faces": 148441,
        "faces_web": 148441,
        "decimated": false,
+       "color": true,
        "kb_web": 579.6,
        "err_mean": 0.0003871230036130741
       },
@@ -281,6 +306,7 @@
        "faces": 151878,
        "faces_web": 151878,
        "decimated": false,
+       "color": true,
        "kb_web": 633.9,
        "err_mean": 0.0004494048570774772
       },
@@ -288,6 +314,7 @@
        "faces": 115220,
        "faces_web": 115220,
        "decimated": false,
+       "color": true,
        "kb_web": 497.9,
        "err_mean": 0.0005302752660270076
       },
@@ -295,6 +322,7 @@
        "faces": 291736,
        "faces_web": 291645,
        "decimated": false,
+       "color": true,
        "kb_web": 1139.2,
        "err_mean": 0.0010317149231642423
       },
@@ -302,6 +330,7 @@
        "faces": 228730,
        "faces_web": 228728,
        "decimated": false,
+       "color": true,
        "kb_web": 877.3,
        "err_mean": 0.052034529480832425
       },
@@ -309,6 +338,7 @@
        "faces": 181422,
        "faces_web": 181422,
        "decimated": false,
+       "color": true,
        "kb_web": 1041.2,
        "err_mean": 0.0027046045755035357
       },
@@ -316,6 +346,7 @@
        "faces": 155928,
        "faces_web": 155928,
        "decimated": false,
+       "color": true,
        "kb_web": 677.5,
        "err_mean": 0.0009132564966261496
       },
@@ -323,9 +354,11 @@
        "faces": 31572,
        "faces_web": 31572,
        "decimated": false,
+       "color": false,
        "kb_web": 103.0
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "pcr03",
@@ -353,6 +386,7 @@
        "faces": 42022,
        "faces_web": 42022,
        "decimated": false,
+       "color": true,
        "kb_web": 171.5,
        "err_mean": 0.00027208452264198033
       },
@@ -360,6 +394,7 @@
        "faces": 81344,
        "faces_web": 80748,
        "decimated": false,
+       "color": true,
        "kb_web": 317.5,
        "err_mean": 0.000263717989561633
       },
@@ -367,6 +402,7 @@
        "faces": 41932,
        "faces_web": 41932,
        "decimated": false,
+       "color": true,
        "kb_web": 163.5,
        "err_mean": 0.0003196868422836698
       },
@@ -374,6 +410,7 @@
        "faces": 43004,
        "faces_web": 43004,
        "decimated": false,
+       "color": true,
        "kb_web": 180.0,
        "err_mean": 0.000593149173923813
       },
@@ -381,6 +418,7 @@
        "faces": 31794,
        "faces_web": 31794,
        "decimated": false,
+       "color": true,
        "kb_web": 135.7,
        "err_mean": 0.0004003745609452279
       },
@@ -388,6 +426,7 @@
        "faces": 73944,
        "faces_web": 73625,
        "decimated": false,
+       "color": true,
        "kb_web": 290.7,
        "err_mean": 0.0011456481747009327
       },
@@ -395,6 +434,7 @@
        "faces": 171724,
        "faces_web": 171722,
        "decimated": false,
+       "color": true,
        "kb_web": 633.6,
        "err_mean": 0.0018523683486842087
       },
@@ -402,6 +442,7 @@
        "faces": 58951,
        "faces_web": 58951,
        "decimated": false,
+       "color": true,
        "kb_web": 334.2,
        "err_mean": 0.0035748571390720628
       },
@@ -409,6 +450,7 @@
        "faces": 132661,
        "faces_web": 132661,
        "decimated": false,
+       "color": true,
        "kb_web": 516.1,
        "err_mean": 0.0017939352511755445
       },
@@ -416,9 +458,11 @@
        "faces": 15488,
        "faces_web": 15487,
        "decimated": false,
+       "color": false,
        "kb_web": 51.9
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "pcr04",
@@ -446,6 +490,7 @@
        "faces": 19898,
        "faces_web": 19898,
        "decimated": false,
+       "color": true,
        "kb_web": 86.8,
        "err_mean": 0.0005239007669883972
       },
@@ -453,6 +498,7 @@
        "faces": 40208,
        "faces_web": 39775,
        "decimated": false,
+       "color": true,
        "kb_web": 165.3,
        "err_mean": 0.00044286504676983407
       },
@@ -460,6 +506,7 @@
        "faces": 19848,
        "faces_web": 19848,
        "decimated": false,
+       "color": true,
        "kb_web": 82.3,
        "err_mean": 0.0005078105740642615
       },
@@ -467,6 +514,7 @@
        "faces": 21062,
        "faces_web": 21062,
        "decimated": false,
+       "color": true,
        "kb_web": 89.8,
        "err_mean": 0.0007389361832719825
       },
@@ -474,6 +522,7 @@
        "faces": 15932,
        "faces_web": 15932,
        "decimated": false,
+       "color": true,
        "kb_web": 71.4,
        "err_mean": 0.0006970512179520445
       },
@@ -481,6 +530,7 @@
        "faces": 40944,
        "faces_web": 40924,
        "decimated": false,
+       "color": true,
        "kb_web": 176.9,
        "err_mean": 0.00207393916458922
       },
@@ -488,6 +538,7 @@
        "faces": 85998,
        "faces_web": 85996,
        "decimated": false,
+       "color": true,
        "kb_web": 323.6,
        "err_mean": 0.0011387271972494765
       },
@@ -495,6 +546,7 @@
        "faces": 30819,
        "faces_web": 30819,
        "decimated": false,
+       "color": true,
        "kb_web": 172.3,
        "err_mean": 0.006999849167155374
       },
@@ -502,6 +554,7 @@
        "faces": 107747,
        "faces_web": 107743,
        "decimated": false,
+       "color": true,
        "kb_web": 459.5,
        "err_mean": 0.0025770826516835327
       },
@@ -509,9 +562,11 @@
        "faces": 48990,
        "faces_web": 48990,
        "decimated": false,
+       "color": false,
        "kb_web": 157.2
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "pcr05",
@@ -539,6 +594,7 @@
        "faces": 94140,
        "faces_web": 94140,
        "decimated": false,
+       "color": true,
        "kb_web": 386.6,
        "err_mean": 0.00035949660550555905
       },
@@ -546,6 +602,7 @@
        "faces": 177700,
        "faces_web": 173820,
        "decimated": false,
+       "color": true,
        "kb_web": 705.1,
        "err_mean": 0.0007950643211046567
       },
@@ -553,6 +610,7 @@
        "faces": 92598,
        "faces_web": 92596,
        "decimated": false,
+       "color": true,
        "kb_web": 366.8,
        "err_mean": 0.0003713675165566012
       },
@@ -560,6 +618,7 @@
        "faces": 95144,
        "faces_web": 95144,
        "decimated": false,
+       "color": true,
        "kb_web": 387.2,
        "err_mean": 0.0006004174631119284
       },
@@ -567,6 +626,7 @@
        "faces": 75309,
        "faces_web": 75309,
        "decimated": false,
+       "color": true,
        "kb_web": 327.6,
        "err_mean": 0.0009406278459887025
       },
@@ -574,6 +634,7 @@
        "faces": 189168,
        "faces_web": 188879,
        "decimated": false,
+       "color": true,
        "kb_web": 785.0,
        "err_mean": 0.00244985721475525
       },
@@ -581,6 +642,7 @@
        "faces": 403474,
        "faces_web": 300000,
        "decimated": true,
+       "color": true,
        "kb_web": 1196.4,
        "err_mean": 0.005036603408416203
       },
@@ -588,6 +650,7 @@
        "faces": 116004,
        "faces_web": 116004,
        "decimated": false,
+       "color": true,
        "kb_web": 595.1,
        "err_mean": 0.0038370664274248027
       },
@@ -595,6 +658,7 @@
        "faces": 261245,
        "faces_web": 261245,
        "decimated": false,
+       "color": true,
        "kb_web": 1093.1,
        "err_mean": 0.0020401986145149095
       },
@@ -602,9 +666,11 @@
        "faces": 12808,
        "faces_web": 12808,
        "decimated": false,
+       "color": false,
        "kb_web": 46.5
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "pcr06",
@@ -632,6 +698,7 @@
        "faces": 34186,
        "faces_web": 34186,
        "decimated": false,
+       "color": true,
        "kb_web": 141.4,
        "err_mean": 0.00042260784153826917
       },
@@ -639,6 +706,7 @@
        "faces": 61512,
        "faces_web": 60003,
        "decimated": false,
+       "color": true,
        "kb_web": 253.9,
        "err_mean": 0.000600871945271194
       },
@@ -646,6 +714,7 @@
        "faces": 24054,
        "faces_web": 24054,
        "decimated": false,
+       "color": true,
        "kb_web": 103.9,
        "err_mean": 0.0005503925900832531
       },
@@ -653,6 +722,7 @@
        "faces": 34710,
        "faces_web": 34710,
        "decimated": false,
+       "color": true,
        "kb_web": 143.8,
        "err_mean": 0.000760487111859072
       },
@@ -660,6 +730,7 @@
        "faces": 23410,
        "faces_web": 23410,
        "decimated": false,
+       "color": true,
        "kb_web": 115.5,
        "err_mean": 0.0013074305185101951
       },
@@ -667,6 +738,7 @@
        "faces": 54076,
        "faces_web": 54050,
        "decimated": false,
+       "color": true,
        "kb_web": 226.7,
        "err_mean": 0.0014665142525012841
       },
@@ -674,6 +746,7 @@
        "faces": 141760,
        "faces_web": 141760,
        "decimated": false,
+       "color": true,
        "kb_web": 524.5,
        "err_mean": 0.0008416789550262793
       },
@@ -681,6 +754,7 @@
        "faces": 42163,
        "faces_web": 42163,
        "decimated": false,
+       "color": true,
        "kb_web": 221.9,
        "err_mean": 0.003561374176359335
       },
@@ -688,6 +762,7 @@
        "faces": 309286,
        "faces_web": 299999,
        "decimated": true,
+       "color": true,
        "kb_web": 1135.2,
        "err_mean": 0.049173395472319976
       },
@@ -695,9 +770,11 @@
        "faces": 7578,
        "faces_web": 7578,
        "decimated": false,
+       "color": false,
        "kb_web": 28.3
       }
-     }
+     },
+     "err": true
     }
    ]
   },
@@ -705,6 +782,7 @@
    "id": "gen",
    "title": "Garments & indoor scenes",
    "ours": "Ours",
+   "emax": null,
    "methods": [
     {
      "key": "Ours",
@@ -754,39 +832,46 @@
        "faces": 46214,
        "faces_web": 46214,
        "decimated": false,
+       "color": false,
        "kb_web": 161.6
       },
       "SALS": {
        "faces": 90144,
        "faces_web": 89328,
        "decimated": false,
+       "color": false,
        "kb_web": 295.0
       },
       "PrimitiveUDF": {
        "faces": 46592,
        "faces_web": 46592,
        "decimated": false,
+       "color": false,
        "kb_web": 153.2
       },
       "UNDC": {
        "faces": 47262,
        "faces_web": 47262,
        "decimated": false,
+       "color": false,
        "kb_web": 163.8
       },
       "GeoUDF": {
        "faces": 37378,
        "faces_web": 37378,
        "decimated": false,
+       "color": false,
        "kb_web": 130.9
       },
       "GT": {
        "faces": 73152,
        "faces_web": 73152,
        "decimated": false,
+       "color": false,
        "kb_web": 221.5
       }
-     }
+     },
+     "err": false
     },
     {
      "key": "gen01",
@@ -810,42 +895,175 @@
        "faces": 47418,
        "faces_web": 47418,
        "decimated": false,
+       "color": false,
        "kb_web": 164.0
       },
       "SALS": {
        "faces": 92872,
        "faces_web": 92128,
        "decimated": false,
+       "color": false,
        "kb_web": 304.6
       },
       "PrimitiveUDF": {
        "faces": 47638,
        "faces_web": 47638,
        "decimated": false,
+       "color": false,
        "kb_web": 155.2
       },
       "UNDC": {
        "faces": 48540,
        "faces_web": 48540,
        "decimated": false,
+       "color": false,
        "kb_web": 165.5
       },
       "GeoUDF": {
        "faces": 37976,
        "faces_web": 37976,
        "decimated": false,
+       "color": false,
        "kb_web": 132.4
       },
       "GT": {
        "faces": 52800,
        "faces_web": 52800,
        "decimated": false,
+       "color": false,
        "kb_web": 163.1
       }
-     }
+     },
+     "err": false
     },
     {
      "key": "gen02",
+     "dataset": "DeepFashion3D",
+     "id": "230-1",
+     "cam": [
+      -0.0001,
+      -0.0127,
+      2.4748
+     ],
+     "files": {
+      "Ours": "gen/gen02/Ours.glb",
+      "SALS": "gen/gen02/SALS.glb",
+      "PrimitiveUDF": "gen/gen02/PrimitiveUDF.glb",
+      "UNDC": "gen/gen02/UNDC.glb",
+      "GeoUDF": "gen/gen02/GeoUDF.glb",
+      "GT": "gen/gen02/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 60104,
+       "faces_web": 60104,
+       "decimated": false,
+       "color": false,
+       "kb_web": 210.8
+      },
+      "SALS": {
+       "faces": 117968,
+       "faces_web": 116973,
+       "decimated": false,
+       "color": false,
+       "kb_web": 385.0
+      },
+      "PrimitiveUDF": {
+       "faces": 60258,
+       "faces_web": 60258,
+       "decimated": false,
+       "color": false,
+       "kb_web": 194.8
+      },
+      "UNDC": {
+       "faces": 61350,
+       "faces_web": 61350,
+       "decimated": false,
+       "color": false,
+       "kb_web": 212.6
+      },
+      "GeoUDF": {
+       "faces": 48549,
+       "faces_web": 48549,
+       "decimated": false,
+       "color": false,
+       "kb_web": 171.0
+      },
+      "GT": {
+       "faces": 73152,
+       "faces_web": 73152,
+       "decimated": false,
+       "color": false,
+       "kb_web": 225.2
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "gen03",
+     "dataset": "DeepFashion3D",
+     "id": "385-2",
+     "cam": [
+      0.0022,
+      -0.0222,
+      2.5039
+     ],
+     "files": {
+      "Ours": "gen/gen03/Ours.glb",
+      "SALS": "gen/gen03/SALS.glb",
+      "PrimitiveUDF": "gen/gen03/PrimitiveUDF.glb",
+      "UNDC": "gen/gen03/UNDC.glb",
+      "GeoUDF": "gen/gen03/GeoUDF.glb",
+      "GT": "gen/gen03/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 53704,
+       "faces_web": 53704,
+       "decimated": false,
+       "color": false,
+       "kb_web": 189.6
+      },
+      "SALS": {
+       "faces": 105016,
+       "faces_web": 103917,
+       "decimated": false,
+       "color": false,
+       "kb_web": 344.7
+      },
+      "PrimitiveUDF": {
+       "faces": 54102,
+       "faces_web": 54102,
+       "decimated": false,
+       "color": false,
+       "kb_web": 171.6
+      },
+      "UNDC": {
+       "faces": 54942,
+       "faces_web": 54942,
+       "decimated": false,
+       "color": false,
+       "kb_web": 191.3
+      },
+      "GeoUDF": {
+       "faces": 43655,
+       "faces_web": 43655,
+       "decimated": false,
+       "color": false,
+       "kb_web": 155.6
+      },
+      "GT": {
+       "faces": 52800,
+       "faces_web": 52800,
+       "decimated": false,
+       "color": false,
+       "kb_web": 164.8
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "gen04",
      "dataset": "Synthetic Rooms",
      "id": "rooms_04_00000219",
      "cam": [
@@ -854,47 +1072,53 @@
       2.134
      ],
      "files": {
-      "Ours": "gen/gen02/Ours.glb",
-      "SALS": "gen/gen02/SALS.glb",
-      "PrimitiveUDF": "gen/gen02/PrimitiveUDF.glb",
-      "UNDC": "gen/gen02/UNDC.glb",
-      "GeoUDF": "gen/gen02/GeoUDF.glb"
+      "Ours": "gen/gen04/Ours.glb",
+      "SALS": "gen/gen04/SALS.glb",
+      "PrimitiveUDF": "gen/gen04/PrimitiveUDF.glb",
+      "UNDC": "gen/gen04/UNDC.glb",
+      "GeoUDF": "gen/gen04/GeoUDF.glb"
      },
      "info": {
       "Ours": {
        "faces": 85782,
        "faces_web": 85782,
        "decimated": false,
+       "color": false,
        "kb_web": 288.1
       },
       "SALS": {
        "faces": 398324,
        "faces_web": 300000,
        "decimated": true,
+       "color": false,
        "kb_web": 959.1
       },
       "PrimitiveUDF": {
        "faces": 86032,
        "faces_web": 86021,
        "decimated": false,
+       "color": false,
        "kb_web": 270.0
       },
       "UNDC": {
        "faces": 84042,
        "faces_web": 84042,
        "decimated": false,
+       "color": false,
        "kb_web": 268.5
       },
       "GeoUDF": {
        "faces": 73768,
        "faces_web": 73768,
        "decimated": false,
+       "color": false,
        "kb_web": 248.8
       }
-     }
+     },
+     "err": false
     },
     {
-     "key": "gen03",
+     "key": "gen05",
      "dataset": "Synthetic Rooms",
      "id": "rooms_05_00000622",
      "cam": [
@@ -903,44 +1127,421 @@
       2.4483
      ],
      "files": {
-      "Ours": "gen/gen03/Ours.glb",
-      "SALS": "gen/gen03/SALS.glb",
-      "PrimitiveUDF": "gen/gen03/PrimitiveUDF.glb",
-      "UNDC": "gen/gen03/UNDC.glb",
-      "GeoUDF": "gen/gen03/GeoUDF.glb"
+      "Ours": "gen/gen05/Ours.glb",
+      "SALS": "gen/gen05/SALS.glb",
+      "PrimitiveUDF": "gen/gen05/PrimitiveUDF.glb",
+      "UNDC": "gen/gen05/UNDC.glb",
+      "GeoUDF": "gen/gen05/GeoUDF.glb"
      },
      "info": {
       "Ours": {
        "faces": 97838,
        "faces_web": 97838,
        "decimated": false,
+       "color": false,
        "kb_web": 329.6
       },
       "SALS": {
        "faces": 451160,
        "faces_web": 300000,
        "decimated": true,
+       "color": false,
        "kb_web": 970.8
       },
       "PrimitiveUDF": {
        "faces": 96390,
        "faces_web": 96388,
        "decimated": false,
+       "color": false,
        "kb_web": 306.8
       },
       "UNDC": {
        "faces": 96638,
        "faces_web": 96638,
        "decimated": false,
+       "color": false,
        "kb_web": 316.3
       },
       "GeoUDF": {
        "faces": 80972,
        "faces_web": 80972,
        "decimated": false,
+       "color": false,
        "kb_web": 282.1
       }
-     }
+     },
+     "err": false
+    },
+    {
+     "key": "gen06",
+     "dataset": "Synthetic Rooms",
+     "id": "rooms_04_00000165",
+     "cam": [
+      -0.0056,
+      0.0589,
+      2.1994
+     ],
+     "files": {
+      "Ours": "gen/gen06/Ours.glb",
+      "SALS": "gen/gen06/SALS.glb",
+      "PrimitiveUDF": "gen/gen06/PrimitiveUDF.glb",
+      "UNDC": "gen/gen06/UNDC.glb",
+      "GeoUDF": "gen/gen06/GeoUDF.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 62880,
+       "faces_web": 62880,
+       "decimated": false,
+       "color": false,
+       "kb_web": 210.6
+      },
+      "SALS": {
+       "faces": 283964,
+       "faces_web": 280415,
+       "decimated": false,
+       "color": false,
+       "kb_web": 873.5
+      },
+      "PrimitiveUDF": {
+       "faces": 61876,
+       "faces_web": 61876,
+       "decimated": false,
+       "color": false,
+       "kb_web": 195.7
+      },
+      "UNDC": {
+       "faces": 62638,
+       "faces_web": 62638,
+       "decimated": false,
+       "color": false,
+       "kb_web": 205.1
+      },
+      "GeoUDF": {
+       "faces": 52654,
+       "faces_web": 52654,
+       "decimated": false,
+       "color": false,
+       "kb_web": 181.3
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "gen07",
+     "dataset": "Synthetic Rooms",
+     "id": "rooms_05_00000567",
+     "cam": [
+      0.0002,
+      -0.0001,
+      2.5712
+     ],
+     "files": {
+      "Ours": "gen/gen07/Ours.glb",
+      "SALS": "gen/gen07/SALS.glb",
+      "PrimitiveUDF": "gen/gen07/PrimitiveUDF.glb",
+      "UNDC": "gen/gen07/UNDC.glb",
+      "GeoUDF": "gen/gen07/GeoUDF.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 73954,
+       "faces_web": 73954,
+       "decimated": false,
+       "color": false,
+       "kb_web": 247.1
+      },
+      "SALS": {
+       "faces": 337400,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 936.3
+      },
+      "PrimitiveUDF": {
+       "faces": 70553,
+       "faces_web": 70548,
+       "decimated": false,
+       "color": false,
+       "kb_web": 224.9
+      },
+      "UNDC": {
+       "faces": 75786,
+       "faces_web": 75786,
+       "decimated": false,
+       "color": false,
+       "kb_web": 241.0
+      },
+      "GeoUDF": {
+       "faces": 62564,
+       "faces_web": 62564,
+       "decimated": false,
+       "color": false,
+       "kb_web": 212.1
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "gen08",
+     "dataset": "Synthetic Rooms",
+     "id": "rooms_06_00000409",
+     "cam": [
+      0.0016,
+      0.0127,
+      2.5369
+     ],
+     "files": {
+      "Ours": "gen/gen08/Ours.glb",
+      "SALS": "gen/gen08/SALS.glb",
+      "PrimitiveUDF": "gen/gen08/PrimitiveUDF.glb",
+      "UNDC": "gen/gen08/UNDC.glb",
+      "GeoUDF": "gen/gen08/GeoUDF.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 71480,
+       "faces_web": 71480,
+       "decimated": false,
+       "color": false,
+       "kb_web": 239.2
+      },
+      "SALS": {
+       "faces": 326224,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 945.2
+      },
+      "PrimitiveUDF": {
+       "faces": 68368,
+       "faces_web": 68368,
+       "decimated": false,
+       "color": false,
+       "kb_web": 220.7
+      },
+      "UNDC": {
+       "faces": 71274,
+       "faces_web": 71274,
+       "decimated": false,
+       "color": false,
+       "kb_web": 233.1
+      },
+      "GeoUDF": {
+       "faces": 60101,
+       "faces_web": 60101,
+       "decimated": false,
+       "color": false,
+       "kb_web": 204.9
+      }
+     },
+     "err": false
+    }
+   ]
+  },
+  {
+   "id": "detail",
+   "title": "Detailed shapes & LiDAR",
+   "ours": "Ours",
+   "emax": null,
+   "methods": [
+    {
+     "key": "Ours",
+     "label": "HEDGE-PCR (Ours)"
+    },
+    {
+     "key": "OursAug",
+     "label": "HEDGE-PCR, noise-aug."
+    },
+    {
+     "key": "SALS",
+     "label": "SALS"
+    },
+    {
+     "key": "PrimitiveUDF",
+     "label": "PrimitiveUDF"
+    },
+    {
+     "key": "UNDC",
+     "label": "UNDC"
+    },
+    {
+     "key": "GeoUDF",
+     "label": "GeoUDF"
+    },
+    {
+     "key": "GT",
+     "label": "Ground Truth"
+    }
+   ],
+   "samples": [
+    {
+     "key": "detail00",
+     "dataset": "Detailed",
+     "id": "wukong",
+     "cam": [
+      -0.0,
+      0.0117,
+      4.0923
+     ],
+     "files": {
+      "Ours": "detail/detail00/Ours.glb",
+      "PrimitiveUDF": "detail/detail00/PrimitiveUDF.glb",
+      "UNDC": "detail/detail00/UNDC.glb",
+      "GeoUDF": "detail/detail00/GeoUDF.glb",
+      "GT": "detail/detail00/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 4969450,
+       "faces_web": 999999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3418.7
+      },
+      "PrimitiveUDF": {
+       "faces": 5552463,
+       "faces_web": 999999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3493.4
+      },
+      "UNDC": {
+       "faces": 5153040,
+       "faces_web": 1000000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3282.0
+      },
+      "GeoUDF": {
+       "faces": 5089287,
+       "faces_web": 999997,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3111.4
+      },
+      "GT": {
+       "faces": 6408569,
+       "faces_web": 999999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3075.6
+      }
+     },
+     "label": "Wukong",
+     "err": false
+    },
+    {
+     "key": "detail01",
+     "dataset": "Detailed",
+     "id": "loong",
+     "cam": [
+      -0.119,
+      0.0262,
+      5.1209
+     ],
+     "files": {
+      "Ours": "detail/detail01/Ours.glb",
+      "PrimitiveUDF": "detail/detail01/PrimitiveUDF.glb",
+      "UNDC": "detail/detail01/UNDC.glb",
+      "GeoUDF": "detail/detail01/GeoUDF.glb",
+      "GT": "detail/detail01/GT.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 3977182,
+       "faces_web": 999999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3494.2
+      },
+      "PrimitiveUDF": {
+       "faces": 5618837,
+       "faces_web": 999999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3390.0
+      },
+      "UNDC": {
+       "faces": 4065570,
+       "faces_web": 999998,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3358.1
+      },
+      "GeoUDF": {
+       "faces": 4221452,
+       "faces_web": 999998,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3075.7
+      },
+      "GT": {
+       "faces": 1318542,
+       "faces_web": 1000000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3043.7
+      }
+     },
+     "label": "Loong",
+     "err": false
+    },
+    {
+     "key": "detail02",
+     "dataset": "Waymo",
+     "id": "waymo__banner_L45",
+     "cam": [
+      -0.0262,
+      -0.0729,
+      1.7535
+     ],
+     "files": {
+      "Ours": "detail/detail02/Ours.glb",
+      "OursAug": "detail/detail02/OursAug.glb",
+      "SALS": "detail/detail02/SALS.glb",
+      "PrimitiveUDF": "detail/detail02/PrimitiveUDF.glb",
+      "GeoUDF": "detail/detail02/GeoUDF.glb"
+     },
+     "info": {
+      "Ours": {
+       "faces": 753286,
+       "faces_web": 753286,
+       "decimated": false,
+       "color": false,
+       "kb_web": 2361.7
+      },
+      "OursAug": {
+       "faces": 466917,
+       "faces_web": 466917,
+       "decimated": false,
+       "color": false,
+       "kb_web": 1517.5
+      },
+      "SALS": {
+       "faces": 5774952,
+       "faces_web": 1244668,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3474.3
+      },
+      "PrimitiveUDF": {
+       "faces": 1389636,
+       "faces_web": 999998,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3262.9
+      },
+      "GeoUDF": {
+       "faces": 932360,
+       "faces_web": 932360,
+       "decimated": false,
+       "color": false,
+       "kb_web": 3562.2
+      }
+     },
+     "label": "Waymo",
+     "err": false
     }
    ]
   },
@@ -955,8 +1556,12 @@
      "label": "HEDGE-MC (Ours)"
     },
     {
-     "key": "SIR-SNC-32",
+     "key": "SIR-SNC",
      "label": "SIR-SNC"
+    },
+    {
+     "key": "SIR-SNC-32",
+     "label": "SIR-SNC-32"
     },
     {
      "key": "V-DMC",
@@ -982,12 +1587,12 @@
    "samples": [
     {
      "key": "mc00",
-     "dataset": "RWTT",
-     "id": "RWT071__dragon",
+     "dataset": "AOM",
+     "id": "candle_stick_C0-L5_deq_tri",
      "cam": [
-      -0.0119,
-      -0.0145,
-      2.2517
+      -0.0054,
+      -0.0158,
+      2.437
      ],
      "files": {
       "W1": "mc/mc00/W1.glb",
@@ -1000,87 +1605,95 @@
      },
      "info": {
       "W1": {
-       "faces": 181128,
-       "faces_web": 181128,
+       "faces": 83348,
+       "faces_web": 83348,
        "decimated": false,
-       "kb_web": 772.5,
-       "kb": 6.003,
-       "cd": 4.530373960733414,
-       "fscore": 0.6283726507260792,
-       "nc": 0.9536957795056156,
-       "setting": "R192"
+       "color": true,
+       "kb_web": 376.4,
+       "kb": 2.579,
+       "cd": 4.354679957032204,
+       "fscore": 0.6673373098188466,
+       "nc": 0.9330137209377012,
+       "setting": "R160"
       },
       "SIR-SNC-32": {
-       "faces": 717645,
-       "faces_web": 299999,
-       "decimated": true,
-       "kb_web": 1220.1,
-       "kb": 7.641,
-       "cd": 4.8246728256344795,
-       "fscore": 0.5848595725472763,
-       "nc": 0.9504688824734767,
-       "setting": "res0384"
+       "faces": 202079,
+       "faces_web": 202077,
+       "decimated": false,
+       "color": true,
+       "kb_web": 794.1,
+       "kb": 2.642,
+       "cd": 4.873829893767834,
+       "fscore": 0.5955924422555774,
+       "nc": 0.9515126823689467,
+       "setting": "res0256"
       },
       "V-DMC": {
-       "faces": 385472,
-       "faces_web": 300000,
-       "decimated": true,
-       "kb_web": 1229.9,
-       "kb": 7.321,
-       "cd": 4.630398470908403,
-       "fscore": 0.6092146893953694,
-       "nc": 0.9406300948814978,
+       "faces": 109440,
+       "faces_web": 108722,
+       "decimated": false,
+       "color": true,
+       "kb_web": 448.1,
+       "kb": 2.756,
+       "cd": 4.729127511382103,
+       "fscore": 0.6348635728574353,
+       "nc": 0.9378956956636129,
        "setting": "qp44_t0005_b7"
       },
       "SparsePCGC": {
-       "faces": 1036147,
+       "faces": 787910,
        "faces_web": 299999,
        "decimated": true,
-       "kb_web": 1212.8,
-       "kb": 6.69,
-       "cd": 5.216681398451328,
-       "fscore": 0.5728547276361383,
-       "nc": 0.933402329904438,
-       "setting": "r4"
+       "color": true,
+       "kb_web": 1237.5,
+       "kb": 3.414,
+       "cd": 5.458933301270008,
+       "fscore": 0.5515309089920527,
+       "nc": 0.89828771536667,
+       "setting": "r5"
       },
       "G-PCC": {
-       "faces": 157313,
-       "faces_web": 157311,
+       "faces": 115393,
+       "faces_web": 115393,
        "decimated": false,
-       "kb_web": 691.8,
-       "kb": 9.442,
-       "cd": 6.348980125039816,
-       "fscore": 0.4188980614363797,
-       "nc": 0.8879780731632407,
+       "color": true,
+       "kb_web": 497.9,
+       "kb": 5.306,
+       "cd": 8.051017299294472,
+       "fscore": 0.2827370774881931,
+       "nc": 0.8551940282186341,
        "setting": "s0125"
       },
       "Draco": {
-       "faces": 405554,
-       "faces_web": 20132,
+       "faces": 271800,
+       "faces_web": 12628,
        "decimated": false,
-       "kb_web": 86.3,
-       "kb": 117.578,
-       "cd": 8.004456758499146,
-       "fscore": 0.22178455730984933,
-       "nc": 0.6958125091276989,
+       "color": true,
+       "kb_web": 53.1,
+       "kb": 48.589,
+       "cd": 7.349514402449131,
+       "fscore": 0.29006387217980323,
+       "nc": 0.7366097476732885,
        "setting": "qp6"
       },
       "GT": {
-       "faces": 405554,
-       "faces_web": 299999,
-       "decimated": true,
-       "kb_web": 945.7
+       "faces": 271800,
+       "faces_web": 271800,
+       "decimated": false,
+       "color": false,
+       "kb_web": 815.9
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "mc01",
      "dataset": "AOM",
-     "id": "candle_stick_C0-L5_deq_tri",
+     "id": "orbiter_space_shutter_C0-L5_deq_tri",
      "cam": [
-      -0.0054,
-      -0.0158,
-      2.437
+      -0.1623,
+      -0.0757,
+      2.7051
      ],
      "files": {
       "W1": "mc/mc01/W1.glb",
@@ -1093,87 +1706,95 @@
      },
      "info": {
       "W1": {
-       "faces": 83348,
-       "faces_web": 83348,
+       "faces": 58290,
+       "faces_web": 58290,
        "decimated": false,
-       "kb_web": 376.4,
-       "kb": 2.579,
-       "cd": 4.354679957032204,
-       "fscore": 0.6673373098188466,
-       "nc": 0.9330137209377012,
+       "color": true,
+       "kb_web": 259.0,
+       "kb": 1.816,
+       "cd": 4.167712293565273,
+       "fscore": 0.7253328189273492,
+       "nc": 0.8987599436848599,
        "setting": "R160"
       },
       "SIR-SNC-32": {
-       "faces": 202079,
-       "faces_web": 202077,
+       "faces": 139142,
+       "faces_web": 139142,
        "decimated": false,
-       "kb_web": 794.1,
-       "kb": 2.642,
-       "cd": 4.873829893767834,
-       "fscore": 0.5955924422555774,
-       "nc": 0.9515126823689467,
+       "color": true,
+       "kb_web": 562.5,
+       "kb": 1.963,
+       "cd": 5.779356695711613,
+       "fscore": 0.6008088867172942,
+       "nc": 0.8895468353803482,
        "setting": "res0256"
       },
       "V-DMC": {
-       "faces": 109440,
-       "faces_web": 108722,
+       "faces": 1220736,
+       "faces_web": 282327,
        "decimated": false,
-       "kb_web": 448.1,
-       "kb": 2.756,
-       "cd": 4.729127511382103,
-       "fscore": 0.6348635728574353,
-       "nc": 0.9378956956636129,
-       "setting": "qp44_t0005_b7"
+       "color": true,
+       "kb_web": 1196.2,
+       "kb": 17.13,
+       "cd": 4.453521687537432,
+       "fscore": 0.6639246236437698,
+       "nc": 0.839728278063496,
+       "setting": "qp44_t0005_b6_cc128"
       },
       "SparsePCGC": {
-       "faces": 787910,
-       "faces_web": 299999,
+       "faces": 553091,
+       "faces_web": 300000,
        "decimated": true,
-       "kb_web": 1237.5,
-       "kb": 3.414,
-       "cd": 5.458933301270008,
-       "fscore": 0.5515309089920527,
-       "nc": 0.89828771536667,
+       "color": true,
+       "kb_web": 1216.5,
+       "kb": 2.875,
+       "cd": 4.896342754364014,
+       "fscore": 0.6537560347187703,
+       "nc": 0.8701667555268084,
        "setting": "r5"
       },
       "G-PCC": {
-       "faces": 115393,
-       "faces_web": 115393,
+       "faces": 77755,
+       "faces_web": 77755,
        "decimated": false,
-       "kb_web": 497.9,
-       "kb": 5.306,
-       "cd": 8.051017299294472,
-       "fscore": 0.2827370774881931,
-       "nc": 0.8551940282186341,
+       "color": true,
+       "kb_web": 351.5,
+       "kb": 3.728,
+       "cd": 6.338088773190975,
+       "fscore": 0.4594173565130414,
+       "nc": 0.8383781854021832,
        "setting": "s0125"
       },
       "Draco": {
-       "faces": 271800,
-       "faces_web": 12628,
+       "faces": 149984,
+       "faces_web": 10439,
        "decimated": false,
-       "kb_web": 53.1,
-       "kb": 48.589,
-       "cd": 7.349514402449131,
-       "fscore": 0.29006387217980323,
-       "nc": 0.7366097476732885,
+       "color": true,
+       "kb_web": 42.5,
+       "kb": 53.634,
+       "cd": 7.403593510389328,
+       "fscore": 0.31010111603759893,
+       "nc": 0.7385289475443645,
        "setting": "qp6"
       },
       "GT": {
-       "faces": 271800,
-       "faces_web": 271800,
+       "faces": 149984,
+       "faces_web": 149984,
        "decimated": false,
-       "kb_web": 815.9
+       "color": false,
+       "kb_web": 472.8
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "mc02",
      "dataset": "AOM",
-     "id": "orbiter_space_shutter_C0-L5_deq_tri",
+     "id": "apollo_11_C0-L5_deq_tri",
      "cam": [
-      -0.1623,
-      -0.0757,
-      2.7051
+      -0.0003,
+      0.0362,
+      2.0138
      ],
      "files": {
       "W1": "mc/mc02/W1.glb",
@@ -1186,87 +1807,95 @@
      },
      "info": {
       "W1": {
-       "faces": 58290,
-       "faces_web": 58290,
-       "decimated": false,
-       "kb_web": 259.0,
-       "kb": 1.816,
-       "cd": 4.167712293565273,
-       "fscore": 0.7253328189273492,
-       "nc": 0.8987599436848599,
+       "faces": 373158,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1374.1,
+       "kb": 10.319,
+       "cd": 8.755259215831757,
+       "fscore": 0.19689287727584368,
+       "nc": 0.8417620505829535,
        "setting": "R160"
       },
       "SIR-SNC-32": {
-       "faces": 139142,
-       "faces_web": 139142,
-       "decimated": false,
-       "kb_web": 562.5,
-       "kb": 1.963,
-       "cd": 5.779356695711613,
-       "fscore": 0.6008088867172942,
-       "nc": 0.8895468353803482,
-       "setting": "res0256"
+       "faces": 2363202,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1381.7,
+       "kb": 22.068,
+       "cd": 9.405186399817467,
+       "fscore": 0.16434236750836628,
+       "nc": 0.8050528549008436,
+       "setting": "res0384"
       },
       "V-DMC": {
-       "faces": 1220736,
-       "faces_web": 282327,
-       "decimated": false,
-       "kb_web": 1196.2,
-       "kb": 17.13,
-       "cd": 4.453521687537432,
-       "fscore": 0.6639246236437698,
-       "nc": 0.839728278063496,
+       "faces": 1013504,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1314.9,
+       "kb": 21.806,
+       "cd": 17.581045627593994,
+       "fscore": 0.1589583267382702,
+       "nc": 0.7563963913235952,
        "setting": "qp44_t0005_b6_cc128"
       },
       "SparsePCGC": {
-       "faces": 553091,
+       "faces": 1916345,
        "faces_web": 300000,
        "decimated": true,
-       "kb_web": 1216.5,
-       "kb": 2.875,
-       "cd": 4.896342754364014,
-       "fscore": 0.6537560347187703,
-       "nc": 0.8701667555268084,
+       "color": true,
+       "kb_web": 1343.5,
+       "kb": 12.751,
+       "cd": 13.491087593138218,
+       "fscore": 0.1634919847164909,
+       "nc": 0.765847437650558,
        "setting": "r5"
       },
       "G-PCC": {
-       "faces": 77755,
-       "faces_web": 77755,
-       "decimated": false,
-       "kb_web": 351.5,
-       "kb": 3.728,
-       "cd": 6.338088773190975,
-       "fscore": 0.4594173565130414,
-       "nc": 0.8383781854021832,
+       "faces": 497794,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1365.3,
+       "kb": 24.452,
+       "cd": 9.785432368516922,
+       "fscore": 0.14671956383957474,
+       "nc": 0.8071273051133865,
        "setting": "s0125"
       },
       "Draco": {
-       "faces": 149984,
-       "faces_web": 10439,
+       "faces": 721130,
+       "faces_web": 50266,
        "decimated": false,
-       "kb_web": 42.5,
-       "kb": 53.634,
-       "cd": 7.403593510389328,
-       "fscore": 0.31010111603759893,
-       "nc": 0.7385289475443645,
+       "color": true,
+       "kb_web": 201.5,
+       "kb": 221.078,
+       "cd": 9.9299605935812,
+       "fscore": 0.12513801430340804,
+       "nc": 0.7333345073247598,
        "setting": "qp6"
       },
       "GT": {
-       "faces": 149984,
-       "faces_web": 149984,
-       "decimated": false,
-       "kb_web": 472.8
+       "faces": 721130,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 1022.5
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "mc03",
-     "dataset": "Objaverse",
-     "id": "objaverse_4e4d4126ca826066678d4ef5a81cf1125100c5d25cf171169b2ae0441ddee532",
+     "dataset": "AOM",
+     "id": "grey_knight_C0-L5_deq_tri",
      "cam": [
-      0.0004,
-      0.0054,
-      2.8708
+      0.0,
+      -0.0184,
+      2.7002
      ],
      "files": {
       "W1": "mc/mc03/W1.glb",
@@ -1279,87 +1908,95 @@
      },
      "info": {
       "W1": {
-       "faces": 168726,
-       "faces_web": 168726,
+       "faces": 95650,
+       "faces_web": 95650,
        "decimated": false,
-       "kb_web": 737.0,
-       "kb": 4.724,
-       "cd": 5.289245396852493,
-       "fscore": 0.5270686259158508,
-       "nc": 0.9131565722420983,
-       "setting": "R192"
+       "color": true,
+       "kb_web": 442.3,
+       "kb": 2.908,
+       "cd": 5.234583280980587,
+       "fscore": 0.5360434795879436,
+       "nc": 0.8959010764127069,
+       "setting": "R160"
       },
       "SIR-SNC-32": {
-       "faces": 706726,
-       "faces_web": 300000,
-       "decimated": true,
-       "kb_web": 1231.3,
-       "kb": 6.764,
-       "cd": 5.54715795442462,
-       "fscore": 0.4840882671483871,
-       "nc": 0.9072734881575868,
-       "setting": "res0384"
+       "faces": 245811,
+       "faces_web": 245811,
+       "decimated": false,
+       "color": true,
+       "kb_web": 1017.2,
+       "kb": 3.124,
+       "cd": 7.325757294893265,
+       "fscore": 0.37256649768599026,
+       "nc": 0.8018366954138263,
+       "setting": "res0256"
       },
       "V-DMC": {
-       "faces": 92480,
-       "faces_web": 92288,
+       "faces": 116736,
+       "faces_web": 83476,
        "decimated": false,
-       "kb_web": 387.1,
-       "kb": 6.311,
-       "cd": 5.679634399712086,
-       "fscore": 0.47840885214719436,
-       "nc": 0.8940801303290977,
-       "setting": "qp38_t003"
+       "color": true,
+       "kb_web": 373.8,
+       "kb": 3.868,
+       "cd": 12.079732492566109,
+       "fscore": 0.42433842573000424,
+       "nc": 0.8298933029761506,
+       "setting": "qp44_t0005_b6_cc32"
       },
       "SparsePCGC": {
-       "faces": 1086124,
+       "faces": 930343,
        "faces_web": 299999,
        "decimated": true,
-       "kb_web": 1254.6,
-       "kb": 5.969,
-       "cd": 7.860070094466209,
-       "fscore": 0.44443139054818714,
-       "nc": 0.8667943108163032,
-       "setting": "r4"
+       "color": true,
+       "kb_web": 1261.1,
+       "kb": 3.964,
+       "cd": 5.872535519301891,
+       "fscore": 0.4803808689950878,
+       "nc": 0.849432748110098,
+       "setting": "r5"
       },
       "G-PCC": {
-       "faces": 160795,
-       "faces_web": 160795,
+       "faces": 149431,
+       "faces_web": 149431,
        "decimated": false,
-       "kb_web": 697.0,
-       "kb": 7.349,
-       "cd": 6.946313660591841,
-       "fscore": 0.33591041440691816,
-       "nc": 0.8458713159463471,
+       "color": true,
+       "kb_web": 648.5,
+       "kb": 6.243,
+       "cd": 7.631389424204826,
+       "fscore": 0.3174528680520782,
+       "nc": 0.8286883140504184,
        "setting": "s0125"
       },
       "Draco": {
-       "faces": 17166,
-       "faces_web": 9241,
+       "faces": 35763,
+       "faces_web": 11056,
        "decimated": false,
-       "kb_web": 41.7,
-       "kb": 8.255,
-       "cd": 7.299238350242376,
-       "fscore": 0.3095799948317075,
-       "nc": 0.8208341899019697,
+       "color": true,
+       "kb_web": 46.7,
+       "kb": 13.832,
+       "cd": 6.66870828717947,
+       "fscore": 0.3373909492339151,
+       "nc": 0.7883231922345291,
        "setting": "qp6"
       },
       "GT": {
-       "faces": 17166,
-       "faces_web": 17166,
+       "faces": 35763,
+       "faces_web": 35763,
        "decimated": false,
-       "kb_web": 59.9
+       "color": false,
+       "kb_web": 125.1
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "mc04",
-     "dataset": "ScanNet",
-     "id": "scene0063_00",
+     "dataset": "AOM",
+     "id": "mira_w_gun_C0-L5_deq_tri",
      "cam": [
-      -0.0082,
-      0.0651,
-      2.4329
+      0.0063,
+      -0.0108,
+      2.4756
      ],
      "files": {
       "W1": "mc/mc04/W1.glb",
@@ -1372,87 +2009,95 @@
      },
      "info": {
       "W1": {
-       "faces": 39988,
-       "faces_web": 39988,
+       "faces": 105550,
+       "faces_web": 105550,
        "decimated": false,
-       "kb_web": 180.0,
-       "kb": 1.87,
-       "cd": 3.2394174486398697,
-       "fscore": 0.8796793298515013,
-       "nc": 0.9350147060717748,
-       "setting": "R160"
+       "color": true,
+       "kb_web": 486.5,
+       "kb": 3.677,
+       "cd": 4.64877812191844,
+       "fscore": 0.6339187740554829,
+       "nc": 0.8396199020868553,
+       "setting": "R192"
       },
       "SIR-SNC-32": {
-       "faces": 113987,
-       "faces_web": 113987,
-       "decimated": false,
-       "kb_web": 484.0,
-       "kb": 2.296,
-       "cd": 5.389961414039135,
-       "fscore": 0.6256408341318512,
-       "nc": 0.8760500585993345,
-       "setting": "res0256"
+       "faces": 443641,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1236.1,
+       "kb": 5.492,
+       "cd": 4.979449324309826,
+       "fscore": 0.6071371115696705,
+       "nc": 0.8276116257035625,
+       "setting": "res0384"
       },
       "V-DMC": {
-       "faces": 227328,
-       "faces_web": 98183,
+       "faces": 99968,
+       "faces_web": 81776,
        "decimated": false,
-       "kb_web": 443.8,
-       "kb": 5.96,
-       "cd": 7.090662606060505,
-       "fscore": 0.7580783943212674,
-       "nc": 0.8611804036606302,
+       "color": true,
+       "kb_web": 356.5,
+       "kb": 3.799,
+       "cd": 12.065127491950989,
+       "fscore": 0.43850183016996525,
+       "nc": 0.7151624376757753,
        "setting": "qp44_t0005_b6_cc128"
       },
       "SparsePCGC": {
-       "faces": 386751,
-       "faces_web": 300000,
+       "faces": 737043,
+       "faces_web": 299999,
        "decimated": true,
-       "kb_web": 1194.4,
-       "kb": 2.73,
-       "cd": 3.9747138507664204,
-       "fscore": 0.786369110407854,
-       "nc": 0.9176729614301824,
+       "color": true,
+       "kb_web": 1260.7,
+       "kb": 3.711,
+       "cd": 5.126178730279207,
+       "fscore": 0.5732135073227321,
+       "nc": 0.815260911118858,
        "setting": "r5"
       },
       "G-PCC": {
-       "faces": 39855,
-       "faces_web": 39855,
+       "faces": 124667,
+       "faces_web": 124667,
        "decimated": false,
-       "kb_web": 185.1,
-       "kb": 3.446,
-       "cd": 4.552455618977547,
-       "fscore": 0.6849831437985683,
-       "nc": 0.9093340119744063,
+       "color": true,
+       "kb_web": 543.6,
+       "kb": 5.361,
+       "cd": 6.257967557758093,
+       "fscore": 0.47845012033182094,
+       "nc": 0.7823595611607583,
        "setting": "s0125"
       },
       "Draco": {
-       "faces": 143442,
-       "faces_web": 6461,
+       "faces": 77178,
+       "faces_web": 11735,
        "decimated": false,
-       "kb_web": 32.6,
-       "kb": 41.521,
-       "cd": 7.439743727445602,
-       "fscore": 0.3193979567963815,
-       "nc": 0.7366496866470563,
+       "color": true,
+       "kb_web": 47.4,
+       "kb": 25.216,
+       "cd": 6.304959766566753,
+       "fscore": 0.3912422620097381,
+       "nc": 0.6881430697983804,
        "setting": "qp6"
       },
       "GT": {
-       "faces": 143442,
-       "faces_web": 143442,
+       "faces": 77178,
+       "faces_web": 77178,
        "decimated": false,
-       "kb_web": 460.4
+       "color": false,
+       "kb_web": 253.2
       }
-     }
+     },
+     "err": true
     },
     {
      "key": "mc05",
      "dataset": "ScanNet",
-     "id": "scene0526_01",
+     "id": "scene0063_00",
      "cam": [
-      -0.0612,
-      0.0408,
-      2.3783
+      -0.0082,
+      0.0651,
+      2.4329
      ],
      "files": {
       "W1": "mc/mc05/W1.glb",
@@ -1465,9 +2110,111 @@
      },
      "info": {
       "W1": {
+       "faces": 39988,
+       "faces_web": 39988,
+       "decimated": false,
+       "color": true,
+       "kb_web": 180.0,
+       "kb": 1.87,
+       "cd": 3.2394174486398697,
+       "fscore": 0.8796793298515013,
+       "nc": 0.9350147060717748,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 113987,
+       "faces_web": 113987,
+       "decimated": false,
+       "color": true,
+       "kb_web": 484.0,
+       "kb": 2.296,
+       "cd": 5.389961414039135,
+       "fscore": 0.6256408341318512,
+       "nc": 0.8760500585993345,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 227328,
+       "faces_web": 98183,
+       "decimated": false,
+       "color": true,
+       "kb_web": 443.8,
+       "kb": 5.96,
+       "cd": 7.090662606060505,
+       "fscore": 0.7580783943212674,
+       "nc": 0.8611804036606302,
+       "setting": "qp44_t0005_b6_cc128"
+      },
+      "SparsePCGC": {
+       "faces": 386751,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1194.4,
+       "kb": 2.73,
+       "cd": 3.9747138507664204,
+       "fscore": 0.786369110407854,
+       "nc": 0.9176729614301824,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 39855,
+       "faces_web": 39855,
+       "decimated": false,
+       "color": true,
+       "kb_web": 185.1,
+       "kb": 3.446,
+       "cd": 4.552455618977547,
+       "fscore": 0.6849831437985683,
+       "nc": 0.9093340119744063,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 143442,
+       "faces_web": 6461,
+       "decimated": false,
+       "color": true,
+       "kb_web": 32.6,
+       "kb": 41.521,
+       "cd": 7.439743727445602,
+       "fscore": 0.3193979567963815,
+       "nc": 0.7366496866470563,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 143442,
+       "faces_web": 143442,
+       "decimated": false,
+       "color": false,
+       "kb_web": 460.4
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc06",
+     "dataset": "ScanNet",
+     "id": "scene0526_01",
+     "cam": [
+      -0.0612,
+      0.0408,
+      2.3783
+     ],
+     "files": {
+      "W1": "mc/mc06/W1.glb",
+      "SIR-SNC-32": "mc/mc06/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc06/V-DMC.glb",
+      "SparsePCGC": "mc/mc06/SparsePCGC.glb",
+      "G-PCC": "mc/mc06/G-PCC.glb",
+      "Draco": "mc/mc06/Draco.glb",
+      "GT": "mc/mc06/GT.glb"
+     },
+     "info": {
+      "W1": {
        "faces": 77846,
        "faces_web": 77846,
        "decimated": false,
+       "color": true,
        "kb_web": 341.1,
        "kb": 2.679,
        "cd": 4.138946067541838,
@@ -1479,6 +2226,7 @@
        "faces": 212770,
        "faces_web": 212770,
        "decimated": false,
+       "color": true,
        "kb_web": 874.3,
        "kb": 2.883,
        "cd": 5.609013140201569,
@@ -1490,6 +2238,7 @@
        "faces": 140864,
        "faces_web": 97510,
        "decimated": false,
+       "color": true,
        "kb_web": 441.1,
        "kb": 4.443,
        "cd": 6.606187205761671,
@@ -1501,6 +2250,7 @@
        "faces": 643001,
        "faces_web": 299999,
        "decimated": true,
+       "color": true,
        "kb_web": 1229.1,
        "kb": 3.465,
        "cd": 5.93471247702837,
@@ -1512,6 +2262,7 @@
        "faces": 68355,
        "faces_web": 68355,
        "decimated": false,
+       "color": true,
        "kb_web": 313.8,
        "kb": 5.212,
        "cd": 5.671771243214607,
@@ -1523,6 +2274,7 @@
        "faces": 93311,
        "faces_web": 11760,
        "decimated": false,
+       "color": true,
        "kb_web": 54.7,
        "kb": 30.646,
        "cd": 8.028317242860794,
@@ -1534,9 +2286,1711 @@
        "faces": 93311,
        "faces_web": 93311,
        "decimated": false,
+       "color": false,
        "kb_web": 308.7
       }
-     }
+     },
+     "err": true
+    },
+    {
+     "key": "mc08",
+     "dataset": "ScanNet",
+     "id": "scene0572_00",
+     "cam": [
+      0.0,
+      0.0361,
+      2.2921
+     ],
+     "files": {
+      "W1": "mc/mc08/W1.glb",
+      "SIR-SNC-32": "mc/mc08/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc08/V-DMC.glb",
+      "SparsePCGC": "mc/mc08/SparsePCGC.glb",
+      "G-PCC": "mc/mc08/G-PCC.glb",
+      "Draco": "mc/mc08/Draco.glb",
+      "GT": "mc/mc08/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 59464,
+       "faces_web": 59464,
+       "decimated": false,
+       "color": true,
+       "kb_web": 264.5,
+       "kb": 2.755,
+       "cd": 3.8721770979464054,
+       "fscore": 0.7708982684089362,
+       "nc": 0.9137682010410373,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 163044,
+       "faces_web": 163044,
+       "decimated": false,
+       "color": true,
+       "kb_web": 653.1,
+       "kb": 2.887,
+       "cd": 6.102507002651691,
+       "fscore": 0.5558429207742679,
+       "nc": 0.8634524462233804,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 736576,
+       "faces_web": 248278,
+       "decimated": false,
+       "color": true,
+       "kb_web": 1064.4,
+       "kb": 12.93,
+       "cd": 5.218798760324717,
+       "fscore": 0.6709243711459978,
+       "nc": 0.8571102218111166,
+       "setting": "qp44_t0005_b6_cc128"
+      },
+      "SparsePCGC": {
+       "faces": 516236,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1249.2,
+       "kb": 3.472,
+       "cd": 6.54484611004591,
+       "fscore": 0.5402751485762408,
+       "nc": 0.8801647633148465,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 56260,
+       "faces_web": 56260,
+       "decimated": false,
+       "color": true,
+       "kb_web": 256.4,
+       "kb": 4.098,
+       "cd": 5.48622477799654,
+       "fscore": 0.5116234575019055,
+       "nc": 0.887194234779696,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 362882,
+       "faces_web": 9921,
+       "decimated": false,
+       "color": true,
+       "kb_web": 43.9,
+       "kb": 93.739,
+       "cd": 8.630229160189629,
+       "fscore": 0.17810124919293716,
+       "nc": 0.7675835479242958,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 362882,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 946.4
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc09",
+     "dataset": "ScanNet",
+     "id": "scene0573_01",
+     "cam": [
+      0.1349,
+      -0.0941,
+      2.4071
+     ],
+     "files": {
+      "W1": "mc/mc09/W1.glb",
+      "SIR-SNC-32": "mc/mc09/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc09/V-DMC.glb",
+      "SparsePCGC": "mc/mc09/SparsePCGC.glb",
+      "G-PCC": "mc/mc09/G-PCC.glb",
+      "Draco": "mc/mc09/Draco.glb",
+      "GT": "mc/mc09/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 37418,
+       "faces_web": 37418,
+       "decimated": false,
+       "color": true,
+       "kb_web": 167.6,
+       "kb": 1.58,
+       "cd": 3.3907669130712748,
+       "fscore": 0.85700799859993,
+       "nc": 0.9233762294909165,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 102433,
+       "faces_web": 102433,
+       "decimated": false,
+       "color": true,
+       "kb_web": 431.0,
+       "kb": 2.022,
+       "cd": 5.510502494871616,
+       "fscore": 0.6295529115110314,
+       "nc": 0.8740185515061856,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 296192,
+       "faces_web": 115557,
+       "decimated": false,
+       "color": true,
+       "kb_web": 507.0,
+       "kb": 6.303,
+       "cd": 5.853007547557354,
+       "fscore": 0.769449451754386,
+       "nc": 0.8687986023988459,
+       "setting": "qp44_t0005_b6_cc128"
+      },
+      "SparsePCGC": {
+       "faces": 356300,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1210.5,
+       "kb": 2.522,
+       "cd": 4.299006424844265,
+       "fscore": 0.708589999365621,
+       "nc": 0.9138614797661802,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 35817,
+       "faces_web": 35817,
+       "decimated": false,
+       "color": true,
+       "kb_web": 165.6,
+       "kb": 2.92,
+       "cd": 4.820505622774363,
+       "fscore": 0.6181226146455089,
+       "nc": 0.9037148995672943,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 153505,
+       "faces_web": 5975,
+       "decimated": false,
+       "color": true,
+       "kb_web": 29.1,
+       "kb": 43.205,
+       "cd": 8.010579273104668,
+       "fscore": 0.2507670325770565,
+       "nc": 0.7884437879622974,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 153505,
+       "faces_web": 153505,
+       "decimated": false,
+       "color": false,
+       "kb_web": 486.4
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc10",
+     "dataset": "RWTT",
+     "id": "RWT071__dragon",
+     "cam": [
+      -0.0119,
+      -0.0145,
+      2.2517
+     ],
+     "files": {
+      "W1": "mc/mc10/W1.glb",
+      "SIR-SNC-32": "mc/mc10/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc10/V-DMC.glb",
+      "SparsePCGC": "mc/mc10/SparsePCGC.glb",
+      "G-PCC": "mc/mc10/G-PCC.glb",
+      "Draco": "mc/mc10/Draco.glb",
+      "GT": "mc/mc10/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 181128,
+       "faces_web": 181128,
+       "decimated": false,
+       "color": true,
+       "kb_web": 772.5,
+       "kb": 6.003,
+       "cd": 4.530373960733414,
+       "fscore": 0.6283726507260792,
+       "nc": 0.9536957795056156,
+       "setting": "R192"
+      },
+      "SIR-SNC-32": {
+       "faces": 717645,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1220.1,
+       "kb": 7.641,
+       "cd": 4.8246728256344795,
+       "fscore": 0.5848595725472763,
+       "nc": 0.9504688824734767,
+       "setting": "res0384"
+      },
+      "V-DMC": {
+       "faces": 385472,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1229.9,
+       "kb": 7.321,
+       "cd": 4.630398470908403,
+       "fscore": 0.6092146893953694,
+       "nc": 0.9406300948814978,
+       "setting": "qp44_t0005_b7"
+      },
+      "SparsePCGC": {
+       "faces": 1036147,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1212.8,
+       "kb": 6.69,
+       "cd": 5.216681398451328,
+       "fscore": 0.5728547276361383,
+       "nc": 0.933402329904438,
+       "setting": "r4"
+      },
+      "G-PCC": {
+       "faces": 157313,
+       "faces_web": 157311,
+       "decimated": false,
+       "color": true,
+       "kb_web": 691.8,
+       "kb": 9.442,
+       "cd": 6.348980125039816,
+       "fscore": 0.4188980614363797,
+       "nc": 0.8879780731632407,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 405554,
+       "faces_web": 20132,
+       "decimated": false,
+       "color": true,
+       "kb_web": 86.3,
+       "kb": 117.578,
+       "cd": 8.004456758499146,
+       "fscore": 0.22178455730984933,
+       "nc": 0.6958125091276989,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 405554,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 945.7
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc11",
+     "dataset": "RWTT",
+     "id": "RWT010__20170829183712",
+     "cam": [
+      0.0,
+      0.0388,
+      2.9824
+     ],
+     "files": {
+      "W1": "mc/mc11/W1.glb",
+      "SIR-SNC-32": "mc/mc11/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc11/V-DMC.glb",
+      "SparsePCGC": "mc/mc11/SparsePCGC.glb",
+      "G-PCC": "mc/mc11/G-PCC.glb",
+      "Draco": "mc/mc11/Draco.glb",
+      "GT": "mc/mc11/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 10450,
+       "faces_web": 10450,
+       "decimated": false,
+       "color": true,
+       "kb_web": 48.8,
+       "kb": 0.593,
+       "cd": 2.3735356517136097,
+       "fscore": 0.931640097204564,
+       "nc": 0.8801275458447261,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 16516,
+       "faces_web": 16516,
+       "decimated": false,
+       "color": true,
+       "kb_web": 71.0,
+       "kb": 0.841,
+       "cd": 5.05459401756525,
+       "fscore": 0.7020164357210997,
+       "nc": 0.8332987868945151,
+       "setting": "res0192"
+      },
+      "V-DMC": {
+       "faces": 978176,
+       "faces_web": 85308,
+       "decimated": false,
+       "color": true,
+       "kb_web": 354.2,
+       "kb": 10.983,
+       "cd": 4.030373878777027,
+       "fscore": 0.7630583044176292,
+       "nc": 0.7775286576563034,
+       "setting": "qp44_t0005_b6_cc128"
+      },
+      "SparsePCGC": {
+       "faces": 105134,
+       "faces_web": 105132,
+       "decimated": false,
+       "color": true,
+       "kb_web": 407.2,
+       "kb": 1.533,
+       "cd": 2.8484705835580826,
+       "fscore": 0.8843906409772636,
+       "nc": 0.8572182747645455,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 9917,
+       "faces_web": 9917,
+       "decimated": false,
+       "color": true,
+       "kb_web": 46.4,
+       "kb": 0.971,
+       "cd": 3.266745712608099,
+       "fscore": 0.8751522272750615,
+       "nc": 0.8581225998283365,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 331293,
+       "faces_web": 2191,
+       "decimated": false,
+       "color": true,
+       "kb_web": 10.0,
+       "kb": 84.227,
+       "cd": 7.344316691160202,
+       "fscore": 0.36789362075492105,
+       "nc": 0.6743202000419404,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 331293,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 926.3
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc12",
+     "dataset": "RWTT",
+     "id": "RWT059__Megalith_Tomb_RC",
+     "cam": [
+      0.0,
+      -0.0451,
+      2.3206
+     ],
+     "files": {
+      "W1": "mc/mc12/W1.glb",
+      "SIR-SNC-32": "mc/mc12/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc12/V-DMC.glb",
+      "SparsePCGC": "mc/mc12/SparsePCGC.glb",
+      "G-PCC": "mc/mc12/G-PCC.glb",
+      "Draco": "mc/mc12/Draco.glb",
+      "GT": "mc/mc12/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 1013870,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1287.6,
+       "kb": 42.783,
+       "cd": 4.075911827385426,
+       "fscore": 0.7222004386566141,
+       "nc": 0.844521699878901,
+       "setting": "R512"
+      },
+      "SIR-SNC-32": {
+       "faces": 2914630,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1209.4,
+       "kb": 44.852,
+       "cd": 4.372739233076572,
+       "fscore": 0.6944754105866345,
+       "nc": 0.8422736216331106,
+       "setting": "res0896"
+      },
+      "V-DMC": {
+       "faces": 6713856,
+       "faces_web": 299998,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1375.2,
+       "kb": 117.027,
+       "cd": 7.677455432713032,
+       "fscore": 0.4057743651789008,
+       "nc": 0.6856633317969061,
+       "setting": "qp44_t0005_b6_cc128"
+      },
+      "SparsePCGC": {
+       "faces": 1039069,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1229.6,
+       "kb": 87.435,
+       "cd": 5.307340063154697,
+       "fscore": 0.5749467577293724,
+       "nc": 0.8063954416693468,
+       "setting": "r1"
+      },
+      "G-PCC": {
+       "faces": 983265,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1245.4,
+       "kb": 73.366,
+       "cd": 5.640692077577114,
+       "fscore": 0.5497020024422233,
+       "nc": 0.7955360855734179,
+       "setting": "s0375"
+      },
+      "Draco": {
+       "faces": 635955,
+       "faces_web": 20095,
+       "decimated": false,
+       "color": true,
+       "kb_web": 78.3,
+       "kb": 382.192,
+       "cd": 8.049765601754189,
+       "fscore": 0.24902465597205212,
+       "nc": 0.6247611474359935,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 635958,
+       "faces_web": 299997,
+       "decimated": true,
+       "color": false,
+       "kb_web": 834.3
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc13",
+     "dataset": "RWTT",
+     "id": "RWT089__doupe",
+     "cam": [
+      0.0,
+      0.0751,
+      2.248
+     ],
+     "files": {
+      "W1": "mc/mc13/W1.glb",
+      "SIR-SNC-32": "mc/mc13/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc13/V-DMC.glb",
+      "SparsePCGC": "mc/mc13/SparsePCGC.glb",
+      "G-PCC": "mc/mc13/G-PCC.glb",
+      "Draco": "mc/mc13/Draco.glb",
+      "GT": "mc/mc13/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 257286,
+       "faces_web": 257286,
+       "decimated": false,
+       "color": true,
+       "kb_web": 1125.3,
+       "kb": 9.794,
+       "cd": 5.507600959390402,
+       "fscore": 0.47640414079717897,
+       "nc": 0.8898752364373435,
+       "setting": "R192"
+      },
+      "SIR-SNC-32": {
+       "faces": 1007053,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1272.3,
+       "kb": 13.051,
+       "cd": 5.838947370648384,
+       "fscore": 0.4420527649660133,
+       "nc": 0.8832905216019264,
+       "setting": "res0384"
+      },
+      "V-DMC": {
+       "faces": 421824,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1293.3,
+       "kb": 10.455,
+       "cd": 5.850395187735558,
+       "fscore": 0.42393335534928706,
+       "nc": 0.869151596178386,
+       "setting": "qp44_t0005_b7"
+      },
+      "SparsePCGC": {
+       "faces": 1372354,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1250.5,
+       "kb": 10.564,
+       "cd": 5.718288477510214,
+       "fscore": 0.45694144240554113,
+       "nc": 0.886268008794109,
+       "setting": "r4"
+      },
+      "G-PCC": {
+       "faces": 243857,
+       "faces_web": 243857,
+       "decimated": false,
+       "color": true,
+       "kb_web": 1040.0,
+       "kb": 14.175,
+       "cd": 6.391638889908791,
+       "fscore": 0.3838477197186767,
+       "nc": 0.853205688312501,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 105762,
+       "faces_web": 22299,
+       "decimated": false,
+       "color": true,
+       "kb_web": 97.2,
+       "kb": 40.401,
+       "cd": 8.0623310059309,
+       "fscore": 0.20332316058609495,
+       "nc": 0.7099863512906923,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 105762,
+       "faces_web": 105762,
+       "decimated": false,
+       "color": false,
+       "kb_web": 348.7
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc14",
+     "dataset": "Objaverse",
+     "id": "objaverse_4e4d4126ca826066678d4ef5a81cf1125100c5d25cf171169b2ae0441ddee532",
+     "cam": [
+      0.0004,
+      0.0054,
+      2.8708
+     ],
+     "files": {
+      "W1": "mc/mc14/W1.glb",
+      "SIR-SNC-32": "mc/mc14/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc14/V-DMC.glb",
+      "SparsePCGC": "mc/mc14/SparsePCGC.glb",
+      "G-PCC": "mc/mc14/G-PCC.glb",
+      "Draco": "mc/mc14/Draco.glb",
+      "GT": "mc/mc14/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 168726,
+       "faces_web": 168726,
+       "decimated": false,
+       "color": true,
+       "kb_web": 737.0,
+       "kb": 4.724,
+       "cd": 5.289245396852493,
+       "fscore": 0.5270686259158508,
+       "nc": 0.9131565722420983,
+       "setting": "R192"
+      },
+      "SIR-SNC-32": {
+       "faces": 706726,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1231.3,
+       "kb": 6.764,
+       "cd": 5.54715795442462,
+       "fscore": 0.4840882671483871,
+       "nc": 0.9072734881575868,
+       "setting": "res0384"
+      },
+      "V-DMC": {
+       "faces": 92480,
+       "faces_web": 92288,
+       "decimated": false,
+       "color": true,
+       "kb_web": 387.1,
+       "kb": 6.311,
+       "cd": 5.679634399712086,
+       "fscore": 0.47840885214719436,
+       "nc": 0.8940801303290977,
+       "setting": "qp38_t003"
+      },
+      "SparsePCGC": {
+       "faces": 1086124,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1254.6,
+       "kb": 5.969,
+       "cd": 7.860070094466209,
+       "fscore": 0.44443139054818714,
+       "nc": 0.8667943108163032,
+       "setting": "r4"
+      },
+      "G-PCC": {
+       "faces": 160795,
+       "faces_web": 160795,
+       "decimated": false,
+       "color": true,
+       "kb_web": 697.0,
+       "kb": 7.349,
+       "cd": 6.946313660591841,
+       "fscore": 0.33591041440691816,
+       "nc": 0.8458713159463471,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 17166,
+       "faces_web": 9241,
+       "decimated": false,
+       "color": true,
+       "kb_web": 41.7,
+       "kb": 8.255,
+       "cd": 7.299238350242376,
+       "fscore": 0.3095799948317075,
+       "nc": 0.8208341899019697,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 17166,
+       "faces_web": 17166,
+       "decimated": false,
+       "color": false,
+       "kb_web": 59.9
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc15",
+     "dataset": "Objaverse",
+     "id": "objaverse_35defd5a4a88225d94c51ba8298c7967b51bc9d5356c1ad00c3f714b88a56555",
+     "cam": [
+      0.0,
+      0.0016,
+      2.3504
+     ],
+     "files": {
+      "W1": "mc/mc15/W1.glb",
+      "SIR-SNC-32": "mc/mc15/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc15/V-DMC.glb",
+      "SparsePCGC": "mc/mc15/SparsePCGC.glb",
+      "G-PCC": "mc/mc15/G-PCC.glb",
+      "Draco": "mc/mc15/Draco.glb",
+      "GT": "mc/mc15/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 110092,
+       "faces_web": 110092,
+       "decimated": false,
+       "color": true,
+       "kb_web": 496.0,
+       "kb": 2.68,
+       "cd": 5.31738018617034,
+       "fscore": 0.5107153947793405,
+       "nc": 0.9466683426000131,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 301039,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1134.6,
+       "kb": 2.84,
+       "cd": 6.881639361381531,
+       "fscore": 0.4158104362044919,
+       "nc": 0.9325703073306988,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 161024,
+       "faces_web": 98031,
+       "decimated": false,
+       "color": true,
+       "kb_web": 406.4,
+       "kb": 3.825,
+       "cd": 7.948551326990128,
+       "fscore": 0.3493573249373882,
+       "nc": 0.8877726666794697,
+       "setting": "qp44_t0005_b7"
+      },
+      "SparsePCGC": {
+       "faces": 1005655,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1245.2,
+       "kb": 3.864,
+       "cd": 11.539733968675137,
+       "fscore": 0.4276100299317182,
+       "nc": 0.856936683509008,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 111346,
+       "faces_web": 111346,
+       "decimated": false,
+       "color": true,
+       "kb_web": 474.2,
+       "kb": 6.386,
+       "cd": 9.503336623311043,
+       "fscore": 0.2436098287859927,
+       "nc": 0.9089025361911999,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 146146,
+       "faces_web": 8041,
+       "decimated": false,
+       "color": true,
+       "kb_web": 34.7,
+       "kb": 18.76,
+       "cd": 6.2739974819123745,
+       "fscore": 0.38726474378009895,
+       "nc": 0.8741621279426167,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 146146,
+       "faces_web": 146146,
+       "decimated": false,
+       "color": false,
+       "kb_web": 422.6
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc16",
+     "dataset": "Objaverse",
+     "id": "objaverse_5a816c0f1572417ed90ad313e8cc464ea2564b0ca31c396c69090513aee46720",
+     "cam": [
+      0.0,
+      -0.2247,
+      2.4838
+     ],
+     "files": {
+      "W1": "mc/mc16/W1.glb",
+      "SIR-SNC-32": "mc/mc16/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc16/V-DMC.glb",
+      "SparsePCGC": "mc/mc16/SparsePCGC.glb",
+      "G-PCC": "mc/mc16/G-PCC.glb",
+      "Draco": "mc/mc16/Draco.glb",
+      "GT": "mc/mc16/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 135396,
+       "faces_web": 135396,
+       "decimated": false,
+       "color": true,
+       "kb_web": 584.0,
+       "kb": 3.743,
+       "cd": 5.177476443350315,
+       "fscore": 0.5265314102308444,
+       "nc": 0.9498536248674931,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 337352,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1192.7,
+       "kb": 3.769,
+       "cd": 6.357789039611816,
+       "fscore": 0.4101701913420758,
+       "nc": 0.9294542682994514,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 159232,
+       "faces_web": 91128,
+       "decimated": false,
+       "color": true,
+       "kb_web": 388.8,
+       "kb": 4.205,
+       "cd": 6.502927280962467,
+       "fscore": 0.3792148781034506,
+       "nc": 0.9183924100527749,
+       "setting": "qp44_t0005_b7"
+      },
+      "SparsePCGC": {
+       "faces": 1090539,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1241.6,
+       "kb": 4.527,
+       "cd": 6.1241574585437775,
+       "fscore": 0.4557947917466516,
+       "nc": 0.9040115154514321,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 144964,
+       "faces_web": 144961,
+       "decimated": false,
+       "color": true,
+       "kb_web": 633.5,
+       "kb": 8.483,
+       "cd": 6.82872487232089,
+       "fscore": 0.35522477089783283,
+       "nc": 0.8995557316706222,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 38258,
+       "faces_web": 5978,
+       "decimated": false,
+       "color": true,
+       "kb_web": 29.0,
+       "kb": 11.053,
+       "cd": 7.584982551634312,
+       "fscore": 0.2417583810725291,
+       "nc": 0.854443459808786,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 38258,
+       "faces_web": 38258,
+       "decimated": false,
+       "color": false,
+       "kb_web": 123.8
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc17",
+     "dataset": "Objaverse",
+     "id": "objaverse_b88745454fefb449e0ebb505e176157849cba013bd8632f0ef70aedaebb296da",
+     "cam": [
+      0.0,
+      -0.1134,
+      2.419
+     ],
+     "files": {
+      "W1": "mc/mc17/W1.glb",
+      "SIR-SNC-32": "mc/mc17/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc17/V-DMC.glb",
+      "SparsePCGC": "mc/mc17/SparsePCGC.glb",
+      "G-PCC": "mc/mc17/G-PCC.glb",
+      "Draco": "mc/mc17/Draco.glb",
+      "GT": "mc/mc17/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 134898,
+       "faces_web": 134898,
+       "decimated": false,
+       "color": true,
+       "kb_web": 586.2,
+       "kb": 4.162,
+       "cd": 5.924406927078962,
+       "fscore": 0.41269309395745507,
+       "nc": 0.9152019549590884,
+       "setting": "R160"
+      },
+      "SIR-SNC-32": {
+       "faces": 361948,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1152.1,
+       "kb": 4.193,
+       "cd": 7.609274238348007,
+       "fscore": 0.32352342687600444,
+       "nc": 0.8893934483922328,
+       "setting": "res0256"
+      },
+      "V-DMC": {
+       "faces": 167232,
+       "faces_web": 114153,
+       "decimated": false,
+       "color": true,
+       "kb_web": 473.8,
+       "kb": 4.172,
+       "cd": 11.278791353106499,
+       "fscore": 0.3080323995649845,
+       "nc": 0.8410921534298548,
+       "setting": "qp44_t0005_b7"
+      },
+      "SparsePCGC": {
+       "faces": 978980,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": true,
+       "kb_web": 1268.5,
+       "kb": 5.177,
+       "cd": 15.234114602208138,
+       "fscore": 0.3025950912450912,
+       "nc": 0.8496031032818494,
+       "setting": "r5"
+      },
+      "G-PCC": {
+       "faces": 152094,
+       "faces_web": 152085,
+       "decimated": false,
+       "color": true,
+       "kb_web": 651.8,
+       "kb": 6.884,
+       "cd": 7.547362707555294,
+       "fscore": 0.25639767819900594,
+       "nc": 0.8793692336689376,
+       "setting": "s0125"
+      },
+      "Draco": {
+       "faces": 10916,
+       "faces_web": 2637,
+       "decimated": false,
+       "color": true,
+       "kb_web": 15.3,
+       "kb": 4.188,
+       "cd": 8.670171722769737,
+       "fscore": 0.15348095048859936,
+       "nc": 0.8488974442550011,
+       "setting": "qp6"
+      },
+      "GT": {
+       "faces": 10916,
+       "faces_web": 10916,
+       "decimated": false,
+       "color": false,
+       "kb_web": 37.2
+      }
+     },
+     "err": true
+    },
+    {
+     "key": "mc18",
+     "dataset": "ShapeNet",
+     "id": "sn_airplane",
+     "cam": [
+      -0.0866,
+      -0.0276,
+      2.9156
+     ],
+     "files": {
+      "W1": "mc/mc18/W1.glb",
+      "SIR-SNC": "mc/mc18/SIR-SNC.glb",
+      "SIR-SNC-32": "mc/mc18/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc18/V-DMC.glb",
+      "SparsePCGC": "mc/mc18/SparsePCGC.glb",
+      "G-PCC": "mc/mc18/G-PCC.glb",
+      "Draco": "mc/mc18/Draco.glb",
+      "GT": "mc/mc18/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 443940,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 985.1,
+       "kb": 9.85,
+       "cd": 2.92
+      },
+      "SIR-SNC": {
+       "faces": 724864,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 950.4,
+       "kb": 10.27,
+       "cd": 3.57
+      },
+      "SIR-SNC-32": {
+       "faces": 1446569,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 960.7,
+       "kb": 10.74,
+       "cd": 3.38
+      },
+      "V-DMC": {
+       "faces": 1473536,
+       "faces_web": 69473,
+       "decimated": false,
+       "color": false,
+       "kb_web": 210.6,
+       "kb": 13.51,
+       "cd": 30.3
+      },
+      "SparsePCGC": {
+       "faces": 413823,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 927.9,
+       "kb": 21.24,
+       "cd": 4.3
+      },
+      "G-PCC": {
+       "faces": 418278,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 929.7,
+       "kb": 18.5,
+       "cd": 4.49
+      },
+      "Draco": {
+       "faces": 350845,
+       "faces_web": 2068,
+       "decimated": false,
+       "color": false,
+       "kb_web": 7.9,
+       "kb": 93.17,
+       "cd": 6.16
+      },
+      "GT": {
+       "faces": 350845,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 815.0
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "mc19",
+     "dataset": "ShapeNet",
+     "id": "sn_chandelier",
+     "cam": [
+      -0.0,
+      0.0269,
+      2.2128
+     ],
+     "files": {
+      "W1": "mc/mc19/W1.glb",
+      "SIR-SNC": "mc/mc19/SIR-SNC.glb",
+      "SIR-SNC-32": "mc/mc19/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc19/V-DMC.glb",
+      "SparsePCGC": "mc/mc19/SparsePCGC.glb",
+      "G-PCC": "mc/mc19/G-PCC.glb",
+      "Draco": "mc/mc19/Draco.glb",
+      "GT": "mc/mc19/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 663304,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 1029.9,
+       "kb": 20.25,
+       "cd": 3.13
+      },
+      "SIR-SNC": {
+       "faces": 1010573,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 930.1,
+       "kb": 24.54,
+       "cd": 3.34
+      },
+      "SIR-SNC-32": {
+       "faces": 2529631,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 938.1,
+       "kb": 24.88,
+       "cd": 3.38
+      },
+      "V-DMC": {
+       "faces": 1172416,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 968.4,
+       "kb": 22.33,
+       "cd": 3.87
+      },
+      "SparsePCGC": {
+       "faces": 635263,
+       "faces_web": 299998,
+       "decimated": true,
+       "color": false,
+       "kb_web": 933.8,
+       "kb": 35.97,
+       "cd": 4.41
+      },
+      "G-PCC": {
+       "faces": 639789,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 936.8,
+       "kb": 44.15,
+       "cd": 4.63
+      },
+      "Draco": {
+       "faces": 199049,
+       "faces_web": 8265,
+       "decimated": false,
+       "color": false,
+       "kb_web": 28.1,
+       "kb": 47.41,
+       "cd": 7.38
+      },
+      "GT": {
+       "faces": 199049,
+       "faces_web": 199048,
+       "decimated": false,
+       "color": false,
+       "kb_web": 606.5
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "mc20",
+     "dataset": "ShapeNet",
+     "id": "sn_faucet",
+     "cam": [
+      0.0408,
+      0.0409,
+      2.6433
+     ],
+     "files": {
+      "W1": "mc/mc20/W1.glb",
+      "SIR-SNC": "mc/mc20/SIR-SNC.glb",
+      "SIR-SNC-32": "mc/mc20/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc20/V-DMC.glb",
+      "SparsePCGC": "mc/mc20/SparsePCGC.glb",
+      "G-PCC": "mc/mc20/G-PCC.glb",
+      "Draco": "mc/mc20/Draco.glb",
+      "GT": "mc/mc20/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 143046,
+       "faces_web": 143046,
+       "decimated": false,
+       "color": false,
+       "kb_web": 447.1,
+       "kb": 3.12,
+       "cd": 2.25
+      },
+      "SIR-SNC": {
+       "faces": 142952,
+       "faces_web": 142950,
+       "decimated": false,
+       "color": false,
+       "kb_web": 426.4,
+       "kb": 3.36,
+       "cd": 2.61
+      },
+      "SIR-SNC-32": {
+       "faces": 695386,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 928.5,
+       "kb": 4.33,
+       "cd": 2.82
+      },
+      "V-DMC": {
+       "faces": 250624,
+       "faces_web": 70377,
+       "decimated": false,
+       "color": false,
+       "kb_web": 219.8,
+       "kb": 3.97,
+       "cd": 43.43
+      },
+      "SparsePCGC": {
+       "faces": 229628,
+       "faces_web": 229593,
+       "decimated": false,
+       "color": false,
+       "kb_web": 694.9,
+       "kb": 3.31,
+       "cd": 4.7
+      },
+      "G-PCC": {
+       "faces": 127464,
+       "faces_web": 127450,
+       "decimated": false,
+       "color": false,
+       "kb_web": 393.9,
+       "kb": 3.79,
+       "cd": 3.11
+      },
+      "Draco": {
+       "faces": 43032,
+       "faces_web": 956,
+       "decimated": false,
+       "color": false,
+       "kb_web": 4.6,
+       "kb": 13.99,
+       "cd": 10.06
+      },
+      "GT": {
+       "faces": 43032,
+       "faces_web": 43032,
+       "decimated": false,
+       "color": false,
+       "kb_web": 140.4
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "mc21",
+     "dataset": "ShapeNet",
+     "id": "sn_lamp",
+     "cam": [
+      -0.0013,
+      0.0347,
+      2.3646
+     ],
+     "files": {
+      "W1": "mc/mc21/W1.glb",
+      "SIR-SNC": "mc/mc21/SIR-SNC.glb",
+      "SIR-SNC-32": "mc/mc21/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc21/V-DMC.glb",
+      "SparsePCGC": "mc/mc21/SparsePCGC.glb",
+      "G-PCC": "mc/mc21/G-PCC.glb",
+      "Draco": "mc/mc21/Draco.glb",
+      "GT": "mc/mc21/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 518842,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 1013.0,
+       "kb": 12.28,
+       "cd": 2.9
+      },
+      "SIR-SNC": {
+       "faces": 840984,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 932.6,
+       "kb": 13.19,
+       "cd": 3.07
+      },
+      "SIR-SNC-32": {
+       "faces": 1697207,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 949.1,
+       "kb": 12.47,
+       "cd": 3.19
+      },
+      "V-DMC": {
+       "faces": 958848,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 919.3,
+       "kb": 15.83,
+       "cd": 3.81
+      },
+      "SparsePCGC": {
+       "faces": 455982,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 924.2,
+       "kb": 21.99,
+       "cd": 3.68
+      },
+      "G-PCC": {
+       "faces": 354225,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 929.5,
+       "kb": 12.76,
+       "cd": 4.5
+      },
+      "Draco": {
+       "faces": 338963,
+       "faces_web": 3536,
+       "decimated": false,
+       "color": false,
+       "kb_web": 10.8,
+       "kb": 41.35,
+       "cd": 6.4
+      },
+      "GT": {
+       "faces": 338963,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 879.7
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "mc22",
+     "dataset": "Objaverse-XL",
+     "id": "plant",
+     "cam": [
+      0.0312,
+      0.0053,
+      2.8212
+     ],
+     "files": {
+      "W1": "mc/mc22/W1.glb",
+      "SIR-SNC": "mc/mc22/SIR-SNC.glb",
+      "SIR-SNC-32": "mc/mc22/SIR-SNC-32.glb",
+      "V-DMC": "mc/mc22/V-DMC.glb",
+      "SparsePCGC": "mc/mc22/SparsePCGC.glb",
+      "G-PCC": "mc/mc22/G-PCC.glb",
+      "GT": "mc/mc22/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 1625160,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 1082.4,
+       "kb": 46.36,
+       "cd": 4.07
+      },
+      "SIR-SNC": {
+       "faces": 2466349,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 959.8,
+       "kb": 51.93,
+       "cd": 4.27
+      },
+      "SIR-SNC-32": {
+       "faces": 4338336,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 974.7,
+       "kb": 43.35,
+       "cd": 4.22
+      },
+      "V-DMC": {
+       "faces": 676224,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 956.0
+      },
+      "SparsePCGC": {
+       "faces": 1023892,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 951.8,
+       "kb": 72.47,
+       "cd": 5.04
+      },
+      "G-PCC": {
+       "faces": 973748,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 951.7,
+       "kb": 65.38,
+       "cd": 5.04
+      },
+      "GT": {
+       "faces": 176094,
+       "faces_web": 176094,
+       "decimated": false,
+       "color": false,
+       "kb_web": 553.2
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "mc23",
+     "dataset": "Objaverse-XL",
+     "id": "mech",
+     "cam": [
+      -0.001,
+      -0.0076,
+      2.7035
+     ],
+     "files": {
+      "W1": "mc/mc23/W1.glb",
+      "SIR-SNC": "mc/mc23/SIR-SNC.glb",
+      "SIR-SNC-32": "mc/mc23/SIR-SNC-32.glb",
+      "SparsePCGC": "mc/mc23/SparsePCGC.glb",
+      "G-PCC": "mc/mc23/G-PCC.glb",
+      "GT": "mc/mc23/GT.glb"
+     },
+     "info": {
+      "W1": {
+       "faces": 1280556,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 1055.9,
+       "kb": 34.62,
+       "cd": 4.1
+      },
+      "SIR-SNC": {
+       "faces": 2028590,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 957.6,
+       "kb": 40.91,
+       "cd": 4.3
+      },
+      "SIR-SNC-32": {
+       "faces": 3878240,
+       "faces_web": 299999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 964.4,
+       "kb": 35.58,
+       "cd": 4.27
+      },
+      "SparsePCGC": {
+       "faces": 1115657,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 946.8,
+       "kb": 77.5,
+       "cd": 4.71
+      },
+      "G-PCC": {
+       "faces": 859248,
+       "faces_web": 300000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 950.1,
+       "kb": 35.23,
+       "cd": 5.15
+      },
+      "GT": {
+       "faces": 271839,
+       "faces_web": 271839,
+       "decimated": false,
+       "color": false,
+       "kb_web": 846.4
+      }
+     },
+     "err": false
+    }
+   ]
+  },
+  {
+   "id": "repr",
+   "title": "Representation fidelity",
+   "ours": "DV-Edge_R512",
+   "emax": null,
+   "methods": [
+    {
+     "key": "DV-Edge_R512",
+     "label": "DV-Edge, R=512"
+    },
+    {
+     "key": "DV-Edge_R768",
+     "label": "DV-Edge, R=768"
+    },
+    {
+     "key": "TSDF_R512",
+     "label": "TSDF, R=512"
+    },
+    {
+     "key": "Point-Poisson",
+     "label": "Points + Poisson"
+    },
+    {
+     "key": "GT",
+     "label": "Ground Truth"
+    }
+   ],
+   "samples": [
+    {
+     "key": "repr00",
+     "dataset": "Objaverse-XL",
+     "id": "objxl_64ed11a65454e787c7d2bd6edac434be49449cda10fb84a3d9578a60c5c7ad40",
+     "cam": [
+      0.0312,
+      0.0053,
+      2.8212
+     ],
+     "files": {
+      "DV-Edge_R512": "repr/repr00/DV-Edge_R512.glb",
+      "DV-Edge_R768": "repr/repr00/DV-Edge_R768.glb",
+      "TSDF_R512": "repr/repr00/TSDF_R512.glb",
+      "Point-Poisson": "repr/repr00/Point-Poisson.glb",
+      "GT": "repr/repr00/GT.glb"
+     },
+     "info": {
+      "DV-Edge_R512": {
+       "faces": 1210018,
+       "faces_web": 999999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3391.2,
+       "cd": 3.8443987631559406,
+       "scd": 0.1310322074146027,
+       "nc": 0.8493363273931441
+      },
+      "DV-Edge_R768": {
+       "faces": 2820749,
+       "faces_web": 999999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3435.8,
+       "cd": 3.8055254437484622,
+       "scd": 0.0572199565603288,
+       "nc": 0.8510463557674
+      },
+      "TSDF_R512": {
+       "faces": 1324558,
+       "faces_web": 1000000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3198.9,
+       "cd": 4.086030095391365,
+       "scd": 0.4755921270298387,
+       "nc": 0.8037976972775067
+      },
+      "Point-Poisson": {
+       "faces": 1058226,
+       "faces_web": 1000000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3077.3,
+       "cd": 5.006969680660269,
+       "scd": 1.4992865066319099,
+       "nc": 0.8276913403694077
+      },
+      "GT": {
+       "faces": 176094,
+       "faces_web": 176094,
+       "decimated": false,
+       "color": false,
+       "kb_web": 553.2
+      }
+     },
+     "err": false
+    },
+    {
+     "key": "repr01",
+     "dataset": "Objaverse-XL",
+     "id": "objxl_190ec6d1cfe2f7c613521d0aa41b557763af132d34db08855912736718bb05e6",
+     "cam": [
+      -0.001,
+      -0.0076,
+      2.7035
+     ],
+     "files": {
+      "DV-Edge_R512": "repr/repr01/DV-Edge_R512.glb",
+      "DV-Edge_R768": "repr/repr01/DV-Edge_R768.glb",
+      "TSDF_R512": "repr/repr01/TSDF_R512.glb",
+      "Point-Poisson": "repr/repr01/Point-Poisson.glb",
+      "GT": "repr/repr01/GT.glb"
+     },
+     "info": {
+      "DV-Edge_R512": {
+       "faces": 1296016,
+       "faces_web": 1000000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3391.0,
+       "cd": 4.050984645605623,
+       "scd": 0.04161797217192218,
+       "nc": 0.9445038086933568
+      },
+      "DV-Edge_R768": {
+       "faces": 2938417,
+       "faces_web": 999999,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3457.4,
+       "cd": 4.046960338772502,
+       "scd": 0.01774594785364056,
+       "nc": 0.9471754831124152
+      },
+      "TSDF_R512": {
+       "faces": 1371773,
+       "faces_web": 1000000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3101.0,
+       "cd": 4.169516555169664,
+       "scd": 0.25039878191629245,
+       "nc": 0.9145241991957447
+      },
+      "Point-Poisson": {
+       "faces": 1143697,
+       "faces_web": 1000000,
+       "decimated": true,
+       "color": false,
+       "kb_web": 3054.6,
+       "cd": 4.6844497514202805,
+       "scd": 1.0264052168749376,
+       "nc": 0.9332446253201565
+      },
+      "GT": {
+       "faces": 271839,
+       "faces_web": 271839,
+       "decimated": false,
+       "color": false,
+       "kb_web": 846.4
+      }
+     },
+     "err": false
     }
    ]
   }

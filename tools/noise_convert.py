@@ -27,7 +27,7 @@ def pack_glb(raw, out):
     os.remove(raw)
     if r.returncode: raise RuntimeError(r.stderr)
 
-g = dict(id='noise', title='Noisy inputs (\u03c3 = 0.01)', ours='Ours', emax=EMAX, methods=[dict(key=k, label=l) for k, l, _ in METHODS], samples=[])
+g = dict(id='noise', title='Noisy inputs', ours='Ours', emax=EMAX, methods=[dict(key=k, label=l) for k, l, _ in METHODS], samples=[])
 for i, (d, ds) in enumerate(SAMPLES):
     w = SRC / 'render_robust' / d / 'work'; key = f'noise{i:02d}'; (OUT / 'noise' / key).mkdir(parents=True, exist_ok=True)
     met = json.loads((w / 'metrics.json').read_text())['methods']

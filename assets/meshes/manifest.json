@@ -1,5 +1,5 @@
 {
- "version": "202612270105",
+ "version": "202612270122",
  "tasks": [
   {
    "id": "recon",
@@ -841,7 +841,7 @@
   },
   {
    "id": "noise",
-   "title": "Noisy inputs (\u03c3 = 0.01)",
+   "title": "Noisy inputs",
    "ours": "Ours",
    "emax": 0.02,
    "methods": [

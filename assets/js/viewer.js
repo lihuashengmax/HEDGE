@@ -163,6 +163,8 @@ const fmt = (x, d = 2) => Number(x).toFixed(d);
 
 function metricHTML(m) {
   const info = sample.info[m] || {};
+  // inputs drawn as a subsample of a larger cloud: give the real size, and say how many points are drawn
+  if (info.points_full != null) return `<b>${Math.round(info.points_full / 1000)}K</b>points (${Math.round(info.points / 1000)}K shown)`;
   if (info.points != null) return info.points >= 1e6 ? `<b>${(info.points / 1e6).toFixed(2)}M</b>points` : `<b>${Math.round(info.points / 1000)}K</b>points`;
   if (m === 'GT') return info.faces >= 1e6 ? `<b>${(info.faces / 1e6).toFixed(1)}M</b>faces` : `<b>${(info.faces / 1000).toFixed(info.faces < 10000 ? 1 : 0)}K</b>faces`;
   if (info.kb != null) return `<b>${fmt(info.kb)} KB</b>CD ${fmt(info.cd)}`;

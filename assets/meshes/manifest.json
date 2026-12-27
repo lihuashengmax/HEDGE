@@ -1,5 +1,5 @@
 {
- "version": "202612270122",
+ "version": "202612270444",
  "tasks": [
   {
    "id": "recon",
@@ -1607,7 +1607,8 @@
       },
       "Input": {
        "points": 400000,
-       "kb_web": 3125.7
+       "kb_web": 3125.7,
+       "points_full": 2560000
       },
       "SALS": {
        "faces": 15641792,
@@ -1681,7 +1682,8 @@
       },
       "Input": {
        "points": 400000,
-       "kb_web": 3125.7
+       "kb_web": 3125.7,
+       "points_full": 2560000
       },
       "SALS": {
        "faces": 15024164,
